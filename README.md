@@ -47,6 +47,15 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-19 | [【年度社群-新年规划】2024年新年规划资源合集](https://blog.brmys.cn/4-Archives/%E8%AF%AD%E9%9B%80%E7%9F%A5%E8%AF%86%E5%BA%93-2025.08.22/%E8%8B%8F%E8%8B%8F%E7%9A%84%E8%BE%93%E5%87%BA%E3%80%90Output%E3%80%91/Knowledge%E4%B8%BB%E9%A2%98/%E3%80%90%E5%B9%B4%E5%BA%A6%E7%A4%BE%E7%BE%A4-%E6%96%B0%E5%B9%B4%E8%A7%84%E5%88%92%E3%80%912024%E5%B9%B4%E6%96%B0%E5%B9%B4%E8%A7%84%E5%88%92%E8%B5%84%E6%BA%90%E5%90%88%E9%9B%86) | :::tips 本文档下所有资源均已打包‼️‼️ 考虑到大家使用阿里云盘 or 百度网盘下载很麻烦，我上传到了123网盘，大家可以通过下方链接，不限速下载。 🧙🏻‍♂️【资源】2023.12.312023年年终复盘苏苏_公众号：白日梦与诗 🔗 www.123pan.com/s/KttPjv-pYw5… |
 | 2026-12-19 | [【必学技能！】使用油猴脚本10倍提升工作效率！！！](https://blog.brmys.cn/4-Archives/%E8%AF%AD%E9%9B%80%E7%9F%A5%E8%AF%86%E5%BA%93-2025.08.22/%E8%8B%8F%E8%8B%8F%E7%9A%84%E8%BE%93%E5%87%BA%E3%80%90Output%E3%80%91/Knowledge%E4%B8%BB%E9%A2%98/%E3%80%90%E5%BF%85%E5%AD%A6%E6%8A%80%E8%83%BD%EF%BC%81%E3%80%91%E4%BD%BF%E7%94%A8%E6%B2%B9%E7%8C%B4%E8%84%9A%E6%9C%AC10%E5%80%8D%E6%8F%90%E5%8D%87%E5%B7%A5%E4%BD%9C%E6%95%88%E7%8E%87%EF%BC%81%EF%BC%81%EF%BC%81) | 以下教程设备为电脑💻，手机端使用油猴脚本的方法，我后面更新一下—— 往期教程：如何在手机上使用浏览器插件、油猴脚本？ 写在开头：油猴脚本能干啥？ 破解主流观影网站爱奇艺、腾讯视频、优酷等平台的付费或vip视频； 大学生刷网课，超星、学习通等（网上代刷网课都是用的油猴脚本）； 阿里云盘配合油猴脚本使用… |
 | 2026-12-19 | [【理解用户-用户】笔记01.心理账户：给父母钱他们舍不得花，给孩子钱他们却乱花，怎么办？](https://blog.brmys.cn/4-Archives/%E8%AF%AD%E9%9B%80%E7%9F%A5%E8%AF%86%E5%BA%93-2025.08.22/%E8%8B%8F%E8%8B%8F%E7%9A%84%E8%BE%93%E5%87%BA%E3%80%90Output%E3%80%91/002-%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0/006-%E5%BE%97%E5%88%B0%E8%AF%BE%E7%A8%8B/03-5%E5%88%86%E9%92%9F%E5%95%86%E5%AD%A6%E9%99%A2%C2%B7%E5%AE%9E%E6%88%98%E7%AF%87/%E3%80%90%E7%90%86%E8%A7%A3%E7%94%A8%E6%88%B7-%E7%94%A8%E6%88%B7%E3%80%91%E7%AC%94%E8%AE%B001.%E5%BF%83%E7%90%86%E8%B4%A6%E6%88%B7%EF%BC%9A%E7%BB%99%E7%88%B6%E6%AF%8D%E9%92%B1%E4%BB%96%E4%BB%AC%E8%88%8D%E4%B8%8D%E5%BE%97%E8%8A%B1%EF%BC%8C%E7%BB%99%E5%AD%A9%E5%AD%90%E9%92%B1%E4%BB%96%E4%BB%AC%E5%8D%B4%E4%B9%B1%E8%8A%B1%EF%BC%8C%E6%80%8E%E4%B9%88%E5%8A%9E%EF%BC%9F) |  |
+| 2026-12-19 | [完美邮箱宣布停止运营](https://www.mailer.su/article/perfect-world-mail-sunset/) | 完美世界旗下的个人电子邮件服务「完美邮箱」宣布将于 2027 年 1 月 18 日停止运营, 数据请求受理期限最后截止为 2027 年 3 月 18 日. |
+| 2026-12-19 | [Quake II updated](https://macsourceports.com/game/quake2) | The build of Yamagi Quake II for Quake II has been updated to version 8.80 of the project |
+| 2026-12-19 | [Might and Magic VII: For Blood and Honor updated](https://macsourceports.com/game/mightandmagic7) | The build of OpenEnroth for Might and Magic VII: For Blood and Honor has been updated to the latest code of the project |
+| 2026-12-19 | [Dune II updated](https://macsourceports.com/game/dune2) | The build of Dune II - The Maker for Dune II has been updated to version 0.8.5-20261219 of the project |
+| 2026-12-19 | [Descent 3 updated](https://macsourceports.com/game/descent3) | The build of Descent 3 by Outrage Entertainment for Descent 3 has been updated to the latest code of the project |
+| 2026-12-19 | [Xash3D FWGS updated](https://macsourceports.com/sourceport/xash3d-fwgs) | The build of Xash3D FWGS for the Half-Life series of games has been updated to the latest code of the project\n\nhttps://macsourceports.com/sourceport… |
+| 2026-12-19 | [Ultimate Lemmings updated](https://macsourceports.com/sourceport/ultimatelemmings) | The build of Ultimate Lemmings for the Lemmings series of games has been updated to version v3.4 of the project\n\nhttps://macsourceports.com/sourcepo… |
+| 2026-12-19 | [Total Annihilation updated](https://macsourceports.com/game/totalannihilation) | The build of Open Annihilation for Total Annihilation has been updated to version v0.9.8 of the project |
+| 2026-12-19 | [周末流水账 1219](https://blog.solazy.me/20261219/) | 周末愉快 |
 | 2026-12-19 | [esp32 cyd LoRa模块通信 DX-LR22-433T22D](https://dsx2016.com/esp32-cyd-rola-module-communication-dx-lr22-433t22d/) | cyd LoRa 使用2个cyd 2.8寸来做屏幕显示的消息发送和接收 使用DX-LR22-433T22D L... esp32 cyd LoRa模块通信 DX-LR22-433T22D 最先出现在 大师兄2016 。 |
 | 2026-12-19 | [12月读书](https://1900.live/12yue-du-shu/) | Amber琥珀，是一个依然做的一个全新社区式结构的博客聚合站点，入驻的博主可以将博客的文章、Notes一键同步至琥珀，站点配色优雅，功能齐全，最近还增加了许多有意思的小玩意儿，比如集邮和月度同题共创。 这个月的共创主题是你读过的书，这个月过了已经大半了，今天中午更了一篇，索性趁着AI还在跑思考的间隙… |
 | 2026-12-19 | [οὐροβόρος:0](https://mobius.blog/26960.html) | “我找到了！找到密码了！我终于能救你出来了！”声音，是从他面前的那扇沉闷的铁门穿透而来的，他在这里已经被困 3 […] |
@@ -56,12 +65,13 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-19 | [职场上的霸凌式提问](https://blog.est.im/2026/stderr-39) | 几起破事 一个是甲跑来问：”这个能导出A么“，一顿排查之后，”用B工具”，给出方法。然后继续问“那C也能扫出来么？”，然后又一顿操作，又成功给了步骤；继续追问“那A+B+C，配合D关键词+AI是不是就能做了”，是啊，就能跑通了。 然后高潮来了：“你帮我做了吧” 我：？？？？？？ 怎么说呢，这件事需要… |
 | 2026-12-19 | [](https://versun.me/tweet-2134088541357678609) | 🚨 OPEN MODEL ALERT 🚨 1/ muse glimmer 1.5 is here as our next open model! same 30b architecture as glimmer 1.0, but with a massive leap in performance.… |
 | 2026-12-19 | [你的博客值多少钱？Blog Worth](https://liudon.com/posts/blog-worth/) | 借助 AI 做了个开源的博客估价工具 Blog Worth：输入博客网址，基于公开写作数据估算身价，支持双人对战与排行榜。 |
+| 2026-12-19 | [如何从苹果官网购买美区礼品卡](https://razeen.me/posts/how-to-buy-us-apple-gift-card/) | 分享在支付宝 Pockyt 长期处于补货中的情况下，如何直接通过苹果官网使用信用卡或 Apple Pay 购买美区苹果礼品卡的步骤，包括邮箱填写、游客结算、遇到 404 页面排查及免税地址填写等实操说明。 |
 | 2026-12-18 | [New Release: Rune](https://macsourceports.com/game/rune) | One of my favorite pieces of Trivia is that Ion Storm was so confident Daikatana was going to be a hit, they went ahead and announced Daikatana II bef… |
 | 2026-12-18 | [科技资讯中文早报｜2026-12-19](https://versun.me/tech-news-daily-2026-12-19) | 值得关注 Redis 确认 GitHub 入侵波及 APT 签名密钥，旧 key 固定用户遭遇 NO_PUBKEY |
 | 2026-12-18 | [](https://versun.me/tweet-2134063991127421170) | Gemini Helium brings best-in-class intelligence with speed and efficiency for high volume workflows https://x.com/i/article/2133966452306710528 — Goog… |
-| 2026-12-18 | [Might and Magic VII: For Blood and Honor updated](https://macsourceports.com/game/mightandmagic7) | The build of OpenEnroth for Might and Magic VII: For Blood and Honor has been updated to the latest code of the project |
 | 2026-12-18 | [Dungeon Keeper updated](https://macsourceports.com/game/dungeonkeeper) | The build of KeeperFX for Dungeon Keeper has been updated to the latest code of the project |
 | 2026-12-18 | [DOOM for the 3DO updated](https://macsourceports.com/game/doom3do) | The build of BurgerDoom for DOOM for the 3DO has been updated to version 2.0.2 of the project |
+| 2026-12-18 | [AI 早报 2026-12-19：人工智能产业科协在杭州成立，阿里云牵头、首批 47 家单位加入](https://www.jtxyh.com/daily/2026-12-19/) | 2026-12-19 AI 早报，共 21 条动态。12 月 19 日，人工智能产业科协在杭州云谷中心揭牌。12 月 19 日，北京人形机器人创新中心在亦庄举行的全球生态伙伴大会上启动「共生计划」。12月19日，世界人工智能合作组织理事会全体会议在上海举行，外交部长王毅出席并致辞，宣布该组织正式投入… |
 | 2026-12-18 | [2026游戏短评](https://elmagnifico.tech/2026/12/19/Game-Comment7/) | Foreword 又到了一年一度短评环节，今年玩了很多挂机游戏、还有一些搜打撤类型的游戏 Steam 自建的 2026 年游戏回顾： https://store.steampowered.com/replay/76561198094167163/2026 和去年比差不少。今年 Replay 记到 1… |
 | 2026-12-18 | [New Release: C-Dogs](https://macsourceports.com/game/cdogs) | C-Dogs is a freeware DOS top-down shooter by Ronny Wester, the sequel to his Cyberdogs . You run and gun through mission-based campaigns, either solo… |
 | 2026-12-18 | [New Release: Dink Smallwood](https://macsourceports.com/game/dinksmallwood) | Dink Smallwood is a top-down action RPG starring a pig farmer whose house burns down, sending him off to stop an evil cult and save the kingdom. It pl… |
@@ -76,8 +86,6 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-18 | [嘴甜是文明的一块基石](https://victor42.eth.limo/post/human-warmth-in-ai-era/) | 在医院例行体检抽血，抽血护士手艺好啊，针扎进去一点感觉都没有，就顺便夸了她一句。她也百忙中干脆利落回我一句那就好，然后继续招呼下一个。 中国的文化里崇尚嘴甜的人有好命，然而多数人把嘴甜的定义给理解歪了，认为那是一种任何事情都能强行夸到对方喜笑颜开的本事。 这有点像商业界推崇的所谓顶级销售能力，能把洗… |
 | 2026-12-18 | [用 AI 服务客户，最打动人的卖点是什么](https://wenfeixiang.com/2026/12/the-most-touching-selling-point-of-serving-customers-with-ai/) | 做 AI 服务，最值钱的卖点真不是“效率高”⚠️ 做乙方的都懂这种时刻👇 周五下午五点半，方案定稿前30分钟。 […] |
 | 2026-12-18 | [](https://versun.me/tweet-2133851915360567305) | 总算在自己的邮件客户端里实现了“隐私报告”功能 原文： X |
-| 2026-12-18 | [Dune II updated](https://macsourceports.com/game/dune2) | The build of Dune II - The Maker for Dune II has been updated to version 0.8.5-20261218 of the project |
-| 2026-12-18 | [Xash3D FWGS updated](https://macsourceports.com/sourceport/xash3d-fwgs) | The build of Xash3D FWGS for the Half-Life series of games has been updated to the latest code of the project\n\nhttps://macsourceports.com/sourceport… |
 | 2026-12-18 | [并发 Agent 时代，我用 Backlog 治好了自己的注意力焦虑](https://koukyo.site/posts/ai-workflow-backlog-attention/) | 并发跑agent，虽然手上没啥事，脑子却被占满了。聊一下agent时代怎么保护自己的注意力。 |
 | 2026-12-18 | [2026 年终总结 与 回忆录](https://blog.mfwt.top/index.php/archives/1814/) | 又到了一年一度写总结的时候了。其实今年本来不是很想动的，但考试周安排比较稀疏，接下来会有一段相对轻松的时间，于是不用白不用，还是先写吧。今年还是和去年一样，用Immich来回顾过去发生了什么吧。 |
 | 2026-12-18 | [关于提前预判和亲自感受](https://blog.solazy.me/202612/) | 今天和一个老友重新建联，他的话让我又有了点思考 |
@@ -89,6 +97,7 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-18 | [工作好几年了，还是不知道自己想干什么](https://www.linggandianbo.com/newsletter-144/) | 30 岁的迷茫、闲散的野心、AI 的本事与局限，以及提问的艺术｜灵感电波 #144 |
 | 2026-12-18 | [科技爱好者周刊（第 424 期）：Awesome 仓库不再 awesome](http://www.ruanyifeng.com/blog/2026/12/weekly-issue-424.html) | 这里记录每周值得分享的科技内容，周五发布。 本杂志 开源 ，欢迎 投稿 。另有 《谁在招人》 服务，发布程序员招聘信息。合作请 邮件联系 （yifeng.ruan@gmail.com）。 封面图 广州琶洲艺术馆的原址是水处理厂，留下了7个大型的混凝土水箱。艺术馆保留了工厂遗址，将入口抬高了8米。这样… |
 | 2026-12-18 | [Memos #2026-12-17](https://blog.itaober.com/memos/memo_20261217115230_u43q2w) | 19:52 珍惜现在还能一起打游戏的朋友。 |
+| 2026-12-18 | [年终总结（2026）](https://blog.chen-di.com/archive/year-end-summary-2026/) | 2026 年的年终总结：从消费、运动、学习、播客和常用软件几个方面，回顾这一年的生活与状态。 |
 | 2026-12-18 | [2026年第50、51周](https://blog.sakoamc.com/posts/265051/) | 题记：二零二六年第五十、五十一周，匆匆逛了雨中的西湖，下周休假出发成都，又到了年底的欢乐时光。 |
 | 2026-12-17 | [科技资讯中文早报｜2026-12-18](https://versun.me/tech-news-daily-2026-12-18) | 值得关注 企业级 AI 进入零数据保留时代：Anthropic 与 Vercel 同日推出 ZDR 产品 |
 | 2026-12-17 | [Toots 448 2026 Nov.29 - Dec.5](https://z.arlmy.me/posts/MastodonArchives/2026/MastodonTootsArchives_20261205/) | 「躲着龙走。」 |
@@ -120,7 +129,6 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-16 | [空腹力](https://www.geedea.pro/library/2026/kuufuku-wa-naze-ii-ka/) | 我读科普书有个习惯，拿到书会翻到最后几页看有没有写参考文献，没有的话，就在书里翻找脚注和章节末尾的注解。这本书什么都没有，唯一能为这本书严谨性和正确性做背书的就是书封上写在作者名字旁边的「医学博士」四个字——也就是说，这本书是否有用非常存疑。 不仅如此，越往后读，就越觉得作者是个中医信徒。我不是诋毁… |
 | 2026-12-16 | [AI 早报 2026-12-17：美光投资 250 亿美元在纽约建首个美国 HBM 先进封装基地，2031 年投产](https://www.jtxyh.com/daily/2026-12-17/) | 2026-12-17 AI 早报，共 27 条动态。美光 12 月 17 日宣布投资 250 亿美元，在纽约州马西建设其首个美国高带宽内存（HBM）先进封装基地，支持 2031 年起生产 HBM。路透社 12 月 17 日援引研究人员称，深圳航空曾在八条航线上试用 AI 定价。 |
 | 2026-12-16 | [3D 电影的退场](https://blog.solazy.me/20261216/) | 今天想聊聊这几年突然从商业电影上消失的 3D |
-| 2026-12-16 | [Descent 3 updated](https://macsourceports.com/game/descent3) | The build of Descent 3 by Outrage Entertainment for Descent 3 has been updated to the latest code of the project |
 | 2026-12-16 | [Quake III: Arena updated](https://macsourceports.com/game/quake3arena) | The build of ioquake3 for Quake III: Arena has been updated to the latest code of the project |
 | 2026-12-16 | [当 AI 开始拆解游戏：那些正在被重新移植到 PC 的主机游戏](https://banzhuanriji.com/blog/ai-game-recompilation.html) | 本文无意冒犯、伪装各已有商标和主体 如果您觉得自己的权益收到侵害，可以在本文留言或者联系 m@fuckbaid […] 当 AI 开始拆解游戏：那些正在被重新移植到 PC 的主机游戏 最先出现在 搬砖日记 。 |
 | 2026-12-16 | [亲情真的是英雄的软肋吗？](https://mobius.blog/26663.html) | 起了个早八，去看了《复仇者联盟 5》。其一，起太早还没有吃早饭，本来就够生气了；其二，这个早八还是为了看这部电 […] |
@@ -140,7 +148,6 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-15 | [买包子](https://blog.solazy.me/20261215/) | 今天几个发生在我和我妈之间的生活小事儿 |
 | 2026-12-15 | [给博客做一份年度报告：Blog Wrapped 2026](https://liudon.com/posts/blog-wrapped-2026/) | 借助 AI 做了个开源的博客年度报告工具 Blog Wrapped：输入博客网址，一分钟回顾这一年的写作记录。 |
 | 2026-12-15 | [Goodbye, Douban](https://blog.est.im/2026/stdout-44) | 注册豆瓣7320天 标记过2213部电影 标记过347本书 标记过21张音乐 标记过142个喜欢 添加过12个条目 写过34篇评论 共有3个相册 上传过7张相片 参加了223个小组 关注过4个小站 小组 发起 877 回复 2868，9个小组的组长 记得豆瓣当年导流 qzone，社区氛围就下降一大截… |
-| 2026-12-15 | [Ultimate Lemmings updated](https://macsourceports.com/sourceport/ultimatelemmings) | The build of Ultimate Lemmings for the Lemmings series of games has been updated to version v3.2.1 of the project\n\nhttps://macsourceports.com/source… |
 | 2026-12-15 | [Quake updated](https://macsourceports.com/game/quake) | The build of vkQuake for Quake has been updated to version 1.38.0 of the project |
 | 2026-12-15 | [](https://versun.me/tweet-2132712672424763821) | 给 Paseo 做了个邮件插件，准备 All In One 了，哈哈 有人需要吗，多的话我尽快打磨上架 原文： X |
 | 2026-12-15 | [那些我曾经喜欢过的音乐](https://www.hecaitou.com/2026/12/the-music-i-used-to-love.html) | 网易云刚刚发布十年总结，看到自己的榜单时，我陷入了迷惑。比如说，排名第三的这个哥们究竟是谁？再比如我怎么可能如此疯狂地听徐小凤，当时究竟是什么情况？我怎么一点印象都没有了？ 我想了很久，把榜单上的名字一个个点开，一张张专辑回忆。十年真的是一段太长的时间，以至于我根本忘记了十年前的我，或者也可以这样说… |
@@ -215,7 +222,6 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-12 | [115网盘被喊了十几年“跑路”，为什么还没跑？](https://blog.mzh.ren/zh/posts/2026/12/115-netdisk/) | 最近 115 网盘又搞活动：按注册年数乘以 5TB 送空间，900 块钱能买 18 年 VIP。 这两个活动我也收录到“赛博鸡蛋”了：https://www.saibojidan.com/ |
 | 2026-12-12 | [使用 AI Agent 进行科研的一些经历总结](https://eduardoqian.com/archives/shi-yong-ai-agent-jin-xing-ke-yan-de-yi-xie-jing-li-zong-jie) | 在前文提到过，我暑假期间在学校的项目组做了一些 Research Assistant 的工作。研究内容主要是 PD 分离下推理系统的调度能耗节约问题。 经历 我们的研究流程实际上是基于现有的论文内容出发。已经有了针对非 P/D 分离下的能耗模型预测的现有内容。所以我们首先要做的是验证这个模型在 P/ |
 | 2026-12-12 | [Quetoo updated](https://macsourceports.com/game/quetoo) | The build of Quetoo has been updated to version v1.0.150 of the project |
-| 2026-12-12 | [Total Annihilation updated](https://macsourceports.com/game/totalannihilation) | The build of Open Annihilation for Total Annihilation has been updated to version v0.9.7 of the project |
 | 2026-12-12 | [No One Lives Forever 2: A Spy in H.A.R.M.'s Way updated](https://macsourceports.com/game/nolf2) | The build of NOLF2 for Mac for No One Lives Forever 2: A Spy in H.A.R.M.'s Way has been updated to version 0.7.6 of the project |
 | 2026-12-12 | [homelab: pve linux设置ShellCrash](https://dsx2016.com/homelab-setting-up-shellcrash-in-a-pve-linux-vm/) | ShellCrash usb转网口的硬件没有找到，所以换一种方案 就是使用linux软件来设置网络 参考项目 ... homelab: pve linux设置ShellCrash 最先出现在 大师兄2016 。 |
 | 2026-12-12 | [](https://versun.me/tweet-2131694511529300020) | 国内安卓手机的 FCM 通知服务实在是太不稳定了，经常断连收不到通知 试过各种方法，就差 root 刷机了😭😭 不想回苹果呀，还有什么办法吗 — Versun 还是回归苹果了，唉😂 原文： X |
