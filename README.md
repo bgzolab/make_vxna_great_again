@@ -27,6 +27,13 @@ Blocked domains are skipped during fetch and excluded from README and status out
 
 | Date | Title | Summary |
 | --- | --- | --- |
+| 2026-12-20 | [Command & Conquer: Generals updated](https://macsourceports.com/game/cncgenerals) | The build of GeneralsX (for Command & Conquer: Generals) for Command & Conquer: Generals has been updated to version 1.5.1 of the project |
+| 2026-12-20 | [Command & Conquer: Generals - Zero Hour updated](https://macsourceports.com/game/cncgeneralszh) | The build of GeneralsX (for Command & Conquer: Generals - Zero Hour) for Command & Conquer: Generals - Zero Hour has been updated to version 1.5.1 of… |
+| 2026-12-20 | [New Release: Chasm: The Rift](https://macsourceports.com/game/chasmtherift) | I honestly can't tell if I had heard of this game before or if I'm confusing it with another game with a similar name. Part of that era where we had t… |
+| 2026-12-20 | [≡ 025｜赋予意义有何意义？](https://mobius.blog/26948.html) | 这周的博客没啥好聊的，明显就是为了年底休息开的“天窗”。就跟综艺节目提前录制过年节目一样，看上去大家热热闹闹地 […] |
+| 2026-12-20 | [Atlantis Native updated](https://macsourceports.com/sourceport/atlantisnative) | The build of Atlantis Native for the Atlantis series of games has been updated to version 1.0.5 of the project\n\nhttps://macsourceports.com/sourcepor… |
+| 2026-12-20 | [Memos #2026-12-19](https://blog.itaober.com/memos/memo_20261219094117_crxj4o) | 17:42 降温后来上这么一份肠粉加牛腩面，再喝上这么一杯免费的热豆浆（假装有图），享受。 22:36 好笑！ #我叫刘振东 |
+| 2026-12-19 | [科技资讯中文早报｜2026-12-20](https://versun.me/tech-news-daily-2026-12-20) | 值得关注 Anthropic 预告下一代 Opus 封锁预训练研究并设内部豁免，开发者以“去 Claude 许可”和退订运动回应 |
 | 2026-12-19 | [苏苏2027践行清单（2026.12.19）](https://blog.brmys.cn/practice-2027) | 关联主题:: 同级:: 2026-12-19_星期六 下一级:: 1、不要视图通过学习回避问题的解决 问自己，我的学习是在解决问题，还是在回避问题的解决？ 如果是解决问题，那么问题是什么？以及交付物事是什么？ 如果回答不上来，就是在回避。 2、不要沉迷于二阶工作 二阶工作，就是为真正工作做准备的工作… |
 | 2026-12-19 | [《关键时刻行动手册》01 遇到困境怎么办？](https://blog.brmys.cn/4-Archives/%E8%AF%AD%E9%9B%80%E7%9F%A5%E8%AF%86%E5%BA%93-2025.08.22/%E8%8B%8F%E8%8B%8F%E7%9A%84%E8%BE%93%E5%87%BA%E3%80%90Output%E3%80%91/002-%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0/002-%E5%90%B4%E5%86%9B%E6%9D%A5%E4%BF%A12/%E3%80%8A%E5%85%B3%E9%94%AE%E6%97%B6%E5%88%BB%E8%A1%8C%E5%8A%A8%E6%89%8B%E5%86%8C%E3%80%8B01-%E9%81%87%E5%88%B0%E5%9B%B0%E5%A2%83%E6%80%8E%E4%B9%88%E5%8A%9E%EF%BC%9F) | 01 遇到困境怎么办？.mp3 01 遇到困境怎么办？.pdf 笔记： 遇到困境时的三个错误做法： 1、第⼀种是赌徒⼼理： 当⼀个⼈开始以赌徒⼼理追求⽬标时，也会吸引来那些利⽤他的⼼理压⼒、迎合他的需要，趁机赚便宜的⼈。 2、第⼆种错误的做法是在成败还没有完全确定时，⼀看苗头不对，马上改变策略。 今… |
 | 2026-12-19 | [《吴军来信2》学习目录](https://blog.brmys.cn/4-Archives/%E8%AF%AD%E9%9B%80%E7%9F%A5%E8%AF%86%E5%BA%93-2025.08.22/%E8%8B%8F%E8%8B%8F%E7%9A%84%E8%BE%93%E5%87%BA%E3%80%90Output%E3%80%91/002-%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0/002-%E5%90%B4%E5%86%9B%E6%9D%A5%E4%BF%A12/%E3%80%8A%E5%90%B4%E5%86%9B%E6%9D%A5%E4%BF%A12%E3%80%8B%E5%AD%A6%E4%B9%A0%E7%9B%AE%E5%BD%95) | 发刊词-用一年时间，重建底层逻辑 《关键时刻行动手册》01 遇到困境怎么办？. |
@@ -161,8 +168,6 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-14 | [科技资讯中文早报｜2026-12-15](https://versun.me/tech-news-daily-2026-12-15) | 值得关注 OpenAI 发布 Skydive：语音驱动的常驻电脑操作 Agent OpenAI 在 ChatGPT macOS 桌面应用中推出 Skydive——一个常驻的 computer-use agent，通过语音或文字下达指令，可直接接管用户的电脑执行浏览、表格、邮件甚至游戏等任务，速度据称… |
 | 2026-12-14 | [New Release: F-15 Strike Eagle II](https://macsourceports.com/game/f15se2) | I think this may be the first flight simulator on the site. F-15 Strike Eagle II is what it says on the tin - a combat flight simulator where you pilo… |
 | 2026-12-14 | [Call to Power II updated](https://macsourceports.com/game/ctp2) | The build of Apolyton Call to Power II Source Code Project for Call to Power II has been updated to the latest code of the project |
-| 2026-12-14 | [Command & Conquer: Generals updated](https://macsourceports.com/game/cncgenerals) | The build of GeneralsX (for Command & Conquer: Generals) for Command & Conquer: Generals has been updated to version 1.5.0 of the project |
-| 2026-12-14 | [Command & Conquer: Generals - Zero Hour updated](https://macsourceports.com/game/cncgeneralszh) | The build of GeneralsX (for Command & Conquer: Generals - Zero Hour) for Command & Conquer: Generals - Zero Hour has been updated to version 1.5.0 of… |
 | 2026-12-14 | [Magic Carpet 2: The Netherworlds updated](https://macsourceports.com/game/magiccarpet2) | The build of remc2 for Magic Carpet 2: The Netherworlds has been updated to version 0.9.18.0-20261214 of the project |
 | 2026-12-14 | [AI 早报 2026-12-15：Dell’Oro：第三季度数据中心组件营收同比增长 202%，内存和存储涨价推高收入](https://www.jtxyh.com/daily/2026-12-15/) | 2026-12-15 AI 早报，共 21 条动态。Dell’Oro Group 估计，2026 年第三季度，全球数据中心服务器和存储系统所用半导体及组件营收同比增长 202%。Cloudflare 12月14日宣布，与一家未具名的美国头部 AI 公司签下七年期协议，总额超过 86 亿美元。 |
 | 2026-12-14 | [R#132 Token的回报](https://blog.sakanano.moe/journals/random_132) | 2026.12.08 ~ 2026.12.14 |
@@ -193,7 +198,6 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-13 | [iPhone 17](https://blog.moatkon.com/posts/2026/12/13/) | 裸机手感非常出色，很扎实。再一次感觉到很精致 系统交互和即时反馈到现在没有让我失望，每一次都恰到好处 屏幕调色在各种环境都适配的很好 全键盘打字可以盲打。以前不喜欢用全键盘，就是因为不准，但是苹果优化得很好。工程师一定研究了很久，下了一番功夫 Liquid Glass很棒，我全开了，如玻璃一样 标准… |
 | 2026-12-13 | [仇可报，爱难求](https://hux.ink/posts/clayface/) | 昨天去大沙河亲子骑行，在公园停好车，把两辆自行车从后备箱搬出来，结果骑了不到 500 米就下起雨来了。无奈又折返回去，把自行车重新搬回车上。娘俩去逛宜家，我干脆在车上补了个觉，最近睡眠实在太差了。 一个多小时后，风停了，雨顿了，我也充好电了。重新从后备箱把自行车搬出来，去大沙河–深圳湾放电。娘俩在前… |
 | 2026-12-13 | [Memos: 给 OMP 提交了一个小 PR](https://blog.yasking.org/a/1797172396) | 现在给开源项目提交 PR 门槛很低了，omp stats 的页面，有个 UI 统计图的布局，看着一直不对，我一直等着哪个版本修复，结果更新 … |
-| 2026-12-13 | [Atlantis Native updated](https://macsourceports.com/sourceport/atlantisnative) | The build of Atlantis Native for the Atlantis series of games has been updated to version 1.0.4 of the project\n\nhttps://macsourceports.com/sourcepor… |
 | 2026-12-13 | [大众点评新等级解读](https://blog.solazy.me/20261213/) | 今天闲聊两句大众点评的新等级 |
 | 2026-12-13 | [换了claude开发](https://cufezhusy.github.io/issue-32/) | 这两周研究了一下claude开发模拟城市游戏，觉得比较好的一点是claude code自己有个虚拟机，所以在周一到周五上班的时候我也能遥控claude干一些活，另外周末晚上坐在沙发上看电视的时候也能指挥claude干活。 如果我能坐时光机回去告诉18岁那时候玩模拟城市，对游戏里某些特性懊恼不已的自己… |
 | 2026-12-13 | [](https://versun.me/tweet-2132027529800376696) | 如果明天全球断网，你的电脑里有什么能帮你活下去？🤔 推荐一个很有意思的开源桌面软件 Lastbook：它把生存百科、离线地图（含水源/医院/避难所）和本地 AI 打包进了一个离线库（7.7GB 到 388GB 可选），哪怕在深山或极端断网环境下，也能随时向本地 AI 提问求生指南 https://l… |
@@ -209,34 +213,6 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-13 | [Weekly Issue-《信号》](https://zdyxry.github.io/2026/12/13/Weekly-Issue-Signal/) | 文章 技术 Did AI rediscover a cryptographic attack NSA had known since 2015? I suspect the Recent Discovery is not new, but a rediscovery. There has been… |
 | 2026-12-13 | [用 AI Agent 构建可游玩的三维建筑群](https://www.bmpi.dev/dev/playable-architectural-worlds/) | 记录在原版 Minecraft 中从单栋静态建筑一路做到 35.2 万格海岸哥特城堡与 640×640 古希腊海岛城邦的演进过程，以及每次真机试玩留在 Domain Harness 里的空间与物理检查。 |
 | 2026-12-13 | [iPhone 不用电脑也能装 IPA：SideInstaller 小白教程](https://zhcn.xyz/article/sideinstaller-iphone-ipa-no-computer-guide) | 不用越狱、不用电脑，iOS 27 的 iPhone 自己就能装 SideStore、LiveContainer 和自定义 IPA——SideInstaller，2,716 星的开源安装器，从装到续签一步一步跟着做。 |
-| 2026-12-12 | [](https://versun.me/tweet-2131901543335231671) | 所以现在 iOS 最好用的输入法是哪个？微信？豆包？还是啥 原文： X |
-| 2026-12-12 | [](https://versun.me/tweet-2131899403942461802) | 看了这么多的 OpenAI 6.3 Astra 评测，似乎表明了这个模型只适合做 3D，代码依旧不能碰 原文： X |
-| 2026-12-12 | [科技资讯中文早报｜2026-12-13](https://versun.me/tech-news-daily-2026-12-13) | 值得关注 GPT-6.3 Astra 发布次日：采用速度创纪录，官方“从未见过增长这么快” |
-| 2026-12-12 | [做对的事情和把事情做对](https://blog.brmys.cn/f-116) | 关联主题:: 同级:: 2026-12-12_星期六 下一级:: “做对的事情，把事情做对”这话我最早是从段永平那里知道的。 后来看段永平的访谈，才知道这话源于德鲁克。 段永平在大三的时候看到了德鲁克的这句话，对当时的自己触动很大。 彼得·德鲁克在《卓有成效的管理者》中还区分过「效能」和「效率」的区… |
-| 2026-12-12 | [Miniflux Debug Notes](https://blog.lhasa.icu/posts/technology/2026-12-13-miniflux-tombstone/) | 友链页突然空了一半，日志却没有任何报错 |
-| 2026-12-12 | [homelab:设置pve linux docker compose安装RSSHub、Miniflux、FreshRSS](https://dsx2016.com/setting-up-a-homelab-with-proxmox-virtual-environment-linux-docker-compose-to-install-rsshub-miniflux/) | 信息源 目前x，redit，hacknews以及youtube之类的信息源比较驳杂 想要整理自己的信息源，本文... homelab:设置pve linux docker compose安装RSSHub、Miniflux、FreshRSS 最先出现在 大师兄2016 。 |
-| 2026-12-12 | [AI 早报 2026-12-13：超进化智能发布自进化研究系统 Hypervolve，开源 RSI 评测基准 RSI-Compass](https://www.jtxyh.com/daily/2026-12-13/) | 2026-12-13 AI 早报，共 6 条动态。前上海人工智能实验室大模型中心负责人陈恺创办的超进化智能12月13日发布自进化研究系统 Hypervolve，并开源递归自我改进（RSI）评测基准 RSI-Compass。12月13日，首尔经济日报援引创投与投行人士称，三星电子正积极考虑通过三星催化… |
-| 2026-12-12 | [用 AI 赚钱的 10 种方法：成本降了九成，客户付的价格没变](https://gugegt.com/10-ways-to-make-money-with-ai.html) | 海外创作者圈最近流传一份清单，讲 10 种用 AI 赚钱的方法。 我看完觉得核心就一句话：做东西的成本两年降了九成多，客户付的价格几乎没变。 水管工还花 2000 美元做网站，品牌还花 300 美元买一条 30 秒视频，播客主还每月付 1500 美元找人切片。你站在中间，用 AI 当员工，赚这个差价… |
-| 2026-12-12 | [周末流水账 1212](https://blog.solazy.me/20261212/) | 又是一个周六 |
-| 2026-12-12 | [New Release: Cytadela](https://macsourceports.com/game/cytadela) | Similar to how Marathon was created to fill the gap of not having DOOM on the Macintosh, Cytadela ( Citatel in some countries) was designed to fill th… |
-| 2026-12-12 | [115网盘被喊了十几年“跑路”，为什么还没跑？](https://blog.mzh.ren/zh/posts/2026/12/115-netdisk/) | 最近 115 网盘又搞活动：按注册年数乘以 5TB 送空间，900 块钱能买 18 年 VIP。 这两个活动我也收录到“赛博鸡蛋”了：https://www.saibojidan.com/ |
-| 2026-12-12 | [使用 AI Agent 进行科研的一些经历总结](https://eduardoqian.com/archives/shi-yong-ai-agent-jin-xing-ke-yan-de-yi-xie-jing-li-zong-jie) | 在前文提到过，我暑假期间在学校的项目组做了一些 Research Assistant 的工作。研究内容主要是 PD 分离下推理系统的调度能耗节约问题。 经历 我们的研究流程实际上是基于现有的论文内容出发。已经有了针对非 P/D 分离下的能耗模型预测的现有内容。所以我们首先要做的是验证这个模型在 P/ |
-| 2026-12-12 | [Quetoo updated](https://macsourceports.com/game/quetoo) | The build of Quetoo has been updated to version v1.0.150 of the project |
-| 2026-12-12 | [No One Lives Forever 2: A Spy in H.A.R.M.'s Way updated](https://macsourceports.com/game/nolf2) | The build of NOLF2 for Mac for No One Lives Forever 2: A Spy in H.A.R.M.'s Way has been updated to version 0.7.6 of the project |
-| 2026-12-12 | [homelab: pve linux设置ShellCrash](https://dsx2016.com/homelab-setting-up-shellcrash-in-a-pve-linux-vm/) | ShellCrash usb转网口的硬件没有找到，所以换一种方案 就是使用linux软件来设置网络 参考项目 ... homelab: pve linux设置ShellCrash 最先出现在 大师兄2016 。 |
-| 2026-12-12 | [](https://versun.me/tweet-2131694511529300020) | 国内安卓手机的 FCM 通知服务实在是太不稳定了，经常断连收不到通知 试过各种方法，就差 root 刷机了😭😭 不想回苹果呀，还有什么办法吗 — Versun 还是回归苹果了，唉😂 原文： X |
-| 2026-12-12 | [人类会在人工智能毁灭人类之前毁灭自己](https://www.geedea.pro/article/human-eats-itself/) | 距《 声势浩大的知识产权盗窃 》发布还不到两个月，这群不要脸的家伙又回来了。这次他们没有把我的 CPU 打到居高不下，而是直接把我的整台机器打爆了，Ping 不通，重启后甚至启动失败，因为文件系统损坏了——我说的就是大家都大喊「真是太好用啦！」「现在有 “AI” 了」「“AI” 只是工具」的对象，抢… |
-| 2026-12-12 | [Duke Nukem 3D updated](https://macsourceports.com/game/duke3d) | The build of EDuke32 for Duke Nukem 3D has been updated to the latest code of the project |
-| 2026-12-12 | [Ion Fury updated](https://macsourceports.com/game/ionfury) | The build of EDuke32 for Ion Fury has been updated to the latest code of the project |
-| 2026-12-12 | [Ion Fury: Aftershock updated](https://macsourceports.com/game/ionfuryaftershock) | The build of EDuke32 for Ion Fury: Aftershock has been updated to the latest code of the project |
-| 2026-12-12 | [Memos: 近期使用 Agents 的一些想法](https://blog.yasking.org/a/1797064090) | 卸载「乱七八糟」的 Skills。 彼时蜜糖，此时砒霜。我把 20 多个全局 Skills 删到只剩不到 5 个，只留真正需要的，并有意识地定期更新。现在 … |
-| 2026-12-12 | [某AI陪聊网站无限制注册账号漏洞（二）](https://www.liesauer.net/blog/post/1065.html) | 继 [某AI陪聊网站无限制注册账号漏洞（一）](https://www.liesauer.net/blog/post/1061.html "某AI陪聊网站无限制注册账号漏洞（一）") ，又挖出一... |
-| 2026-12-12 | [homelab：x86小主机 pve openwrt 软路由](https://dsx2016.com/homelab-x86-mini-pc-with-pve-and-openwrt-soft-router/) | openwrt 在x86迷你小主机 pve上设置 openwrt 因为是单网口的原因，所以需要使用usb转网口... homelab：x86小主机 pve openwrt 软路由 最先出现在 大师兄2016 。 |
-| 2026-12-12 | [某AI陪聊网站无限制注册账号漏洞（一）](https://www.liesauer.net/blog/post/1061.html) | 注册时无需任何其他辅助认证（邮箱、手机、社交软件等），而且验证码为最基础的四位无（轻）干扰数字字母版本，可以本地部署任意一个验证码识别模型均可轻松识别。可以大批量注册僵尸账号进行签到薅羊毛。 ... |
-| 2026-12-12 | [草茎顶着的世界](https://www.hecaitou.com/2026/12/a-world-held-up-by-a-blade-of-grass.html) | 我不知道这么讲合适不合适：技术让今天的生活越来越便利，人和人之间的联系越来越紧密，但是世界却因此变得更为脆弱。因为这一切都建立在信息处理技术上，而信息处理实际上又依赖于服务器。当我们把生活里的一切交出去越多，对技术的依赖就越强，生活本身就变得越脆弱。 昨天当我打开 Apple Music 准备播放歌… |
-| 2026-12-12 | [面孔贩卖机](https://mobius.blog/26472.html) | 我不喜欢地铁，呆滞的人们随着车厢摇晃着，他们的脸上看不出任何情感，这是这些人每天的面孔，他们因为工作，必须带着 […] |
-| 2026-12-12 | [佩恩先生](https://www.geedea.pro/library/2026/monsieur-pain/) | 一本情节并不明晰的悬疑小说，挺好品的但读起来可能有些无聊（这并不是缺点）。说是悬疑，原因是小说的确制造了很多疑点，但这些疑点到最后似乎都只是巧合，再加上了主角佩恩先生自己的妄想。小说进行到最后，眩晕、失落和空洞感会更强烈，波拉尼奥的文学底色依然贯穿这部小说。 小说大概是有隐喻的，波拉尼奥在本书的手记… |
-| 2026-12-12 | [New Release: Space Empires IV](https://macsourceports.com/game/spaceempires4) | Space Empires IV is a turn-based space 4X game that goes deep: you explore a galaxy connected by warp points, colonize planets, research a huge tech t… |
 
 ## Vibe Coding
 
