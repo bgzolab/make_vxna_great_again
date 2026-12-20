@@ -27,12 +27,26 @@ Blocked domains are skipped during fetch and excluded from README and status out
 
 | Date | Title | Summary |
 | --- | --- | --- |
+| 2026-12-20 | [Warcraft II: Tides of Darkness updated](https://macsourceports.com/game/warcraft2) | The build of Wargus for Warcraft II: Tides of Darkness has been updated to version 3.3.3-20261220 of the project |
+| 2026-12-20 | [Warcraft: Orcs & Humans updated](https://macsourceports.com/game/warcraft) | The build of War1gus for Warcraft: Orcs & Humans has been updated to version 3.3.3-20261220 of the project |
+| 2026-12-20 | [Dungeon Keeper updated](https://macsourceports.com/game/dungeonkeeper) | The build of KeeperFX for Dungeon Keeper has been updated to the latest code of the project |
+| 2026-12-20 | [Dune II updated](https://macsourceports.com/game/dune2) | The build of Dune II - The Maker for Dune II has been updated to version 0.8.5-20261220 of the project |
+| 2026-12-20 | [Xash3D FWGS updated](https://macsourceports.com/sourceport/xash3d-fwgs) | The build of Xash3D FWGS for the Half-Life series of games has been updated to the latest code of the project\n\nhttps://macsourceports.com/sourceport… |
+| 2026-12-20 | [我把认真留给了工作，留给生活的却是「差不多」](https://blog.tjdata.site/posts/ordinary-days.html) | 从处理小事时的两种状态，想到喜欢的富士 X100VI，还有我希望怎样度过接下来的三年。 |
+| 2026-12-20 | [Rune updated](https://macsourceports.com/game/rune) | The build of Open Rune for Rune has been updated to version 1.2.23 of the project |
+| 2026-12-20 | [睡好觉；拉好屎](https://kaix.in/2026/1220/) | 不敢想象，我要分享养生经验，我太太知道的话怕是要笑了。不过笑也无妨，人对自己并不擅长的领域也会有些看法；我对所谓养生的看法就是，追求睡好觉，拉好屎。但在具体实践中，我对前人经验还是一概不闻不问的，只求小幅优化，方法也相当朴素。 说是朴素，但也为此专门买了个 Google Fitbit Air 来做效… |
+| 2026-12-20 | [南方御冬神器](https://www.hecaitou.com/2026/12/winter-lifesavers-for-the-south.html) | 这几天南方普降雨雪，让我想起之前曾经讨论过南方御冬神器。当时我记得自己是推荐了石墨烯地垫，刚才又看了一下，价格和当年比已经彻底降到了地板。 它的原理和电热毯差不多，只不过是用在客厅，通常放在沙发和电视柜之间，直接铺在地上，通电之后会持续发热。南方冬天坐在上面，背靠沙发，最好再披一条薄被，就可以看电视… |
+| 2026-12-20 | [](https://versun.me/tweet-2134527212552597931) | 昨晚睡前给 Antigravity 留了句“突破了就帮我提交，名字填 Jingzhou Xu，备注 Max”，说完就去睡了。 醒来发现我的名字已经出现在在达姆施塔特 SVP Challenge 名人堂里。 真是神奇的体验…… 另外 Gemini 是真的很活泼 https://www.latticec… |
+| 2026-12-20 | [New Release: Flashback](https://macsourceports.com/game/flashback) | Flashback (released in the US as Flashback: The Quest for Identity ) is a cinematic platformer from Delphine Software, the same studio that did Anothe… |
+| 2026-12-20 | [Call to Power II updated](https://macsourceports.com/game/ctp2) | The build of Apolyton Call to Power II Source Code Project for Call to Power II has been updated to the latest code of the project |
+| 2026-12-20 | [esp32 cyd 2.8寸 3.5寸 web radio 固件 说明文档](https://dsx2016.com/esp32-cy-d-2-8-inch-and-3-5-inch-web-radio-firmware-guide/) | speak喇叭 web电台需要cyd接外设speak喇叭 也就是cyd上的2口接线端子speak接口 设置wi... esp32 cyd 2.8寸 3.5寸 web radio 固件 说明文档 最先出现在 大师兄2016 。 |
 | 2026-12-20 | [Command & Conquer: Generals updated](https://macsourceports.com/game/cncgenerals) | The build of GeneralsX (for Command & Conquer: Generals) for Command & Conquer: Generals has been updated to version 1.5.1 of the project |
 | 2026-12-20 | [Command & Conquer: Generals - Zero Hour updated](https://macsourceports.com/game/cncgeneralszh) | The build of GeneralsX (for Command & Conquer: Generals - Zero Hour) for Command & Conquer: Generals - Zero Hour has been updated to version 1.5.1 of… |
 | 2026-12-20 | [New Release: Chasm: The Rift](https://macsourceports.com/game/chasmtherift) | I honestly can't tell if I had heard of this game before or if I'm confusing it with another game with a similar name. Part of that era where we had t… |
 | 2026-12-20 | [≡ 025｜赋予意义有何意义？](https://mobius.blog/26948.html) | 这周的博客没啥好聊的，明显就是为了年底休息开的“天窗”。就跟综艺节目提前录制过年节目一样，看上去大家热热闹闹地 […] |
 | 2026-12-20 | [Atlantis Native updated](https://macsourceports.com/sourceport/atlantisnative) | The build of Atlantis Native for the Atlantis series of games has been updated to version 1.0.5 of the project\n\nhttps://macsourceports.com/sourcepor… |
 | 2026-12-20 | [Memos #2026-12-19](https://blog.itaober.com/memos/memo_20261219094117_crxj4o) | 17:42 降温后来上这么一份肠粉加牛腩面，再喝上这么一杯免费的热豆浆（假装有图），享受。 22:36 好笑！ #我叫刘振东 |
+| 2026-12-20 | [我的交易系统 v9B](https://www.bmpi.dev/self/my-trading-system-v9b/) | 11 月 2 日，我刚买了一笔半导体 ETF。第二天开盘前，自己写的程序通知我清仓。从一张 Excel 仓位表到今天的交易系统 v9B，花了十年，有些问题还是等真金白银投进去才碰到。 |
 | 2026-12-19 | [科技资讯中文早报｜2026-12-20](https://versun.me/tech-news-daily-2026-12-20) | 值得关注 Anthropic 预告下一代 Opus 封锁预训练研究并设内部豁免，开发者以“去 Claude 许可”和退订运动回应 |
 | 2026-12-19 | [苏苏2027践行清单（2026.12.19）](https://blog.brmys.cn/practice-2027) | 关联主题:: 同级:: 2026-12-19_星期六 下一级:: 1、不要视图通过学习回避问题的解决 问自己，我的学习是在解决问题，还是在回避问题的解决？ 如果是解决问题，那么问题是什么？以及交付物事是什么？ 如果回答不上来，就是在回避。 2、不要沉迷于二阶工作 二阶工作，就是为真正工作做准备的工作… |
 | 2026-12-19 | [《关键时刻行动手册》01 遇到困境怎么办？](https://blog.brmys.cn/4-Archives/%E8%AF%AD%E9%9B%80%E7%9F%A5%E8%AF%86%E5%BA%93-2025.08.22/%E8%8B%8F%E8%8B%8F%E7%9A%84%E8%BE%93%E5%87%BA%E3%80%90Output%E3%80%91/002-%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0/002-%E5%90%B4%E5%86%9B%E6%9D%A5%E4%BF%A12/%E3%80%8A%E5%85%B3%E9%94%AE%E6%97%B6%E5%88%BB%E8%A1%8C%E5%8A%A8%E6%89%8B%E5%86%8C%E3%80%8B01-%E9%81%87%E5%88%B0%E5%9B%B0%E5%A2%83%E6%80%8E%E4%B9%88%E5%8A%9E%EF%BC%9F) | 01 遇到困境怎么办？.mp3 01 遇到困境怎么办？.pdf 笔记： 遇到困境时的三个错误做法： 1、第⼀种是赌徒⼼理： 当⼀个⼈开始以赌徒⼼理追求⽬标时，也会吸引来那些利⽤他的⼼理压⼒、迎合他的需要，趁机赚便宜的⼈。 2、第⼆种错误的做法是在成败还没有完全确定时，⼀看苗头不对，马上改变策略。 今… |
@@ -57,9 +71,7 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-19 | [完美邮箱宣布停止运营](https://www.mailer.su/article/perfect-world-mail-sunset/) | 完美世界旗下的个人电子邮件服务「完美邮箱」宣布将于 2027 年 1 月 18 日停止运营, 数据请求受理期限最后截止为 2027 年 3 月 18 日. |
 | 2026-12-19 | [Quake II updated](https://macsourceports.com/game/quake2) | The build of Yamagi Quake II for Quake II has been updated to version 8.80 of the project |
 | 2026-12-19 | [Might and Magic VII: For Blood and Honor updated](https://macsourceports.com/game/mightandmagic7) | The build of OpenEnroth for Might and Magic VII: For Blood and Honor has been updated to the latest code of the project |
-| 2026-12-19 | [Dune II updated](https://macsourceports.com/game/dune2) | The build of Dune II - The Maker for Dune II has been updated to version 0.8.5-20261219 of the project |
 | 2026-12-19 | [Descent 3 updated](https://macsourceports.com/game/descent3) | The build of Descent 3 by Outrage Entertainment for Descent 3 has been updated to the latest code of the project |
-| 2026-12-19 | [Xash3D FWGS updated](https://macsourceports.com/sourceport/xash3d-fwgs) | The build of Xash3D FWGS for the Half-Life series of games has been updated to the latest code of the project\n\nhttps://macsourceports.com/sourceport… |
 | 2026-12-19 | [Ultimate Lemmings updated](https://macsourceports.com/sourceport/ultimatelemmings) | The build of Ultimate Lemmings for the Lemmings series of games has been updated to version v3.4 of the project\n\nhttps://macsourceports.com/sourcepo… |
 | 2026-12-19 | [Total Annihilation updated](https://macsourceports.com/game/totalannihilation) | The build of Open Annihilation for Total Annihilation has been updated to version v0.9.8 of the project |
 | 2026-12-19 | [周末流水账 1219](https://blog.solazy.me/20261219/) | 周末愉快 |
@@ -73,12 +85,10 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-19 | [](https://versun.me/tweet-2134088541357678609) | 🚨 OPEN MODEL ALERT 🚨 1/ muse glimmer 1.5 is here as our next open model! same 30b architecture as glimmer 1.0, but with a massive leap in performance.… |
 | 2026-12-19 | [你的博客值多少钱？Blog Worth](https://liudon.com/posts/blog-worth/) | 借助 AI 做了个开源的博客估价工具 Blog Worth：输入博客网址，基于公开写作数据估算身价，支持双人对战与排行榜。 |
 | 2026-12-19 | [如何从苹果官网购买美区礼品卡](https://razeen.me/posts/how-to-buy-us-apple-gift-card/) | 分享在支付宝 Pockyt 长期处于补货中的情况下，如何直接通过苹果官网使用信用卡或 Apple Pay 购买美区苹果礼品卡的步骤，包括邮箱填写、游客结算、遇到 404 页面排查及免税地址填写等实操说明。 |
-| 2026-12-18 | [New Release: Rune](https://macsourceports.com/game/rune) | One of my favorite pieces of Trivia is that Ion Storm was so confident Daikatana was going to be a hit, they went ahead and announced Daikatana II bef… |
 | 2026-12-18 | [科技资讯中文早报｜2026-12-19](https://versun.me/tech-news-daily-2026-12-19) | 值得关注 Redis 确认 GitHub 入侵波及 APT 签名密钥，旧 key 固定用户遭遇 NO_PUBKEY |
 | 2026-12-18 | [](https://versun.me/tweet-2134063991127421170) | Gemini Helium brings best-in-class intelligence with speed and efficiency for high volume workflows https://x.com/i/article/2133966452306710528 — Goog… |
-| 2026-12-18 | [Dungeon Keeper updated](https://macsourceports.com/game/dungeonkeeper) | The build of KeeperFX for Dungeon Keeper has been updated to the latest code of the project |
 | 2026-12-18 | [DOOM for the 3DO updated](https://macsourceports.com/game/doom3do) | The build of BurgerDoom for DOOM for the 3DO has been updated to version 2.0.2 of the project |
-| 2026-12-18 | [AI 早报 2026-12-19：人工智能产业科协在杭州成立，阿里云牵头、首批 47 家单位加入](https://www.jtxyh.com/daily/2026-12-19/) | 2026-12-19 AI 早报，共 21 条动态。12 月 19 日，人工智能产业科协在杭州云谷中心揭牌。12 月 19 日，北京人形机器人创新中心在亦庄举行的全球生态伙伴大会上启动「共生计划」。12月19日，世界人工智能合作组织理事会全体会议在上海举行，外交部长王毅出席并致辞，宣布该组织正式投入… |
+| 2026-12-18 | [AI 早报 2026-12-19：世界人工智能合作组织在上海正式实体化运行，首任秘书长已任命](https://www.jtxyh.com/daily/2026-12-19/) | 2026-12-19 AI 早报，共 21 条动态。12 月 19 日，世界人工智能合作组织理事会在上海召开首次全体会议。路透社 12 月 19 日报道，接受采访的印度六所大学均称，本轮本校学生获 IT 企业招聘的情况明显转弱。据中央社 12 月 19 日报道，台湾经济主管部门表示，将分析涉事厂商的… |
 | 2026-12-18 | [2026游戏短评](https://elmagnifico.tech/2026/12/19/Game-Comment7/) | Foreword 又到了一年一度短评环节，今年玩了很多挂机游戏、还有一些搜打撤类型的游戏 Steam 自建的 2026 年游戏回顾： https://store.steampowered.com/replay/76561198094167163/2026 和去年比差不少。今年 Replay 记到 1… |
 | 2026-12-18 | [New Release: C-Dogs](https://macsourceports.com/game/cdogs) | C-Dogs is a freeware DOS top-down shooter by Ronny Wester, the sequel to his Cyberdogs . You run and gun through mission-based campaigns, either solo… |
 | 2026-12-18 | [New Release: Dink Smallwood](https://macsourceports.com/game/dinksmallwood) | Dink Smallwood is a top-down action RPG starring a pig farmer whose house burns down, sending him off to stop an evil cult and save the kingdom. It pl… |
@@ -124,8 +134,6 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-17 | [说王即王菲，是名王菲](https://www.hecaitou.com/2026/12/Merely Called Faye Wong.html) | 这两天一直在循环王菲的新专辑《是名王菲》。按照我的个人标准，这就是好专辑的证据---能循环下去而不会伸手点关闭。 我算是赶上了好时候。王菲出了新专辑（严格说是 EP，我知道了，不用纠正了），而且是免费放在流媒体上，我刚好又有免费送的会员。然后还在听王菲的人都开始气血衰微，不是以一群血气方刚的青少年为… |
 | 2026-12-17 | [homelab：磁盘空间和数据恢复](https://dsx2016.com/homelab-disk-space-and-data-recovery/) | 数据恢复 5t的移动硬盘花了45个小时扫描，终于扫描完毕 一共恢复了1t的视频，但是最核心的视频没有被恢复，还... homelab：磁盘空间和数据恢复 最先出现在 大师兄2016 。 |
 | 2026-12-17 | [New Release: Jump 'n Bump](https://macsourceports.com/game/jumpnbump) | Jump 'n Bump is a 1998 freeware DOS game where up to four bunnies hop around a level trying to land on each other's heads, which squishes the victim i… |
-| 2026-12-17 | [New Release: Warcraft: Orcs & Humans](https://macsourceports.com/game/warcraft) | Warcraft: Orcs & Humans is the first game in the Warcraft series and it definitely reflects the games of the day - namely that the RTS was a relativel… |
-| 2026-12-17 | [Warcraft II: Tides of Darkness updated](https://macsourceports.com/game/warcraft2) | The build of Wargus for Warcraft II: Tides of Darkness has been updated to version 3.3.3-20261216 of the project |
 | 2026-12-17 | [用价格行为百科全书读懂开盘到午盘：Brad Wolff 的二元决策与早盘剧本](https://blog.forecho.com/brad-wolff-open-to-midday-encyclopedia-guide.html) | 引言 看完了 Brooks Trading Course 频道里 Brad Wolff 的那场公开课—— Using Encyclopedia on the Open, Opening Range, and up to Midday ，感触挺深的。 我自己以前学 Al Brooks 价格行为学时，也… |
 | 2026-12-17 | [读完《如何掌握金钱的游戏》，我给自己写了一份财富操作手册](https://depp.wang/2026/wealth-day/) | 12 月 8 日，Noah 在 X 上发了一篇长文，叫《如何掌握金钱的游戏》。全文读下来大概要半个小时。我看的时候，发出来还不到十天，页面上的浏览量已经有三千多万了。我也把这篇文章翻译成了中文。 原文 · 中文译文 文章里的投资思路其实跟我以前听过的差不多，比如定期买费率低的指数基金、别借钱炒股。读… |
 | 2026-12-17 | [如何掌握金钱的游戏](https://depp.wang/2026/money-game/) | 这篇文章是我用 Antigravity Gemini 4 Neon(Low) 翻译的。原文是 Noah（@antibearthesis）在 X 上发表的 《How to Master the Game of Money》 。 一页纸，每年一天，用一生去复利。 很多人都有过这样的时刻：某个握着你薪水生… |
@@ -167,7 +175,6 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-15 | [近期 Plog](https://blog.itaober.com/posts/plog) | 最近被 AI 抢走了所有的注意力，始终无法沉下心来写点什么。这事又不想让 AI 代劳，那就先发几张照片吧。 |
 | 2026-12-14 | [科技资讯中文早报｜2026-12-15](https://versun.me/tech-news-daily-2026-12-15) | 值得关注 OpenAI 发布 Skydive：语音驱动的常驻电脑操作 Agent OpenAI 在 ChatGPT macOS 桌面应用中推出 Skydive——一个常驻的 computer-use agent，通过语音或文字下达指令，可直接接管用户的电脑执行浏览、表格、邮件甚至游戏等任务，速度据称… |
 | 2026-12-14 | [New Release: F-15 Strike Eagle II](https://macsourceports.com/game/f15se2) | I think this may be the first flight simulator on the site. F-15 Strike Eagle II is what it says on the tin - a combat flight simulator where you pilo… |
-| 2026-12-14 | [Call to Power II updated](https://macsourceports.com/game/ctp2) | The build of Apolyton Call to Power II Source Code Project for Call to Power II has been updated to the latest code of the project |
 | 2026-12-14 | [Magic Carpet 2: The Netherworlds updated](https://macsourceports.com/game/magiccarpet2) | The build of remc2 for Magic Carpet 2: The Netherworlds has been updated to version 0.9.18.0-20261214 of the project |
 | 2026-12-14 | [AI 早报 2026-12-15：Dell’Oro：第三季度数据中心组件营收同比增长 202%，内存和存储涨价推高收入](https://www.jtxyh.com/daily/2026-12-15/) | 2026-12-15 AI 早报，共 21 条动态。Dell’Oro Group 估计，2026 年第三季度，全球数据中心服务器和存储系统所用半导体及组件营收同比增长 202%。Cloudflare 12月14日宣布，与一家未具名的美国头部 AI 公司签下七年期协议，总额超过 86 亿美元。 |
 | 2026-12-14 | [R#132 Token的回报](https://blog.sakanano.moe/journals/random_132) | 2026.12.08 ~ 2026.12.14 |
