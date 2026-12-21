@@ -27,11 +27,18 @@ Blocked domains are skipped during fetch and excluded from README and status out
 
 | Date | Title | Summary |
 | --- | --- | --- |
+| 2026-12-21 | [Deadline 是第一生产力](https://blog.solazy.me/20261221/) | 刚才把最后一版 Keynote 改完，顺手打好 App 的新安装包，抬头看表才意识到，今天真是硬生生把一天掰成了四天在过。 这周我只有周一这一天待在杭州。明天就要飞深圳，后天是公司组织的闭门沙龙，要当着存量客户的面发布一款新产品，并直接邀请他们进内测。比较要命的是，这个新产品从最早的形态设计、代码开… |
+| 2026-12-21 | [R#133 极端化](https://blog.sakanano.moe/journals/random_133) | 2026.12.15 ~ 2026.12.21 |
 | 2026-12-21 | [23个概念帮助你理解人性、认识自我、分析他人](https://blog.brmys.cn/human-nature-23) | 源于X帖子：x.com/girisimcihisler/status/2134547850847813815 |
+| 2026-12-21 | [Year review 2026 回顾](https://blog.est.im/2026/stdout-45) | 今年是AI发展疯狂的一年，发生了太多的事，也是总结下吧。 一共写了109篇blog（包括这一篇），不知饿到是不是2026年最后一篇 输入26篇，输出45篇，出入39篇（有的没写好就没发） github最扯，因为许愿就能开发了，所以到处挖坑 新建repo 30，有推送的仓库 41，积累了44颗标星 汇… |
+| 2026-12-21 | [](https://versun.me/tweet-2135007117082034239) | GPT 的订阅根本就不能用，OpenAI 再吹也不能用 我从 8 月就开始跟踪 OpenAI 的服务质量了，你都不敢想一个订阅能被他们玩出多少花来。降智限速调额度各种操作，甚至每周都在变。 — FeiZ 是的，我从 tipo疯狂重置的时候就发现了然后退订 openai 这种给假酒的，比不给还要恶心… |
+| 2026-12-21 | [Bye Arc](https://ameow.xyz/archives/bye-arc) | 好久不见。 「明天是你访问 Arc 的最后一天。」 虽然 Arc 已经被放弃维护了很久，但是自从它火起来之后我就一直在使用，居然已经使用了三年多了。 于是在这最后一天，我清空了 Arc 中全部没有来得及咀嚼的网页（是的，这也是最近博客一直没有更新的原因，未读的文章越堆越多，却一直提不起兴趣去看），去… |
+| 2026-12-21 | [AI 正在重构人类认识世界的方式](https://haoluobo.com/2026/12/ai-is-reshaping-the-way-humans-understand-the-world/) | 近期 GPT-6.3 Astra 发布，将多模态模型的能力提到了新的高度。AI不但可以阅读、可以看、甚至还可以 […] |
 | 2026-12-21 | [PCDN 刷流量怎么办：让 AI 自动出 IP/ASN 黑名单](https://blog.renfei.net/posts/1626402130325676147) | 被 PCDN 刷流量之后，我把阿里云 ESA 访问日志交给 AI Agent 分析，自动找出恶意 IP 段和 ASN 并生成黑名单。24 小时拦下 96.04 万次访问，误杀率约 0.0227%。文末附完整 IP / ASN 黑名单，可直接复制比对。 |
 | 2026-12-21 | [S.T.A.L.K.E.R.: Call of Pripyat updated](https://macsourceports.com/game/stalkercop) | The build of OpenXRay (S.T.A.L.K.E.R.: Call of Pripyat) for S.T.A.L.K.E.R.: Call of Pripyat has been updated to the latest code of the project |
 | 2026-12-21 | [Call to Power II updated](https://macsourceports.com/game/ctp2) | The build of Apolyton Call to Power II Source Code Project for Call to Power II has been updated to the latest code of the project |
 | 2026-12-21 | [Might and Magic VII: For Blood and Honor updated](https://macsourceports.com/game/mightandmagic7) | The build of OpenEnroth for Might and Magic VII: For Blood and Honor has been updated to the latest code of the project |
+| 2026-12-21 | [](https://versun.me/tweet-2134946931147415651) | 为啥都在转发这个人的文章，是新的商单吗😂 原文： X |
 | 2026-12-21 | [Dungeon Keeper updated](https://macsourceports.com/game/dungeonkeeper) | The build of KeeperFX for Dungeon Keeper has been updated to the latest code of the project |
 | 2026-12-21 | [Dune II updated](https://macsourceports.com/game/dune2) | The build of Dune II - The Maker for Dune II has been updated to version 0.8.5-20261221 of the project |
 | 2026-12-21 | [耶诞、圣诞，和洋节](https://mobius.blog/27329.html) | 先说耶诞，其实就是圣诞，不过是因为当时蒋介石政府，命令禁止台湾社会过“圣诞节”，最后民间就搞出了个“耶诞”的说 […] |
@@ -66,7 +73,9 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-20 | [移民局系统出错，签证申请批了两次，能退款吗？](https://www.ozexplorers.com/%E6%BE%B3%E6%B4%B2%E7%94%9F%E6%B4%BB/2026/12/20/a-system-glitch-got-my-visa-granted-twice-can-i-get-a-refund.html) | 众所周知，155 签证（Resident Return Visa）在 2026 年 7 月的时候，从 490 刀暴涨到 1475 刀。 我要趁着圣诞和元旦两周假期回国，碰巧我的 155 签证旅行有效期也过了，于是在上周开始着手申请，按理说，应该是机器审核，提交后自动下签的。 然而，意外发生了。 |
 | 2026-12-20 | [2026年十大社会新闻民生事件](https://www.quji.org/archives/9060?pk_campaign=feed&pk_kwd=2026%25e5%25b9%25b4%25e5%258d%2581%25e5%25a4%25a7%25e7%25a4%25be%25e4%25bc%259a%25e6%2596%25b0%25e9%2597%25bb%25e6%25b0%2591%25e7%2594%259f%25e4%25ba%258b%25e4%25bb%25b6) | 每到年底，各类官方榜单总是充斥着宏大叙事与亮眼数据。但如果把视线拉回普通人的日常生活，这一年真正让人焦虑、愤怒、痛心、反复讨论的，往往是那些具体而微的切身之痛。这些新闻都被压在了宏大叙事里，我就是记忆一下我的2026！ |
 | 2026-12-20 | [让 Agent 查生产故障，靠的不是排障 Prompt，是证据链](https://atbug.com/agent-incident-analysis-evidence-chain/) | TL;DR 把日志、CI/CD、代码、Issue/PR 和文档包成 CLI，要求每步交出可复查证据，故障分析才不靠猜。 3R 恢复之后，故障分析最先暴露反馈缺口 故障分析是个伴随整个职业生涯的事。 开发和测试环境的故障还好说，现场随时能重来，大可以慢慢验证。生产环境不一样：业务压力压在头上，现场稍纵… |
+| 2026-12-20 | [AI 早报 2026-12-21：OpenAI 推出 Voyager 定向计划，首个模型 GPT-Ada 只向少数伙伴开放](https://www.jtxyh.com/daily/2026-12-21/) | 2026-12-21 AI 早报，共 9 条动态。OpenAI 12 月 21 日推出 Voyager 计划，按具体用例审核，向少数企业和研究机构开放尚未公开发布的模型，首个是 GPT-Ada，可经 Codex、OpenAI API 和合作平台使用，AMD、Shopify、Epic Games 等已… |
 | 2026-12-20 | [HyperOS4 移植包问题排查和修正](https://elmagnifico.tech/2026/12/21/HyperOS4-Fix/) | Foreword 上一篇改纯黑主题的时候，最后遇到两个问题没处理，现在用了一段时间又遇到一些新问题，打算一起处理一下 刷机包 https://1829428507.share.123pan.cn/123pan/FqHcjv-sFIUh 手机上这套系统，是酷安 KameYuki 基于小米 17（pud… |
+| 2026-12-20 | [做了 gap 博主，还算在 gap 吗](https://blog.solazy.me/20261220/) | 最近貌似 gap 博主这个赛道真的卷了起来 |
 | 2026-12-20 | [又见经典：呼兰河旁的孤影](https://blog.mfwt.top/index.php/archives/1831/) | 这抽象的学校要求每学期借书五本，每月至少一本，而且学期末还要交一份1500字的读书笔记，不做的还要影响什么文体分。抽象想法用抽象的办法去落实，抽象到家了。不过，这倒是一个小契机，既然学校整这种活... |
 | 2026-12-20 | [长日将尽](https://hux.ink/posts/the-remains-of-the-day/) | 前不久断断续续读完了石黑一雄的小说《长日将尽》。小说以英国老管家史蒂文斯为期六天的独自驾车旅行为主线，借由旅途中的所见所闻，回顾了他在达林顿府供职三十余年的经历。故事情节不算复杂，甚至有些平淡，大部分篇幅都是史蒂文斯对于过往人事的回忆，以及对于管家这一职业的种种论述。 读这本书的时候，有好几次忍不住… |
 | 2026-12-20 | [](https://versun.me/tweet-2134631673937776871) | 想不到一个 iOS 浏览器还能玩出这么多花样 https://lens.maximos.work/ 原文： X |

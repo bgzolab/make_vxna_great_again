@@ -1,10 +1,52 @@
 [
   {
+    "title": "Deadline 是第一生产力",
+    "url": "https://blog.solazy.me/20261221/",
+    "date": "2026-12-21T15:40:00Z",
+    "description": "刚才把最后一版 Keynote 改完，顺手打好 App 的新安装包，抬头看表才意识到，今天真是硬生生把一天掰成了四天在过。 这周我只有周一这一天待在杭州。明天就要飞深圳，后天是公司组织的闭门沙龙，要当着存量客户的面发布一款新产品，并直接邀请他们进内测。比较要命的是，这个新产品从最早的形态设计、代码开发，到最后的商业落地，目前基本上只有我一个人扛。为了不至于周一直接崩盘，上周末在南浔万豪 staycation 的时候，我趁着清静先憋出了 Keynote 的初版。本以为今天能稍微从容一点，结果一进公司，节奏直接拉满。 上午先把新入职的 3 个同事的试用期阶段目标定下来，发邮件逐一拿到确认，接着拉上准备接手新产品的开发同学，把部署到生产环境的要求和节奏对齐。这之后才真正回到沙龙的筹备上：继续打磨 Keynote，中间还抽空教朋友怎么科学上网和使用 Codex；下午给测试产品接向量模型、建知识库、灌内测数据，一边写各种插件一边修冒出来的 bug，顺带把介绍各个功能模块的短片也做了出来。晚上被请出去吃了顿饭，回到家顾不上歇，又接着改 Keynote、配测试环境、打包 App，顺手把新产品的商业化",
+    "source_root_domain": "solazy.me"
+  },
+  {
+    "title": "R#133 极端化",
+    "url": "https://blog.sakanano.moe/journals/random_133",
+    "date": "2026-12-21T15:19:00Z",
+    "description": "2026.12.15 ~ 2026.12.21",
+    "source_root_domain": "sakanano.moe"
+  },
+  {
     "title": "23个概念帮助你理解人性、认识自我、分析他人",
     "url": "https://blog.brmys.cn/human-nature-23",
     "date": "2026-12-21T14:34:00Z",
     "description": "源于X帖子：x.com/girisimcihisler/status/2134547850847813815",
     "source_root_domain": "brmys.cn"
+  },
+  {
+    "title": "Year review 2026 回顾",
+    "url": "https://blog.est.im/2026/stdout-45",
+    "date": "2026-12-21T14:17:00Z",
+    "description": "今年是AI发展疯狂的一年，发生了太多的事，也是总结下吧。 一共写了109篇blog（包括这一篇），不知饿到是不是2026年最后一篇 输入26篇，输出45篇，出入39篇（有的没写好就没发） github最扯，因为许愿就能开发了，所以到处挖坑 新建repo 30，有推送的仓库 41，积累了44颗标星 汇总一下 今年新坑： 项目 Project 日期 Dates 语言 Lang ★ 说明 Description kwg （wg-obfs） 11-15 → 11-28 Shell / C 0 tc-bpf 小程序：在 clsact 钩子改写 WG 报文头 4 字节并可选填充握手包，对端对称还原，不改内核模块（Linux 6.6+）。 tc-bpf utility that obfuscates WG's 4-byte message header at the clsact hook (plus optional handshake padding), reversed by the peer; no kernel-module changes (Linux 6.6+). qk （queqia",
+    "source_root_domain": "feedburner.com"
+  },
+  {
+    "title": "",
+    "url": "https://versun.me/tweet-2135007117082034239",
+    "date": "2026-12-21T13:38:57Z",
+    "description": "GPT 的订阅根本就不能用，OpenAI 再吹也不能用 我从 8 月就开始跟踪 OpenAI 的服务质量了，你都不敢想一个订阅能被他们玩出多少花来。降智限速调额度各种操作，甚至每周都在变。 — FeiZ 是的，我从 tipo疯狂重置的时候就发现了然后退订 openai 这种给假酒的，比不给还要恶心 原文： X",
+    "source_root_domain": "versun.me"
+  },
+  {
+    "title": "Bye Arc",
+    "url": "https://ameow.xyz/archives/bye-arc",
+    "date": "2026-12-21T12:25:56Z",
+    "description": "好久不见。 「明天是你访问 Arc 的最后一天。」 虽然 Arc 已经被放弃维护了很久，但是自从它火起来之后我就一直在使用，居然已经使用了三年多了。 于是在这最后一天，我清空了 Arc 中全部没有来得及咀嚼的网页（是的，这也是最近博客一直没有更新的原因，未读的文章越堆越多，却一直提不起兴趣去看），去掉了 Dock 中躺了几年的 Arc，从此浏览器的位置只留下了 Zen。 Bye Arc。 P.S. 如果你也在考虑从 Arc 换到什么，我在使用的 Zen 也很不错，基本上一样的交互，FireFox 的内核（还是第一次用！）。也有朋友提到 Cra 也不错。如果你还没选好，可以在 byearc 挑一下。 P.P.S. 除了 Zen，基本上 byearc 中的很多浏览器都是近一年甚至几个月来完全新建的项目。在这个人人都可以 vibe coding 出一个不错的产品的时代，BYOS（Build Your Own Software）似乎已经是一种主流，想要什么，完全不用再找市面上的成熟产品，直接从零开始做一个属于自己、想做什么功能就做什么功能的软件就行了。",
+    "source_root_domain": "ameow.xyz"
+  },
+  {
+    "title": "AI 正在重构人类认识世界的方式",
+    "url": "https://haoluobo.com/2026/12/ai-is-reshaping-the-way-humans-understand-the-world/",
+    "date": "2026-12-21T12:03:24Z",
+    "description": "近期 GPT-6.3 Astra 发布，将多模态模型的能力提到了新的高度。AI不但可以阅读、可以看、甚至还可以 […]",
+    "source_root_domain": "haoluobo.com"
   },
   {
     "title": "PCDN 刷流量怎么办：让 AI 自动出 IP/ASN 黑名单",
@@ -33,6 +75,13 @@
     "date": "2026-12-21T09:41:15Z",
     "description": "The build of OpenEnroth for Might and Magic VII: For Blood and Honor has been updated to the latest code of the project",
     "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "",
+    "url": "https://versun.me/tweet-2134946931147415651",
+    "date": "2026-12-21T09:39:48Z",
+    "description": "为啥都在转发这个人的文章，是新的商单吗😂 原文： X",
+    "source_root_domain": "versun.me"
   },
   {
     "title": "Dungeon Keeper updated",
@@ -273,11 +322,25 @@
     "source_root_domain": "atbug.com"
   },
   {
+    "title": "AI 早报 2026-12-21：OpenAI 推出 Voyager 定向计划，首个模型 GPT-Ada 只向少数伙伴开放",
+    "url": "https://www.jtxyh.com/daily/2026-12-21/",
+    "date": "2026-12-20T16:00:00Z",
+    "description": "2026-12-21 AI 早报，共 9 条动态。OpenAI 12 月 21 日推出 Voyager 计划，按具体用例审核，向少数企业和研究机构开放尚未公开发布的模型，首个是 GPT-Ada，可经 Codex、OpenAI API 和合作平台使用，AMD、Shopify、Epic Games 等已参与测试。",
+    "source_root_domain": "jtxyh.com"
+  },
+  {
     "title": "HyperOS4 移植包问题排查和修正",
     "url": "https://elmagnifico.tech/2026/12/21/HyperOS4-Fix/",
     "date": "2026-12-20T16:00:00Z",
     "description": "Foreword 上一篇改纯黑主题的时候，最后遇到两个问题没处理，现在用了一段时间又遇到一些新问题，打算一起处理一下 刷机包 https://1829428507.share.123pan.cn/123pan/FqHcjv-sFIUh 手机上这套系统，是酷安 KameYuki 基于小米 17（pudding） OS4.0.0.16.XPCCNXM 做的 raphael 移植包，版本是 V2.5。 没想到这么多年过去了，酷安论坛都下线网页版了，只有APP版本，真是太奇怪了 移植系统：Xiaomi HyperOS 4 移植版本： 4.0.0.16.XPCCNXM 编译时间：2026.11.24 目标机型：Redmi K20 Pro 移植作者：CoolApk@KameYuki 作者自己列的剩余问题是 LHDC、前摄补光、FM、锁屏亮度这些，不过一直没修，我就顺手修一下吧 要处理这几个问题，肯定是从刷机包，从跟上解决更好一些，没想到后面AI介入以后直接都是加模块直接打补丁解决了 锁屏自动亮度 先把手机接上 adb，锁屏再唤醒，问题能稳定复现。 固定亮度时，屏幕大概停在 0.15 ，看起来正常。",
     "source_root_domain": "elmagnifico.tech"
+  },
+  {
+    "title": "做了 gap 博主，还算在 gap 吗",
+    "url": "https://blog.solazy.me/20261220/",
+    "date": "2026-12-20T15:50:00Z",
+    "description": "最近貌似 gap 博主这个赛道真的卷了起来",
+    "source_root_domain": "solazy.me"
   },
   {
     "title": "又见经典：呼兰河旁的孤影",
