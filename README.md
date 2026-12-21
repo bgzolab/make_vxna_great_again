@@ -27,8 +27,14 @@ Blocked domains are skipped during fetch and excluded from README and status out
 
 | Date | Title | Summary |
 | --- | --- | --- |
+| 2026-12-21 | [PCDN 刷流量怎么办：让 AI 自动出 IP/ASN 黑名单](https://blog.renfei.net/posts/1626402130325676147) | 被 PCDN 刷流量之后，我把阿里云 ESA 访问日志交给 AI Agent 分析，自动找出恶意 IP 段和 ASN 并生成黑名单。24 小时拦下 96.04 万次访问，误杀率约 0.0227%。文末附完整 IP / ASN 黑名单，可直接复制比对。 |
+| 2026-12-21 | [](https://versun.me/tweet-2134812209545154942) | 目前所有的 Personal Agent 产品，有一个算一个，可观测性/可见性都非常差， 除非 AI 主动告知或者用户主动创建 panel/dashboard，否则完全不知道 AI 目前的状态 原文： X |
+| 2026-12-21 | [大脑充血 Vol.106：不再自托管 RSS、Anna's Archive 被强制执法](https://www.geedea.pro/weekly/106/) | 过得好快的一周。开头不知道写什么，就写一写下周计划吧。我打算研究一下好的防爬虫方案，然后搭建自己的 gotwebd 服务器，继 Forgejo 和 cgit 服务器双双被爬虫打爆，这次我要谨慎一点了。此外，我还打算建立自己的 gemini:// 胶囊和 gopher:// 服务器，正好 Brenna… |
+| 2026-12-20 | [科技资讯中文早报｜2026-12-21](https://versun.me/tech-news-daily-2026-12-21) | 值得关注 Node.js 26.15.1 修复高危 JSON.parse() 漏洞，Vercel Functions 已全量热修 Vercel CEO Guillermo Rauch 确认，Vercel 已在全部 19 个区域为 Node.js 26.x Functions 打上补丁，无需重新部署；… |
+| 2026-12-20 | [移民局系统出错，签证申请批了两次，能退款吗？](https://www.ozexplorers.com/%E6%BE%B3%E6%B4%B2%E7%94%9F%E6%B4%BB/2026/12/20/a-system-glitch-got-my-visa-granted-twice-can-i-get-a-refund.html) | 众所周知，155 签证（Resident Return Visa）在 2026 年 7 月的时候，从 490 刀暴涨到 1475 刀。 我要趁着圣诞和元旦两周假期回国，碰巧我的 155 签证旅行有效期也过了，于是在上周开始着手申请，按理说，应该是机器审核，提交后自动下签的。 然而，意外发生了。 |
 | 2026-12-20 | [2026年十大社会新闻民生事件](https://www.quji.org/archives/9060?pk_campaign=feed&pk_kwd=2026%25e5%25b9%25b4%25e5%258d%2581%25e5%25a4%25a7%25e7%25a4%25be%25e4%25bc%259a%25e6%2596%25b0%25e9%2597%25bb%25e6%25b0%2591%25e7%2594%259f%25e4%25ba%258b%25e4%25bb%25b6) | 每到年底，各类官方榜单总是充斥着宏大叙事与亮眼数据。但如果把视线拉回普通人的日常生活，这一年真正让人焦虑、愤怒、痛心、反复讨论的，往往是那些具体而微的切身之痛。这些新闻都被压在了宏大叙事里，我就是记忆一下我的2026！ |
 | 2026-12-20 | [让 Agent 查生产故障，靠的不是排障 Prompt，是证据链](https://atbug.com/agent-incident-analysis-evidence-chain/) | TL;DR 把日志、CI/CD、代码、Issue/PR 和文档包成 CLI，要求每步交出可复查证据，故障分析才不靠猜。 3R 恢复之后，故障分析最先暴露反馈缺口 故障分析是个伴随整个职业生涯的事。 开发和测试环境的故障还好说，现场随时能重来，大可以慢慢验证。生产环境不一样：业务压力压在头上，现场稍纵… |
+| 2026-12-20 | [HyperOS4 移植包问题排查和修正](https://elmagnifico.tech/2026/12/21/HyperOS4-Fix/) | Foreword 上一篇改纯黑主题的时候，最后遇到两个问题没处理，现在用了一段时间又遇到一些新问题，打算一起处理一下 刷机包 https://1829428507.share.123pan.cn/123pan/FqHcjv-sFIUh 手机上这套系统，是酷安 KameYuki 基于小米 17（pud… |
 | 2026-12-20 | [又见经典：呼兰河旁的孤影](https://blog.mfwt.top/index.php/archives/1831/) | 这抽象的学校要求每学期借书五本，每月至少一本，而且学期末还要交一份1500字的读书笔记，不做的还要影响什么文体分。抽象想法用抽象的办法去落实，抽象到家了。不过，这倒是一个小契机，既然学校整这种活... |
 | 2026-12-20 | [长日将尽](https://hux.ink/posts/the-remains-of-the-day/) | 前不久断断续续读完了石黑一雄的小说《长日将尽》。小说以英国老管家史蒂文斯为期六天的独自驾车旅行为主线，借由旅途中的所见所闻，回顾了他在达林顿府供职三十余年的经历。故事情节不算复杂，甚至有些平淡，大部分篇幅都是史蒂文斯对于过往人事的回忆，以及对于管家这一职业的种种论述。 读这本书的时候，有好几次忍不住… |
 | 2026-12-20 | [](https://versun.me/tweet-2134631673937776871) | 想不到一个 iOS 浏览器还能玩出这么多花样 https://lens.maximos.work/ 原文： X |
@@ -61,6 +67,7 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-20 | [≡ 025｜赋予意义有何意义？](https://mobius.blog/26948.html) | 这周的博客没啥好聊的，明显就是为了年底休息开的“天窗”。就跟综艺节目提前录制过年节目一样，看上去大家热热闹闹地 […] |
 | 2026-12-20 | [Atlantis Native updated](https://macsourceports.com/sourceport/atlantisnative) | The build of Atlantis Native for the Atlantis series of games has been updated to version 1.0.5 of the project\n\nhttps://macsourceports.com/sourcepor… |
 | 2026-12-20 | [Memos #2026-12-19](https://blog.itaober.com/memos/memo_20261219094117_crxj4o) | 17:42 降温后来上这么一份肠粉加牛腩面，再喝上这么一杯免费的热豆浆（假装有图），享受。 22:36 好笑！ #我叫刘振东 |
+| 2026-12-20 | [Weekly Issue-《消逝的韩光》](https://zdyxry.github.io/2026/12/20/Weekly-Issue-TBD/) | 文章 技术 Some weird things about chips: part 1 and decompress it, you’ll see the following deviceProperties : Python docstring for detect_arch (): uses t… |
 | 2026-12-20 | [我的交易系统 v9B](https://www.bmpi.dev/self/my-trading-system-v9b/) | 11 月 2 日，我刚买了一笔半导体 ETF。第二天开盘前，自己写的程序通知我清仓。从一张 Excel 仓位表到今天的交易系统 v9B，花了十年，有些问题还是等真金白银投进去才碰到。 |
 | 2026-12-19 | [科技资讯中文早报｜2026-12-20](https://versun.me/tech-news-daily-2026-12-20) | 值得关注 Anthropic 预告下一代 Opus 封锁预训练研究并设内部豁免，开发者以“去 Claude 许可”和退订运动回应 |
 | 2026-12-19 | [苏苏2027践行清单（2026.12.19）](https://blog.brmys.cn/practice-2027) | 关联主题:: 同级:: 2026-12-19_星期六 下一级:: 1、不要视图通过学习回避问题的解决 问自己，我的学习是在解决问题，还是在回避问题的解决？ 如果是解决问题，那么问题是什么？以及交付物事是什么？ 如果回答不上来，就是在回避。 2、不要沉迷于二阶工作 二阶工作，就是为真正工作做准备的工作… |
@@ -209,32 +216,6 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-14 | [](https://versun.me/tweet-2132272130847056081) | 自我从 Hermes 转到 Paseo 后，最难受的就是 Paseo 的定时任务太简陋了，几乎不可用 所以花了一周左右做了个自动化任务插件: Automations 可以创建纯脚本和 Agent 任务，还支持 Github/GitLab/Gitea 事件触发任务，可以设置为默认定时工具，也支持 AI… |
 | 2026-12-14 | [用 AI Agent 写代码，我是怎么保护数据安全的](https://depp.wang/2026/ai-agent-data-security/) | 我在 MacBook Air 上用 AI Agent 写代码，有时候需要用到云效、Teambition，还会用到 DBHub，让 AI 帮我查下数据库。访问云效、Teambition 需要 Token，连接数据库需要账号密码。但这几个服务的 Token 和数据库的账号密码，我都配在了另外一台电脑上。… |
 | 2026-12-14 | [南京的第一场雪](https://blog.chen-di.com/archive/nan-jing-de-di-yi-chang-xue/) | 南京的第一场雪比预报提前到来，今年不再是一人独赏，而是和 Ainne 一起见证了这场初雪。 |
-| 2026-12-13 | [科技资讯中文早报｜2026-12-14](https://versun.me/tech-news-daily-2026-12-14) | 值得关注 GPT-6.3 Astra 发布 48 小时：视频生成与 3D 建模能力成为焦点 |
-| 2026-12-13 | [Book review: Bad Blood](https://chenyo.me/2026-12-13-book-review:-bad-blood.html) | Table of Contents 1. Long time no see 2. Book Review 1. Long time no see For this year, I have only posted one note so far. It’s not that I have aband… |
-| 2026-12-13 | [Master of Orion II: Battle at Antares updated](https://macsourceports.com/game/masteroforion2) | The build of orion2re for Master of Orion II: Battle at Antares has been updated to version 2.0.3 of the project |
-| 2026-12-13 | [星系物理](https://physnya.top/astro-physics/lesson-10-galactic-physics/) | 我们今天开始讲星系. 星族 I 恒星：年轻的、富金属恒星 ( z z z 为 z ⊙ z\odot z ⊙ ​ 的 0.1 ∼ 2.5 0.1\sim2.5 0.1 ∼ 2.5 倍)，主要位于银盘中，绕银心做圆轨道运动，如疏散星团. 星族 II 恒星：年老的、贫金属恒星 ( z z z 为 z ⊙… |
-| 2026-12-13 | [类星体和活动星系核](https://physnya.top/compact-object/lesson-11-quasars-and-agn/) | 活动星系核 (AGN) 1943 年 Seyfert 发现部分旋臂星系的核球区域存在明亮的 H 发射线，线宽可以达到 8500 km/s. 有大约 1 ∼ 10 % 1\sim10\% 1 ∼ 10% 的星系是 Seyfert 星系，按照这个发生率来说，这种活动星系状态的持续时间至少是 10 8 1… |
-| 2026-12-13 | [邻近宇宙的超大质量黑洞](https://physnya.top/compact-object/lesson-12-nearby-smbhs/) | 我们上节课留下来的问题是，如果在银河系中心的一个小尺度区域内有很大的质量，一定是一个黑洞吗？ 如果是很多小质量的物体，那么它们之间会有相互碰撞，如果碰撞频率过于频繁，那么它就能够作为一个大的物体. 所以关键其实就是算碰撞频率. 数密度是 n = N 4 π R 3 / 3 n=\displaysty… |
-| 2026-12-13 | [《更自由还是更疲惫》 读书笔记之一：停止把一种人为安排当作自然秩序来接受](https://blog.mzh.ren/zh/posts/2026/12/freer-or-more-exhausted/) | 如果马克思突然来到今天的世界，他最惊讶的事情，大概不会是资本主义仍然存在——而是它已经渗透到现代生活的方方面面。 异化之刃将人们逼至绝望悬崖的最边缘：越来沉重的住房压力、越来越漫长的工作时间、越来越严重的财富分化，以及越来越人多对未来缺乏确定感…这些问题指向同一个核心： 一个社会究竟应该怎样组织生产… |
-| 2026-12-13 | [AI 早报 2026-12-14：英格兰银行行长贝利：公众信任与算力融资风险都影响 AI 估值](https://www.jtxyh.com/daily/2026-12-14/) | 2026-12-14 AI 早报，共 7 条动态。英格兰银行 12 月 14 日发表行长安德鲁·贝利的文章。Black Box 12 月 14 日在印度披露，已获得一家未具名大型云服务商的美国数据中心订单，将提供光纤连接设施和网络服务，支持 AI 和云计算。 |
-| 2026-12-13 | [iPhone 17](https://blog.moatkon.com/posts/2026/12/13/) | 裸机手感非常出色，很扎实。再一次感觉到很精致 系统交互和即时反馈到现在没有让我失望，每一次都恰到好处 屏幕调色在各种环境都适配的很好 全键盘打字可以盲打。以前不喜欢用全键盘，就是因为不准，但是苹果优化得很好。工程师一定研究了很久，下了一番功夫 Liquid Glass很棒，我全开了，如玻璃一样 标准… |
-| 2026-12-13 | [仇可报，爱难求](https://hux.ink/posts/clayface/) | 昨天去大沙河亲子骑行，在公园停好车，把两辆自行车从后备箱搬出来，结果骑了不到 500 米就下起雨来了。无奈又折返回去，把自行车重新搬回车上。娘俩去逛宜家，我干脆在车上补了个觉，最近睡眠实在太差了。 一个多小时后，风停了，雨顿了，我也充好电了。重新从后备箱把自行车搬出来，去大沙河–深圳湾放电。娘俩在前… |
-| 2026-12-13 | [Memos: 给 OMP 提交了一个小 PR](https://blog.yasking.org/a/1797172396) | 现在给开源项目提交 PR 门槛很低了，omp stats 的页面，有个 UI 统计图的布局，看着一直不对，我一直等着哪个版本修复，结果更新 … |
-| 2026-12-13 | [大众点评新等级解读](https://blog.solazy.me/20261213/) | 今天闲聊两句大众点评的新等级 |
-| 2026-12-13 | [换了claude开发](https://cufezhusy.github.io/issue-32/) | 这两周研究了一下claude开发模拟城市游戏，觉得比较好的一点是claude code自己有个虚拟机，所以在周一到周五上班的时候我也能遥控claude干一些活，另外周末晚上坐在沙发上看电视的时候也能指挥claude干活。 如果我能坐时光机回去告诉18岁那时候玩模拟城市，对游戏里某些特性懊恼不已的自己… |
-| 2026-12-13 | [](https://versun.me/tweet-2132027529800376696) | 如果明天全球断网，你的电脑里有什么能帮你活下去？🤔 推荐一个很有意思的开源桌面软件 Lastbook：它把生存百科、离线地图（含水源/医院/避难所）和本地 AI 打包进了一个离线库（7.7GB 到 388GB 可选），哪怕在深山或极端断网环境下，也能随时向本地 AI 提问求生指南 https://l… |
-| 2026-12-13 | [homelab：设置rss订阅源](https://dsx2016.com/homelab-setting-up-rss-feed-sources/) | rss订阅源 第一个是GitHub Trending，关注开源项目排行版，尤其是ai相关的项目 第二个是新闻信... homelab：设置rss订阅源 最先出现在 大师兄2016 。 |
-| 2026-12-13 | [音乐专辑收藏列表（2026）](https://www.hecaitou.com/2026/12/music-album-collection-2026.html) | 整理了一下我目前收藏的所有音乐专辑，写成目录在这里备份： 一、 实体 CD 列表 Bill Evans - Everybody Still Digs Bill Evans: A Career Retrospective (1956–1980) Gerry Mulligan - Night Light… |
-| 2026-12-13 | [麻将里的人生哲学](https://www.hecaitou.com/2026/12/life-lessons-from-the-mahjong-table.html) | 有古代圣贤曾经一语道破打麻将的心要：「 顶上家，卡下家，防对家。」四川人喜欢打麻将，于是又做了增补：「 顶上家，卡下家，防对家，洗白三家。」洗白，意思是赢光。 这里的「洗白三家」已经超出了技巧的范围，而是上升到了个人愿景。所以我又做了增补：「 顶上家，卡下家，防对家，只做清一色，努力卷光三家。」也就… |
-| 2026-12-13 | [New Release: Pinball Fantasies](https://macsourceports.com/game/pinballfantasies) | Pinball Fantasies is the sequel to Pinball Dreams . It came out originally for the Amiga and was ported to everything from MS-DOS to the Super Nintend… |
-| 2026-12-13 | [Typembed 3.0.0](https://7yper.com/6539) | Typembed 3.0.0 将 Typecho 版 Typembed 与 WordPress 版 Smartideo 统一为 Typembed。两个版本共用链接解析、播放器和配置规则，并分别提... |
-| 2026-12-13 | [gpt-6.3 和 GTA6](https://blog.est.im/2026/stdin-25) | @CuiMao 花费了我6个小时，我复刻了GTA6 的宣传片。通过我这个视频你可以直观的了解GPT 6.3 建模强大的实力。 https://x.com/CuiMao/status/2131703415290188218 我观察到，即使现在sota的AI，在处理手如何握枪，抓方向盘这个细节，依然非常… |
-| 2026-12-13 | [New Release: Arma: Cold War Assault](https://macsourceports.com/game/armacwa) | Arma: Cold War Assault was originally released as Operation Flashpoint: Cold War Crisis , a tactical military shooter simulator where you play as the… |
-| 2026-12-13 | [≡ 024｜帮你筛选好“优质内容”的服务究竟有没有用？](https://mobius.blog/26479.html) | 这周我还是忍不住聊了一些有关 AI 的事情，这可不怪我，怪就怪我不小心回顾了一下 2016 年的日剧《问题餐厅 […] |
-| 2026-12-13 | [Memos #2026-12-12](https://blog.itaober.com/memos/memo_20261212131130_lzycfp) | 21:19 刘振东中间一段话挺触动我，大致是他六千块钱分三期免息买了一台电动车，后面手头有点钱后，花了一两千换了个很好的电池，原来的二手卖了又抵了九百。 开着改装后的车骑在路上，感觉自己的人生尽在掌握，感觉自己有未来了。想骑多远就能骑多远，进入电瓶车心流模式，很开心。 人就是得看这么一个一个小的幸福… |
-| 2026-12-13 | [Weekly Issue-《信号》](https://zdyxry.github.io/2026/12/13/Weekly-Issue-Signal/) | 文章 技术 Did AI rediscover a cryptographic attack NSA had known since 2015? I suspect the Recent Discovery is not new, but a rediscovery. There has been… |
-| 2026-12-13 | [用 AI Agent 构建可游玩的三维建筑群](https://www.bmpi.dev/dev/playable-architectural-worlds/) | 记录在原版 Minecraft 中从单栋静态建筑一路做到 35.2 万格海岸哥特城堡与 640×640 古希腊海岛城邦的演进过程，以及每次真机试玩留在 Domain Harness 里的空间与物理检查。 |
-| 2026-12-13 | [iPhone 不用电脑也能装 IPA：SideInstaller 小白教程](https://zhcn.xyz/article/sideinstaller-iphone-ipa-no-computer-guide) | 不用越狱、不用电脑，iOS 27 的 iPhone 自己就能装 SideStore、LiveContainer 和自定义 IPA——SideInstaller，2,716 星的开源安装器，从装到续签一步一步跟着做。 |
 
 ## Vibe Coding
 
