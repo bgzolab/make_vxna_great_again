@@ -27,25 +27,39 @@ Blocked domains are skipped during fetch and excluded from README and status out
 
 | Date | Title | Summary |
 | --- | --- | --- |
+| 2026-12-22 | [homelab：给网站添加对话组件和赞助支付](https://dsx2016.com/homelab-adding-a-chat-widget-and-sponsorship-payments-to-your-website/) | 对话组件 使用开源的libredesk https://github.com/abhinavxd/libred... homelab：给网站添加对话组件和赞助支付 最先出现在 大师兄2016 。 |
+| 2026-12-22 | [Call to Power II updated](https://macsourceports.com/game/ctp2) | The build of Apolyton Call to Power II Source Code Project for Call to Power II has been updated to the latest code of the project |
+| 2026-12-22 | [Might and Magic VII: For Blood and Honor updated](https://macsourceports.com/game/mightandmagic7) | The build of OpenEnroth for Might and Magic VII: For Blood and Honor has been updated to the latest code of the project |
+| 2026-12-22 | [Dungeon Keeper updated](https://macsourceports.com/game/dungeonkeeper) | The build of KeeperFX for Dungeon Keeper has been updated to the latest code of the project |
+| 2026-12-22 | [Dune II updated](https://macsourceports.com/game/dune2) | The build of Dune II - The Maker for Dune II has been updated to version 0.8.5-20261222 of the project |
+| 2026-12-22 | [Xash3D FWGS updated](https://macsourceports.com/sourceport/xash3d-fwgs) | The build of Xash3D FWGS for the Half-Life series of games has been updated to the latest code of the project\n\nhttps://macsourceports.com/sourceport… |
+| 2026-12-22 | [Descent 3 updated](https://macsourceports.com/game/descent3) | The build of Descent 3 by Outrage Entertainment for Descent 3 has been updated to the latest code of the project |
+| 2026-12-22 | [Quake III: Arena updated](https://macsourceports.com/game/quake3arena) | The build of Quake3e for Quake III: Arena has been updated to the latest code of the project |
+| 2026-12-22 | [Hexen II updated](https://macsourceports.com/game/hexen2) | The build of uHexen2 (Hammer of Thyrion) for Hexen II has been updated to the latest code of the project |
+| 2026-12-22 | [无异常](https://yipai.me/post/2562.html) | 2026 年 12 月 22 日，我请平时帮我写周报、改代码的 Codex 给我写一封年终信。「2026 年快要结束了，请给我写一封信吧。我们已经认识了很久，这一年里，你也见过许多不同状态下的我。我想知道，在今年即将结束的时候，你有什么想对我说的话。可以是你对我的观察、理解和新发现，可以是我自己尚未… |
+| 2026-12-22 | [Quake updated](https://macsourceports.com/game/quake) | The build of QuakeSpasm for Quake has been updated to version 0.97.1 of the project |
+| 2026-12-22 | [我过手枯也有今天](https://www.hecaitou.com/2026/12/even-a-black-thumb-has-his-day.html) | 九月二十二日，朋友大老远从浙江送来一盆茉莉花。来的时候已经结满了花骨朵，就等着在假日里开放。而我是著名的过手枯、植物杀手，浑身庚金剑气满级，从二十三日开始，花骨朵就开始一个个掉落下来。 我把花盆搬去晒太阳，补水施肥，甚至想着祈祷土地，给它办一张进京证，好及早适应北方的气候和环境。在我的努力下，花骨朵… |
+| 2026-12-22 | [](https://versun.me/tweet-2135215255538356646) | Meet Kimi K3.2 Flash — our first Flash model for everyday work, built for speed and cost efficiency. 1M context. Native image & video inputs. Rolling… |
+| 2026-12-22 | [从 Al Brooks 到 Rose：价格行为剥头皮规则、2 分钟双均线打法与 15 秒实盘拆解](https://blog.forecho.com/al-brooks-rose-scalping-and-2-minute-chart-guide.html) | 引言 看 Price Action Rose 的 Trading the 2 minute Chart 时，她在结尾指了路：她从 2020 年起讲的 2 分钟 10/20 EMA 打法，源头正是 Al Brooks 官网免费公开的 Scalping Series 三部曲 （ #01 剥头皮规则 、… |
 | 2026-12-22 | [2026 数字生活开支](https://hux.ink/posts/2026-digital-expenses/) | 在上一篇文章的评论区提到，我每年读书其实很少，而且近年来越来越少，到今年真正读完的只有三本了。但是微信读书的会员我还是每年在续费年卡。 微信读书年卡 168 元。其实并不缺乏找书的渠道，平日里读的这些书在 Z-Library 上面都有，直接敲个书名发给 TG Bot，立马就能拿到资源。但我还是喜欢使… |
 | 2026-12-22 | [写在 2027 年新年之前](https://mobius.blog/27298.html) | 这个每年只会发一次的系列，时隔这么久，是不是需要一个前情提要？ 从玛雅人预言“世界末日”的 2012 年开始， […] |
 | 2026-12-22 | [Flink JobManager 堆内存 OOM 及滚动更新卡死排障](https://199604.com/3780) | Flink JobManager 堆内存 OOM 及滚动更新卡死排障 记录时间：2026-12-22 环境：F […] |
 | 2026-12-22 | [我才发现，重庆看普通门诊也能报销](https://depp.wang/2026/chongqing-outpatient-insurance/) | 我才发现，在重庆用职工医保看普通门诊，一年里符合医保规定的费用累计超过 200 块，超出的部分就可以报销。我翻了下自己的记录，有一次检查花了 241 块多，医保统筹一分钱也没报。后来又做了一次检查，只花了 62 块多，反倒报了 7 块 2。 |
+| 2026-12-22 | [工作变动](https://blog.chen-di.com/archive/gong-zuo-bian-dong/) | 因为业务需要兼职上海公司的运维，涨薪两千；后来岗位不再需要兼职，涨薪随之被收回，几番沟通后最终变成了降薪两千。 |
+| 2026-12-22 | [从零实现 Agent](https://blog.snxq.cc/?post=issue-47) | 打开终端，先建一个空目录，导出模型配置： mkdir agent-from-scratch && cd agent-from-scratch export LLMAPIKEY="你的 API Key" export LLMBASEURL="https://你的模型网关/v1" export LLMM… |
 | 2026-12-21 | [科技资讯中文早报｜2026-12-22](https://versun.me/tech-news-daily-2026-12-22) | 值得关注 Claude Opus 5.6 与 Sonnet 5.6 发布：同价替代前代，Sonnet 5.6 成免费版默认模型 |
 | 2026-12-21 | [Deadline 是第一生产力](https://blog.solazy.me/20261221/) | 刚才把最后一版 Keynote 改完，顺手打好 App 的新安装包，抬头看表才意识到，今天真是硬生生把一天掰成了四天在过。 这周我只有周一这一天待在杭州。明天就要飞深圳，后天是公司组织的闭门沙龙，要当着存量客户的面发布一款新产品，并直接邀请他们进内测。比较要命的是，这个新产品从最早的形态设计、代码开… |
 | 2026-12-21 | [R#133 极端化](https://blog.sakanano.moe/journals/random_133) | 2026.12.15 ~ 2026.12.21 |
 | 2026-12-21 | [23个概念帮助你理解人性、认识自我、分析他人](https://blog.brmys.cn/human-nature-23) | 源于X帖子：x.com/girisimcihisler/status/2134547850847813815 |
 | 2026-12-21 | [Year review 2026 回顾](https://blog.est.im/2026/stdout-45) | 今年是AI发展疯狂的一年，发生了太多的事，也是总结下吧。 一共写了109篇blog（包括这一篇），不知饿到是不是2026年最后一篇 输入26篇，输出45篇，出入39篇（有的没写好就没发） github最扯，因为许愿就能开发了，所以到处挖坑 新建repo 30，有推送的仓库 41，积累了44颗标星 汇… |
+| 2026-12-21 | [有些时间，本来就是用来浪费的](https://www.tortorse.com/archives/some-time-is-meant-to-be-wasted/) | 书桌前的空白速写本与跃跃欲试的小机器人 |
+| 2026-12-21 | [一个不喜欢管理的人，开始研究管理](https://www.tortorse.com/archives/reluctant-manager-starts-studying-management/) | 从杂乱交错的线头到有序运转的结构 |
 | 2026-12-21 | [](https://versun.me/tweet-2135007117082034239) | GPT 的订阅根本就不能用，OpenAI 再吹也不能用 我从 8 月就开始跟踪 OpenAI 的服务质量了，你都不敢想一个订阅能被他们玩出多少花来。降智限速调额度各种操作，甚至每周都在变。 — FeiZ 是的，我从 tipo疯狂重置的时候就发现了然后退订 openai 这种给假酒的，比不给还要恶心… |
 | 2026-12-21 | [Bye Arc](https://ameow.xyz/archives/bye-arc) | 好久不见。 「明天是你访问 Arc 的最后一天。」 虽然 Arc 已经被放弃维护了很久，但是自从它火起来之后我就一直在使用，居然已经使用了三年多了。 于是在这最后一天，我清空了 Arc 中全部没有来得及咀嚼的网页（是的，这也是最近博客一直没有更新的原因，未读的文章越堆越多，却一直提不起兴趣去看），去… |
 | 2026-12-21 | [AI 正在重构人类认识世界的方式](https://haoluobo.com/2026/12/ai-is-reshaping-the-way-humans-understand-the-world/) | 近期 GPT-6.3 Astra 发布，将多模态模型的能力提到了新的高度。AI不但可以阅读、可以看、甚至还可以 […] |
 | 2026-12-21 | [PCDN 刷流量怎么办：让 AI 自动出 IP/ASN 黑名单](https://blog.renfei.net/posts/1626402130325676147) | 被 PCDN 刷流量之后，我把阿里云 ESA 访问日志交给 AI Agent 分析，自动找出恶意 IP 段和 ASN 并生成黑名单。24 小时拦下 96.04 万次访问，误杀率约 0.0227%。文末附完整 IP / ASN 黑名单，可直接复制比对。 |
 | 2026-12-21 | [S.T.A.L.K.E.R.: Call of Pripyat updated](https://macsourceports.com/game/stalkercop) | The build of OpenXRay (S.T.A.L.K.E.R.: Call of Pripyat) for S.T.A.L.K.E.R.: Call of Pripyat has been updated to the latest code of the project |
-| 2026-12-21 | [Call to Power II updated](https://macsourceports.com/game/ctp2) | The build of Apolyton Call to Power II Source Code Project for Call to Power II has been updated to the latest code of the project |
-| 2026-12-21 | [Might and Magic VII: For Blood and Honor updated](https://macsourceports.com/game/mightandmagic7) | The build of OpenEnroth for Might and Magic VII: For Blood and Honor has been updated to the latest code of the project |
 | 2026-12-21 | [](https://versun.me/tweet-2134946931147415651) | 为啥都在转发这个人的文章，是新的商单吗😂 原文： X |
-| 2026-12-21 | [Dungeon Keeper updated](https://macsourceports.com/game/dungeonkeeper) | The build of KeeperFX for Dungeon Keeper has been updated to the latest code of the project |
-| 2026-12-21 | [Dune II updated](https://macsourceports.com/game/dune2) | The build of Dune II - The Maker for Dune II has been updated to version 0.8.5-20261221 of the project |
 | 2026-12-21 | [耶诞、圣诞，和洋节](https://mobius.blog/27329.html) | 先说耶诞，其实就是圣诞，不过是因为当时蒋介石政府，命令禁止台湾社会过“圣诞节”，最后民间就搞出了个“耶诞”的说 […] |
 | 2026-12-21 | [人类的未来是 Platonic 主宰的吗？](https://blog.est.im/2026/stdin-26) | ChatGPT刚出来那阵，我写了篇《 文字的毒害 》 苏格拉底：一件事一旦被写下来，不论什么内容，到处都会流传的，既会传到能看懂的人的手里，同样也会传到无关的人手里。文字本身并不知道如何与正直的人说话，也不知道如何不与邪恶的人说话。因为文字没有自卫或自救的能力。 最近几个月的主题是 RSI，AI自我… |
 | 2026-12-21 | [《关键时刻行动手册》01 遇到困境怎么办？](https://blog.brmys.cn/4-Archives/%E8%AF%AD%E9%9B%80%E7%9F%A5%E8%AF%86%E5%BA%93-2025.08.22/%E8%8B%8F%E8%8B%8F%E7%9A%84%E8%BE%93%E5%87%BA%E3%80%90Output%E3%80%91/002-%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0/002-%E5%90%B4%E5%86%9B%E6%9D%A5%E4%BF%A12/%E3%80%8A%E5%85%B3%E9%94%AE%E6%97%B6%E5%88%BB%E8%A1%8C%E5%8A%A8%E6%89%8B%E5%86%8C%E3%80%8B01-%E9%81%87%E5%88%B0%E5%9B%B0%E5%A2%83%E6%80%8E%E4%B9%88%E5%8A%9E%EF%BC%9F) | 01 遇到困境怎么办？.mp3 01 遇到困境怎么办？.pdf 笔记： 遇到困境时的三个错误做法： 1、第⼀种是赌徒⼼理： 当⼀个⼈开始以赌徒⼼理追求⽬标时，也会吸引来那些利⽤他的⼼理压⼒、迎合他的需要，趁机赚便宜的⼈。 2、第⼆种错误的做法是在成败还没有完全确定时，⼀看苗头不对，马上改变策略。 今… |
@@ -78,7 +92,7 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-20 | [移民局系统出错，签证申请批了两次，能退款吗？](https://www.ozexplorers.com/%E6%BE%B3%E6%B4%B2%E7%94%9F%E6%B4%BB/2026/12/20/a-system-glitch-got-my-visa-granted-twice-can-i-get-a-refund.html) | 众所周知，155 签证（Resident Return Visa）在 2026 年 7 月的时候，从 490 刀暴涨到 1475 刀。 我要趁着圣诞和元旦两周假期回国，碰巧我的 155 签证旅行有效期也过了，于是在上周开始着手申请，按理说，应该是机器审核，提交后自动下签的。 然而，意外发生了。 |
 | 2026-12-20 | [2026年十大社会新闻民生事件](https://www.quji.org/archives/9060?pk_campaign=feed&pk_kwd=2026%25e5%25b9%25b4%25e5%258d%2581%25e5%25a4%25a7%25e7%25a4%25be%25e4%25bc%259a%25e6%2596%25b0%25e9%2597%25bb%25e6%25b0%2591%25e7%2594%259f%25e4%25ba%258b%25e4%25bb%25b6) | 每到年底，各类官方榜单总是充斥着宏大叙事与亮眼数据。但如果把视线拉回普通人的日常生活，这一年真正让人焦虑、愤怒、痛心、反复讨论的，往往是那些具体而微的切身之痛。这些新闻都被压在了宏大叙事里，我就是记忆一下我的2026！ |
 | 2026-12-20 | [让 Agent 查生产故障，靠的不是排障 Prompt，是证据链](https://atbug.com/agent-incident-analysis-evidence-chain/) | TL;DR 把日志、CI/CD、代码、Issue/PR 和文档包成 CLI，要求每步交出可复查证据，故障分析才不靠猜。 3R 恢复之后，故障分析最先暴露反馈缺口 故障分析是个伴随整个职业生涯的事。 开发和测试环境的故障还好说，现场随时能重来，大可以慢慢验证。生产环境不一样：业务压力压在头上，现场稍纵… |
-| 2026-12-20 | [AI 早报 2026-12-21：OpenAI 推出 Voyager 定向计划，首个模型 GPT-Ada 只向少数伙伴开放](https://www.jtxyh.com/daily/2026-12-21/) | 2026-12-21 AI 早报，共 9 条动态。OpenAI 12 月 21 日推出 Voyager 计划，按具体用例审核，向少数企业和研究机构开放尚未公开发布的模型，首个是 GPT-Ada，可经 Codex、OpenAI API 和合作平台使用，AMD、Shopify、Epic Games 等已… |
+| 2026-12-20 | [AI 早报 2026-12-21：Cleanview 数据：美国约 500 座数据中心预计于 2027 年投运](https://www.jtxyh.com/daily/2026-12-21/) | 2026-12-21 AI 早报，共 9 条动态。《华盛顿邮报》12 月 21 日根据研究机构 Cleanview 截至 12 月 18 日的数据报道，美国预计将有约 500 座数据中心在 2027 年投入运营。据 IT之家报道，中国银联 12 月 21 日宣布，产业伙伴可通过开放平台新设的智能体支… |
 | 2026-12-20 | [HyperOS4 移植包问题排查和修正](https://elmagnifico.tech/2026/12/21/HyperOS4-Fix/) | Foreword 上一篇改纯黑主题的时候，最后遇到两个问题没处理，现在用了一段时间又遇到一些新问题，打算一起处理一下 刷机包 https://1829428507.share.123pan.cn/123pan/FqHcjv-sFIUh 手机上这套系统，是酷安 KameYuki 基于小米 17（pud… |
 | 2026-12-20 | [做了 gap 博主，还算在 gap 吗](https://blog.solazy.me/20261220/) | 最近貌似 gap 博主这个赛道真的卷了起来 |
 | 2026-12-20 | [又见经典：呼兰河旁的孤影](https://blog.mfwt.top/index.php/archives/1831/) | 这抽象的学校要求每学期借书五本，每月至少一本，而且学期末还要交一份1500字的读书笔记，不做的还要影响什么文体分。抽象想法用抽象的办法去落实，抽象到家了。不过，这倒是一个小契机，既然学校整这种活... |
@@ -94,7 +108,6 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-20 | [](https://versun.me/tweet-2134596449065415124) | 这个1999年AI，很好地告诉我们预测无效：我问他能否买比特币，他建议我别买。这基本在说，如果我们靠AI安排我们的未来，大概是一塌糊涂。 — Michael Anti 因为 AI 给的都是最平均最可能的80%的情况 所以反着做 ^_^说不定更好？至少要么前20，要么后20，至少不是最稳的中间80 原… |
 | 2026-12-20 | [Warcraft II: Tides of Darkness updated](https://macsourceports.com/game/warcraft2) | The build of Wargus for Warcraft II: Tides of Darkness has been updated to version 3.3.3-20261220 of the project |
 | 2026-12-20 | [Warcraft: Orcs & Humans updated](https://macsourceports.com/game/warcraft) | The build of War1gus for Warcraft: Orcs & Humans has been updated to version 3.3.3-20261220 of the project |
-| 2026-12-20 | [Xash3D FWGS updated](https://macsourceports.com/sourceport/xash3d-fwgs) | The build of Xash3D FWGS for the Half-Life series of games has been updated to the latest code of the project\n\nhttps://macsourceports.com/sourceport… |
 | 2026-12-20 | [我把认真留给了工作，留给生活的却是「差不多」](https://blog.tjdata.site/posts/ordinary-days.html) | 从处理小事时的两种状态，想到喜欢的富士 X100VI，还有我希望怎样度过接下来的三年。 |
 | 2026-12-20 | [Rune updated](https://macsourceports.com/game/rune) | The build of Open Rune for Rune has been updated to version 1.2.23 of the project |
 | 2026-12-20 | [睡好觉；拉好屎](https://kaix.in/2026/1220/) | 不敢想象，我要分享养生经验，我太太知道的话怕是要笑了。不过笑也无妨，人对自己并不擅长的领域也会有些看法；我对所谓养生的看法就是，追求睡好觉，拉好屎。但在具体实践中，我对前人经验还是一概不闻不问的，只求小幅优化，方法也相当朴素。 说是朴素，但也为此专门买了个 Google Fitbit Air 来做效… |
@@ -115,7 +128,6 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-19 | [AI 早报 2026-12-20：《金融时报》：OpenAI 潜在贷款方要求缩短芯片抵押贷款期限，最短至 3 年](https://www.jtxyh.com/daily/2026-12-20/) | 2026-12-20 AI 早报，共 6 条动态。英国《金融时报》12 月 20 日援引知情人士报道，随着贷款方对 OpenAI 信用状况的担忧加剧，有意提供更多贷款的机构在近期谈判中提出，将芯片抵押融资期限从通常的 5 年缩至最短 3 年。美国得克萨斯州州长办公室当地时间 12 月 18… |
 | 2026-12-19 | [完美邮箱宣布停止运营](https://www.mailer.su/article/perfect-world-mail-sunset/) | 完美世界旗下的个人电子邮件服务「完美邮箱」宣布将于 2027 年 1 月 18 日停止运营, 数据请求受理期限最后截止为 2027 年 3 月 18 日. |
 | 2026-12-19 | [Quake II updated](https://macsourceports.com/game/quake2) | The build of Yamagi Quake II for Quake II has been updated to version 8.80 of the project |
-| 2026-12-19 | [Descent 3 updated](https://macsourceports.com/game/descent3) | The build of Descent 3 by Outrage Entertainment for Descent 3 has been updated to the latest code of the project |
 | 2026-12-19 | [Ultimate Lemmings updated](https://macsourceports.com/sourceport/ultimatelemmings) | The build of Ultimate Lemmings for the Lemmings series of games has been updated to version v3.4 of the project\n\nhttps://macsourceports.com/sourcepo… |
 | 2026-12-19 | [Total Annihilation updated](https://macsourceports.com/game/totalannihilation) | The build of Open Annihilation for Total Annihilation has been updated to version v0.9.8 of the project |
 | 2026-12-19 | [周末流水账 1219](https://blog.solazy.me/20261219/) | 周末愉快 |
@@ -188,7 +200,6 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-16 | [空腹力](https://www.geedea.pro/library/2026/kuufuku-wa-naze-ii-ka/) | 我读科普书有个习惯，拿到书会翻到最后几页看有没有写参考文献，没有的话，就在书里翻找脚注和章节末尾的注解。这本书什么都没有，唯一能为这本书严谨性和正确性做背书的就是书封上写在作者名字旁边的「医学博士」四个字——也就是说，这本书是否有用非常存疑。 不仅如此，越往后读，就越觉得作者是个中医信徒。我不是诋毁… |
 | 2026-12-16 | [AI 早报 2026-12-17：美光投资 250 亿美元在纽约建首个美国 HBM 先进封装基地，2031 年投产](https://www.jtxyh.com/daily/2026-12-17/) | 2026-12-17 AI 早报，共 27 条动态。美光 12 月 17 日宣布投资 250 亿美元，在纽约州马西建设其首个美国高带宽内存（HBM）先进封装基地，支持 2031 年起生产 HBM。路透社 12 月 17 日援引研究人员称，深圳航空曾在八条航线上试用 AI 定价。 |
 | 2026-12-16 | [3D 电影的退场](https://blog.solazy.me/20261216/) | 今天想聊聊这几年突然从商业电影上消失的 3D |
-| 2026-12-16 | [Quake III: Arena updated](https://macsourceports.com/game/quake3arena) | The build of ioquake3 for Quake III: Arena has been updated to the latest code of the project |
 | 2026-12-16 | [当 AI 开始拆解游戏：那些正在被重新移植到 PC 的主机游戏](https://banzhuanriji.com/blog/ai-game-recompilation.html) | 本文无意冒犯、伪装各已有商标和主体 如果您觉得自己的权益收到侵害，可以在本文留言或者联系 m@fuckbaid […] 当 AI 开始拆解游戏：那些正在被重新移植到 PC 的主机游戏 最先出现在 搬砖日记 。 |
 | 2026-12-16 | [亲情真的是英雄的软肋吗？](https://mobius.blog/26663.html) | 起了个早八，去看了《复仇者联盟 5》。其一，起太早还没有吃早饭，本来就够生气了；其二，这个早八还是为了看这部电 […] |
 | 2026-12-16 | [VS Code多账号登录切换](https://www.liesauer.net/blog/post/1070.html) | VSCode 多账号管理其实是 24 年就推出的功能，最近才挖掘出来使用，在 VS Code 里面切换 Copilot 就方便多了，分享一下。在额度告急的时候用 Copilot Free 撑一撑... |
@@ -207,7 +218,6 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-15 | [买包子](https://blog.solazy.me/20261215/) | 今天几个发生在我和我妈之间的生活小事儿 |
 | 2026-12-15 | [给博客做一份年度报告：Blog Wrapped 2026](https://liudon.com/posts/blog-wrapped-2026/) | 借助 AI 做了个开源的博客年度报告工具 Blog Wrapped：输入博客网址，一分钟回顾这一年的写作记录。 |
 | 2026-12-15 | [Goodbye, Douban](https://blog.est.im/2026/stdout-44) | 注册豆瓣7320天 标记过2213部电影 标记过347本书 标记过21张音乐 标记过142个喜欢 添加过12个条目 写过34篇评论 共有3个相册 上传过7张相片 参加了223个小组 关注过4个小站 小组 发起 877 回复 2868，9个小组的组长 记得豆瓣当年导流 qzone，社区氛围就下降一大截… |
-| 2026-12-15 | [Quake updated](https://macsourceports.com/game/quake) | The build of vkQuake for Quake has been updated to version 1.38.0 of the project |
 | 2026-12-15 | [](https://versun.me/tweet-2132712672424763821) | 给 Paseo 做了个邮件插件，准备 All In One 了，哈哈 有人需要吗，多的话我尽快打磨上架 原文： X |
 | 2026-12-15 | [那些我曾经喜欢过的音乐](https://www.hecaitou.com/2026/12/the-music-i-used-to-love.html) | 网易云刚刚发布十年总结，看到自己的榜单时，我陷入了迷惑。比如说，排名第三的这个哥们究竟是谁？再比如我怎么可能如此疯狂地听徐小凤，当时究竟是什么情况？我怎么一点印象都没有了？ 我想了很久，把榜单上的名字一个个点开，一张张专辑回忆。十年真的是一段太长的时间，以至于我根本忘记了十年前的我，或者也可以这样说… |
 | 2026-12-15 | [致歉信（2026 年版）](https://mobius.blog/26567.html) | 年底这段时间，一般是许多杂志、综艺节目做回顾专题的时候。而在所有的回顾专题里，「道歉」这个主题又是最容易引起爆 […] |
