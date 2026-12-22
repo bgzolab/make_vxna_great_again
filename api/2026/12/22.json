@@ -1,5 +1,68 @@
 [
   {
+    "title": "浏览器自动化成熟后，哪些工作该交给 Agent？",
+    "url": "https://koukyo.site/posts/browser-automation-for-agents/",
+    "date": "2026-12-22T17:02:00Z",
+    "description": "一年前用浏览器自动化提交商业表单翻车很惨，如今它终于真正可用了。这篇文章梳理了我认为的几条浏览器自动化原则，以及我现在在用的方案。",
+    "source_root_domain": "koukyo.site"
+  },
+  {
+    "title": "写一封信的技巧是什么？",
+    "url": "https://mobius.blog/27410.html",
+    "date": "2026-12-22T16:00:00Z",
+    "description": "既然这两天大家要陆续开始流行起让 AI 给自己写一封信，我在这里会建议大家在看完这封信后，再多问一个问题： 说 […]",
+    "source_root_domain": "mobius.blog"
+  },
+  {
+    "title": "AI 在代替人类来管站、阅读与留言吗？",
+    "url": "https://blog.mfwt.top/index.php/archives/1838/",
+    "date": "2026-12-22T13:58:00Z",
+    "description": "站上收到的第一条（能明显看出来的，下同）AI评论，应该是在今年的9/27，是一条垃圾评论（AI总结一下原文以绕过垃圾过滤器，然后将推广信息放到链接栏，并在评论正文里提一嘴）；而第一条AI非垃圾评...",
+    "source_root_domain": "mfwt.top"
+  },
+  {
+    "title": "2026 这一年",
+    "url": "https://hux.ink/posts/bye2026/",
+    "date": "2026-12-22T13:25:09Z",
+    "description": "2023 年写年终总结时，给自己选了三个同音字作为年度关键词：忙、盲、茫——工作白忙，投资盲目，未来迷茫。 三年过去了，原本打算故技重施，再找几个同音字概括一下 2026 年。思来想去，发现今年一个字就够了。 复。 工作周而复始，投资反反复复，博客到处复刻，年末照例复盘。 至于投资有没有复利？我只能说，我是时间的朋友。谁要是再问下去，咱们就不是朋友了。 一、长大了吗？ 2026 年是我的本命年。我爸、我妈、我妹，今年也都是本命年。 爸妈今年 60 岁了，我也 36 岁了。 昨天博客群里不知怎地，聊起了「长大」这个话题，我反问自己，长大是什么？我长大了吗？ 我现在还天天跟 6 岁的儿子吵架。 对于长大这件事，我好像一直没有一个清晰的概念。回过头来看，自己这三十多年，似乎一直在被时间、被各种各样的事情推着往前走。 学校毕业了，找工作。年龄到了，结婚生子。想有个安稳的住处了，加入买房大军。工龄长了，升职，带团队。父母年纪大了，带他们去医院做体检。娃上学了，辅导作业。 到了什么年纪，便去做这个年纪该做的事情。 小时候总觉得三十多岁的人已经是个很成熟的大人了。如今自己都三十好几了，结了婚，买了房",
+    "source_root_domain": "hux.ink"
+  },
+  {
+    "title": "未来的软件会如何发展",
+    "url": "https://brain-zhang.github.io/blog/2026/12/22/wei-lai-de-ruan-jian-hui-ru-he-fa-zhan/",
+    "date": "2026-12-22T12:20:41Z",
+    "description": "大模型正在吞噬一切软件；小到边边角角的工具，大到操作系统，似乎没有软件能够幸免； 最近一直在思考这些问题： 未来的软件市场会变成什么样子？我们还需要自己编写商业软件吗？是不是一切交给大模型即可？ 答： 未来的软件可能会跟餐饮，快消行业一样，各类微型服务和工具遍地开花，人们会为个性化付费，但是很难再出现一类商业软件巨头垄断一个行业了；但是大模型可能会出现几个巨头一直把持一切； 另外，未来99%的软件不是直接为人设计的，而是为Agent设计的； 未来的主流的交互终端是什么类型的？人们还会需要电脑这个形态的设备吗？ 答： 可能未来电脑这种设备，会变成一种少数专业人士才需要的特殊设备；普通人，只需要一个类似手机的终端，甚至是一个VR眼镜就可以了；语音交互变成最主要的交互手段，也不排除脑机接口技术的发展； 未来开源模型和闭源模型的生态会是什么样子的？本地运行的模型跟云端模型如何共存？ 答： 开源模型会主攻本地部署，闭源模型云端部署；未来人们的设备可能会在本地运行一个开源的小模型，处理所有隐私性的工作和数据，然后本地小模型会自动与云端大模型交互，处理复杂任务； 未来的操作系统是什么样子的？我们还需",
+    "source_root_domain": "brainz.fun"
+  },
+  {
+    "title": "Quetoo updated",
+    "url": "https://macsourceports.com/game/quetoo",
+    "date": "2026-12-22T12:00:43Z",
+    "description": "The build of Quetoo has been updated to version v1.0.151 of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "Total Annihilation updated",
+    "url": "https://macsourceports.com/game/totalannihilation",
+    "date": "2026-12-22T12:00:42Z",
+    "description": "The build of Open Annihilation for Total Annihilation has been updated to version v0.9.9 of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "Dune II updated",
+    "url": "https://macsourceports.com/game/dune2",
+    "date": "2026-12-22T12:00:41Z",
+    "description": "The build of Dune Legacy for Dune II has been updated to version 1.0.890 of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "三体，奇观多于故事",
+    "url": "https://haoluobo.com/2026/12/the-three-body-problem-more-spectacle-than-story/",
+    "date": "2026-12-22T11:41:07Z",
+    "description": "年初想把一些科幻的点子写成小说，想要动手却发现有些无从下手。要把一些零碎的点子变成一部完整的故事并不是一件容易 […]",
+    "source_root_domain": "haoluobo.com"
+  },
+  {
     "title": "homelab：给网站添加对话组件和赞助支付",
     "url": "https://dsx2016.com/homelab-adding-a-chat-widget-and-sponsorship-payments-to-your-website/",
     "date": "2026-12-22T10:11:26Z",
@@ -25,13 +88,6 @@
     "url": "https://macsourceports.com/game/dungeonkeeper",
     "date": "2026-12-22T09:30:33Z",
     "description": "The build of KeeperFX for Dungeon Keeper has been updated to the latest code of the project",
-    "source_root_domain": "macsourceports.com"
-  },
-  {
-    "title": "Dune II updated",
-    "url": "https://macsourceports.com/game/dune2",
-    "date": "2026-12-22T09:27:12Z",
-    "description": "The build of Dune II - The Maker for Dune II has been updated to version 0.8.5-20261222 of the project",
     "source_root_domain": "macsourceports.com"
   },
   {
@@ -145,6 +201,13 @@
     "date": "2026-12-21T23:19:46Z",
     "description": "值得关注 Claude Opus 5.6 与 Sonnet 5.6 发布：同价替代前代，Sonnet 5.6 成免费版默认模型",
     "source_root_domain": "versun.me"
+  },
+  {
+    "title": "AI 早报 2026-12-22：以色列与 Nebius 签订六年 AI 算力协议，金额约 25.9 亿谢克尔",
+    "url": "https://www.jtxyh.com/daily/2026-12-22/",
+    "date": "2026-12-21T16:00:00Z",
+    "description": "2026-12-22 AI 早报，共 21 条动态。以色列总理办公室国家人工智能局与财政部会计总署宣布，已与 Nebius 签署六年协议，金额约 25.9 亿谢克尔（约 7.8 亿美元），为全国提供基于 Nvidia 先进 GPU 的算力服务。12月22日港股收盘，恒生科技指数跌2.66%，AI…",
+    "source_root_domain": "jtxyh.com"
   },
   {
     "title": "Deadline 是第一生产力",

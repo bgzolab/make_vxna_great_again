@@ -27,11 +27,19 @@ Blocked domains are skipped during fetch and excluded from README and status out
 
 | Date | Title | Summary |
 | --- | --- | --- |
+| 2026-12-22 | [浏览器自动化成熟后，哪些工作该交给 Agent？](https://koukyo.site/posts/browser-automation-for-agents/) | 一年前用浏览器自动化提交商业表单翻车很惨，如今它终于真正可用了。这篇文章梳理了我认为的几条浏览器自动化原则，以及我现在在用的方案。 |
+| 2026-12-22 | [写一封信的技巧是什么？](https://mobius.blog/27410.html) | 既然这两天大家要陆续开始流行起让 AI 给自己写一封信，我在这里会建议大家在看完这封信后，再多问一个问题： 说 […] |
+| 2026-12-22 | [AI 在代替人类来管站、阅读与留言吗？](https://blog.mfwt.top/index.php/archives/1838/) | 站上收到的第一条（能明显看出来的，下同）AI评论，应该是在今年的9/27，是一条垃圾评论（AI总结一下原文以绕过垃圾过滤器，然后将推广信息放到链接栏，并在评论正文里提一嘴）；而第一条AI非垃圾评... |
+| 2026-12-22 | [2026 这一年](https://hux.ink/posts/bye2026/) | 2023 年写年终总结时，给自己选了三个同音字作为年度关键词：忙、盲、茫——工作白忙，投资盲目，未来迷茫。 三年过去了，原本打算故技重施，再找几个同音字概括一下 2026 年。思来想去，发现今年一个字就够了。 复。 工作周而复始，投资反反复复，博客到处复刻，年末照例复盘。 至于投资有没有复利？我只能… |
+| 2026-12-22 | [未来的软件会如何发展](https://brain-zhang.github.io/blog/2026/12/22/wei-lai-de-ruan-jian-hui-ru-he-fa-zhan/) | 大模型正在吞噬一切软件；小到边边角角的工具，大到操作系统，似乎没有软件能够幸免； 最近一直在思考这些问题： 未来的软件市场会变成什么样子？我们还需要自己编写商业软件吗？是不是一切交给大模型即可？ 答： 未来的软件可能会跟餐饮，快消行业一样，各类微型服务和工具遍地开花，人们会为个性化付费，但是很难再出… |
+| 2026-12-22 | [Quetoo updated](https://macsourceports.com/game/quetoo) | The build of Quetoo has been updated to version v1.0.151 of the project |
+| 2026-12-22 | [Total Annihilation updated](https://macsourceports.com/game/totalannihilation) | The build of Open Annihilation for Total Annihilation has been updated to version v0.9.9 of the project |
+| 2026-12-22 | [Dune II updated](https://macsourceports.com/game/dune2) | The build of Dune Legacy for Dune II has been updated to version 1.0.890 of the project |
+| 2026-12-22 | [三体，奇观多于故事](https://haoluobo.com/2026/12/the-three-body-problem-more-spectacle-than-story/) | 年初想把一些科幻的点子写成小说，想要动手却发现有些无从下手。要把一些零碎的点子变成一部完整的故事并不是一件容易 […] |
 | 2026-12-22 | [homelab：给网站添加对话组件和赞助支付](https://dsx2016.com/homelab-adding-a-chat-widget-and-sponsorship-payments-to-your-website/) | 对话组件 使用开源的libredesk https://github.com/abhinavxd/libred... homelab：给网站添加对话组件和赞助支付 最先出现在 大师兄2016 。 |
 | 2026-12-22 | [Call to Power II updated](https://macsourceports.com/game/ctp2) | The build of Apolyton Call to Power II Source Code Project for Call to Power II has been updated to the latest code of the project |
 | 2026-12-22 | [Might and Magic VII: For Blood and Honor updated](https://macsourceports.com/game/mightandmagic7) | The build of OpenEnroth for Might and Magic VII: For Blood and Honor has been updated to the latest code of the project |
 | 2026-12-22 | [Dungeon Keeper updated](https://macsourceports.com/game/dungeonkeeper) | The build of KeeperFX for Dungeon Keeper has been updated to the latest code of the project |
-| 2026-12-22 | [Dune II updated](https://macsourceports.com/game/dune2) | The build of Dune II - The Maker for Dune II has been updated to version 0.8.5-20261222 of the project |
 | 2026-12-22 | [Xash3D FWGS updated](https://macsourceports.com/sourceport/xash3d-fwgs) | The build of Xash3D FWGS for the Half-Life series of games has been updated to the latest code of the project\n\nhttps://macsourceports.com/sourceport… |
 | 2026-12-22 | [Descent 3 updated](https://macsourceports.com/game/descent3) | The build of Descent 3 by Outrage Entertainment for Descent 3 has been updated to the latest code of the project |
 | 2026-12-22 | [Quake III: Arena updated](https://macsourceports.com/game/quake3arena) | The build of Quake3e for Quake III: Arena has been updated to the latest code of the project |
@@ -48,6 +56,7 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-22 | [工作变动](https://blog.chen-di.com/archive/gong-zuo-bian-dong/) | 因为业务需要兼职上海公司的运维，涨薪两千；后来岗位不再需要兼职，涨薪随之被收回，几番沟通后最终变成了降薪两千。 |
 | 2026-12-22 | [从零实现 Agent](https://blog.snxq.cc/?post=issue-47) | 打开终端，先建一个空目录，导出模型配置： mkdir agent-from-scratch && cd agent-from-scratch export LLMAPIKEY="你的 API Key" export LLMBASEURL="https://你的模型网关/v1" export LLMM… |
 | 2026-12-21 | [科技资讯中文早报｜2026-12-22](https://versun.me/tech-news-daily-2026-12-22) | 值得关注 Claude Opus 5.6 与 Sonnet 5.6 发布：同价替代前代，Sonnet 5.6 成免费版默认模型 |
+| 2026-12-21 | [AI 早报 2026-12-22：以色列与 Nebius 签订六年 AI 算力协议，金额约 25.9 亿谢克尔](https://www.jtxyh.com/daily/2026-12-22/) | 2026-12-22 AI 早报，共 21 条动态。以色列总理办公室国家人工智能局与财政部会计总署宣布，已与 Nebius 签署六年协议，金额约 25.9 亿谢克尔（约 7.8 亿美元），为全国提供基于 Nvidia 先进 GPU 的算力服务。12月22日港股收盘，恒生科技指数跌2.66%，AI… |
 | 2026-12-21 | [Deadline 是第一生产力](https://blog.solazy.me/20261221/) | 刚才把最后一版 Keynote 改完，顺手打好 App 的新安装包，抬头看表才意识到，今天真是硬生生把一天掰成了四天在过。 这周我只有周一这一天待在杭州。明天就要飞深圳，后天是公司组织的闭门沙龙，要当着存量客户的面发布一款新产品，并直接邀请他们进内测。比较要命的是，这个新产品从最早的形态设计、代码开… |
 | 2026-12-21 | [R#133 极端化](https://blog.sakanano.moe/journals/random_133) | 2026.12.15 ~ 2026.12.21 |
 | 2026-12-21 | [23个概念帮助你理解人性、认识自我、分析他人](https://blog.brmys.cn/human-nature-23) | 源于X帖子：x.com/girisimcihisler/status/2134547850847813815 |
@@ -129,7 +138,6 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-19 | [完美邮箱宣布停止运营](https://www.mailer.su/article/perfect-world-mail-sunset/) | 完美世界旗下的个人电子邮件服务「完美邮箱」宣布将于 2027 年 1 月 18 日停止运营, 数据请求受理期限最后截止为 2027 年 3 月 18 日. |
 | 2026-12-19 | [Quake II updated](https://macsourceports.com/game/quake2) | The build of Yamagi Quake II for Quake II has been updated to version 8.80 of the project |
 | 2026-12-19 | [Ultimate Lemmings updated](https://macsourceports.com/sourceport/ultimatelemmings) | The build of Ultimate Lemmings for the Lemmings series of games has been updated to version v3.4 of the project\n\nhttps://macsourceports.com/sourcepo… |
-| 2026-12-19 | [Total Annihilation updated](https://macsourceports.com/game/totalannihilation) | The build of Open Annihilation for Total Annihilation has been updated to version v0.9.8 of the project |
 | 2026-12-19 | [周末流水账 1219](https://blog.solazy.me/20261219/) | 周末愉快 |
 | 2026-12-19 | [esp32 cyd LoRa模块通信 DX-LR22-433T22D](https://dsx2016.com/esp32-cyd-rola-module-communication-dx-lr22-433t22d/) | cyd LoRa 使用2个cyd 2.8寸来做屏幕显示的消息发送和接收 使用DX-LR22-433T22D L... esp32 cyd LoRa模块通信 DX-LR22-433T22D 最先出现在 大师兄2016 。 |
 | 2026-12-19 | [12月读书](https://1900.live/12yue-du-shu/) | Photo by Gülfer ERGİN / Unsplash Amber琥珀，是一个依然做的一个全新社区式结构的博客聚合站点，入驻的博主可以将博客的文章、Notes一键同步至琥珀，站点配色优雅，功能齐全，最近还增加了许多有意思的小玩意儿，比如集邮和月度同题共创。 这个月的共创主题是你读过的书，这… |
