@@ -27,6 +27,11 @@ Blocked domains are skipped during fetch and excluded from README and status out
 
 | Date | Title | Summary |
 | --- | --- | --- |
+| 2026-12-22 | [2026 数字生活开支](https://hux.ink/posts/2026-digital-expenses/) | 在上一篇文章的评论区提到，我每年读书其实很少，而且近年来越来越少，到今年真正读完的只有三本了。但是微信读书的会员我还是每年在续费年卡。 微信读书年卡 168 元。其实并不缺乏找书的渠道，平日里读的这些书在 Z-Library 上面都有，直接敲个书名发给 TG Bot，立马就能拿到资源。但我还是喜欢使… |
+| 2026-12-22 | [写在 2027 年新年之前](https://mobius.blog/27298.html) | 这个每年只会发一次的系列，时隔这么久，是不是需要一个前情提要？ 从玛雅人预言“世界末日”的 2012 年开始， […] |
+| 2026-12-22 | [Flink JobManager 堆内存 OOM 及滚动更新卡死排障](https://199604.com/3780) | Flink JobManager 堆内存 OOM 及滚动更新卡死排障 记录时间：2026-12-22 环境：F […] |
+| 2026-12-22 | [我才发现，重庆看普通门诊也能报销](https://depp.wang/2026/chongqing-outpatient-insurance/) | 我才发现，在重庆用职工医保看普通门诊，一年里符合医保规定的费用累计超过 200 块，超出的部分就可以报销。我翻了下自己的记录，有一次检查花了 241 块多，医保统筹一分钱也没报。后来又做了一次检查，只花了 62 块多，反倒报了 7 块 2。 |
+| 2026-12-21 | [科技资讯中文早报｜2026-12-22](https://versun.me/tech-news-daily-2026-12-22) | 值得关注 Claude Opus 5.6 与 Sonnet 5.6 发布：同价替代前代，Sonnet 5.6 成免费版默认模型 |
 | 2026-12-21 | [Deadline 是第一生产力](https://blog.solazy.me/20261221/) | 刚才把最后一版 Keynote 改完，顺手打好 App 的新安装包，抬头看表才意识到，今天真是硬生生把一天掰成了四天在过。 这周我只有周一这一天待在杭州。明天就要飞深圳，后天是公司组织的闭门沙龙，要当着存量客户的面发布一款新产品，并直接邀请他们进内测。比较要命的是，这个新产品从最早的形态设计、代码开… |
 | 2026-12-21 | [R#133 极端化](https://blog.sakanano.moe/journals/random_133) | 2026.12.15 ~ 2026.12.21 |
 | 2026-12-21 | [23个概念帮助你理解人性、认识自我、分析他人](https://blog.brmys.cn/human-nature-23) | 源于X帖子：x.com/girisimcihisler/status/2134547850847813815 |
@@ -69,7 +74,7 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-21 | [](https://versun.me/tweet-2134858503420530774) | 很不幸，家里的路由器中招了上周披露的 MediaTek 驱动的安全问题，不过攻击前提是对方得在 Wi-Fi 信号能覆盖到的位置 还在犹豫要不要刷 ImmortalWrt，主要是真不想折腾。。。太浪费时间了。。。 https://thecybersecguru.com/exploits/mediate… |
 | 2026-12-21 | [](https://versun.me/tweet-2134812209545154942) | 目前所有的 Personal Agent 产品，有一个算一个，可观测性/可见性都非常差， 除非 AI 主动告知或者用户主动创建 panel/dashboard，否则完全不知道 AI 目前的状态 原文： X |
 | 2026-12-21 | [大脑充血 Vol.106：不再自托管 RSS、Anna's Archive 被强制执法](https://www.geedea.pro/weekly/106/) | 过得好快的一周。开头不知道写什么，就写一写下周计划吧。我打算研究一下好的防爬虫方案，然后搭建自己的 gotwebd 服务器，继 Forgejo 和 cgit 服务器双双被爬虫打爆，这次我要谨慎一点了。此外，我还打算建立自己的 gemini:// 胶囊和 gopher:// 服务器，正好 Brenna… |
-| 2026-12-20 | [科技资讯中文早报｜2026-12-21](https://versun.me/tech-news-daily-2026-12-21) | 值得关注 Node.js 26.15.1 修复高危 JSON.parse() 漏洞，Vercel Functions 已全量热修 Vercel CEO Guillermo Rauch 确认，Vercel 已在全部 19 个区域为 Node.js 26.x Functions 打上补丁，无需重新部署；… |
+| 2026-12-20 | [科技资讯中文早报｜2026-12-21](https://versun.me/tech-news-daily-2026-12-21) | 值得关注 Node.js 26.15.1 修复高危 JSON.parse() 漏洞，Vercel Functions 已全量热修 Node.js 26.15.1 修复高危 JSON.parse() 漏洞 CVE-2026-143945。Vercel 已为全部 19 个区域的 Node.js 26.x… |
 | 2026-12-20 | [移民局系统出错，签证申请批了两次，能退款吗？](https://www.ozexplorers.com/%E6%BE%B3%E6%B4%B2%E7%94%9F%E6%B4%BB/2026/12/20/a-system-glitch-got-my-visa-granted-twice-can-i-get-a-refund.html) | 众所周知，155 签证（Resident Return Visa）在 2026 年 7 月的时候，从 490 刀暴涨到 1475 刀。 我要趁着圣诞和元旦两周假期回国，碰巧我的 155 签证旅行有效期也过了，于是在上周开始着手申请，按理说，应该是机器审核，提交后自动下签的。 然而，意外发生了。 |
 | 2026-12-20 | [2026年十大社会新闻民生事件](https://www.quji.org/archives/9060?pk_campaign=feed&pk_kwd=2026%25e5%25b9%25b4%25e5%258d%2581%25e5%25a4%25a7%25e7%25a4%25be%25e4%25bc%259a%25e6%2596%25b0%25e9%2597%25bb%25e6%25b0%2591%25e7%2594%259f%25e4%25ba%258b%25e4%25bb%25b6) | 每到年底，各类官方榜单总是充斥着宏大叙事与亮眼数据。但如果把视线拉回普通人的日常生活，这一年真正让人焦虑、愤怒、痛心、反复讨论的，往往是那些具体而微的切身之痛。这些新闻都被压在了宏大叙事里，我就是记忆一下我的2026！ |
 | 2026-12-20 | [让 Agent 查生产故障，靠的不是排障 Prompt，是证据链](https://atbug.com/agent-incident-analysis-evidence-chain/) | TL;DR 把日志、CI/CD、代码、Issue/PR 和文档包成 CLI，要求每步交出可复查证据，故障分析才不靠猜。 3R 恢复之后，故障分析最先暴露反馈缺口 故障分析是个伴随整个职业生涯的事。 开发和测试环境的故障还好说，现场随时能重来，大可以慢慢验证。生产环境不一样：业务压力压在头上，现场稍纵… |
@@ -212,27 +217,6 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-15 | [](https://versun.me/tweet-2132640564554465719) | 🎉 LAUNCH DAY The new Gemini agent is one continuous thread, like texting a trusted assistant for quick questions and background errands. It's FREE and… |
 | 2026-12-15 | [近期 Plog](https://blog.itaober.com/posts/recent-plog) | 最近被 AI 抢走了所有的注意力，始终无法沉下心来写点什么。这事又不想让 AI 代劳，那就先发几张照片吧。 |
 | 2026-12-15 | [近期 Plog](https://blog.itaober.com/posts/plog) | 最近被 AI 抢走了所有的注意力，始终无法沉下心来写点什么。这事又不想让 AI 代劳，那就先发几张照片吧。 |
-| 2026-12-14 | [科技资讯中文早报｜2026-12-15](https://versun.me/tech-news-daily-2026-12-15) | 值得关注 OpenAI 发布 Skydive：语音驱动的常驻电脑操作 Agent OpenAI 在 ChatGPT macOS 桌面应用中推出 Skydive——一个常驻的 computer-use agent，通过语音或文字下达指令，可直接接管用户的电脑执行浏览、表格、邮件甚至游戏等任务，速度据称… |
-| 2026-12-14 | [New Release: F-15 Strike Eagle II](https://macsourceports.com/game/f15se2) | I think this may be the first flight simulator on the site. F-15 Strike Eagle II is what it says on the tin - a combat flight simulator where you pilo… |
-| 2026-12-14 | [Magic Carpet 2: The Netherworlds updated](https://macsourceports.com/game/magiccarpet2) | The build of remc2 for Magic Carpet 2: The Netherworlds has been updated to version 0.9.18.0-20261214 of the project |
-| 2026-12-14 | [AI 早报 2026-12-15：Dell’Oro：第三季度数据中心组件营收同比增长 202%，内存和存储涨价推高收入](https://www.jtxyh.com/daily/2026-12-15/) | 2026-12-15 AI 早报，共 21 条动态。Dell’Oro Group 估计，2026 年第三季度，全球数据中心服务器和存储系统所用半导体及组件营收同比增长 202%。Cloudflare 12月14日宣布，与一家未具名的美国头部 AI 公司签下七年期协议，总额超过 86 亿美元。 |
-| 2026-12-14 | [R#132 Token的回报](https://blog.sakanano.moe/journals/random_132) | 2026.12.08 ~ 2026.12.14 |
-| 2026-12-14 | [我们说 AI 错了，到底是什么意思？](https://www.tortorse.com/archives/what-do-we-mean-when-ai-is-wrong/) | 雨巷与倒影里的晴天 |
-| 2026-12-14 | [不承认，不代表不存在](https://blog.solazy.me/20261214/) | 今天通过我爸戒烟这个事儿来引出一个更值得探讨的话题 |
-| 2026-12-14 | [New Release: BOOM](https://macsourceports.com/game/boom) | I'm kinda surprised I haven't put a Bomberman clone on here before but that's what BOOM is: a shareware title from the 90's where " Bomberman meeds… |
-| 2026-12-14 | [【笔记】01.京东CPS赚佣，如何在小红书引流2k人，0门槛带货 GMV 60w+](https://blog.brmys.cn/4-Archives/%E8%AF%AD%E9%9B%80%E7%9F%A5%E8%AF%86%E5%BA%93-2025.08.22/%E8%8B%8F%E8%8B%8F%E7%9A%84%E8%BE%93%E5%87%BA%E3%80%90Output%E3%80%91/%F0%9F%92%B0%E9%87%91%E9%92%B1%E5%85%B3%E7%B3%BB/%E8%B5%9A%E9%92%B1%E6%A1%88%E4%BE%8B%E5%BA%93/%E3%80%90%E7%AC%94%E8%AE%B0%E3%80%9101.%E4%BA%AC%E4%B8%9CCPS%E8%B5%9A%E4%BD%A3%EF%BC%8C%E5%A6%82%E4%BD%95%E5%9C%A8%E5%B0%8F%E7%BA%A2%E4%B9%A6%E5%BC%95%E6%B5%812k%E4%BA%BA%EF%BC%8C0%E9%97%A8%E6%A7%9B%E5%B8%A6%E8%B4%A7-GMV-60w+) | . |
-| 2026-12-14 | [homelab: DiskGenius数据恢复和pve nas](https://dsx2016.com/homelab-diskgenius-data-recovery-and-proxmox-nas/) | DiskGenius数据恢复 之前准备出一个5T的游戏移动硬盘，让ai检测一下读写速度或者坏盘之类的硬盘数据 ... homelab: DiskGenius数据恢复和pve nas 最先出现在 大师兄2016 。 |
-| 2026-12-14 | [生活碎碎念：大城小梦](https://blog.mfwt.top/index.php/archives/1779/) | 半年前，写『小城大梦』的时候就想到，如果讲究对仗排比，是可以反过来谈『大城小梦』的——写文不成问题，但倘若是无端开聊，又会显得太水，于是似乎又没有要说的必要了。在这个想法搁置了很久之后，最近半个... |
-| 2026-12-14 | [](https://versun.me/tweet-2132359559150981440) | AI订阅简化到了： OpenAI $20 Google AI Pro $20 Devin $20 — wong2 我的： Google AI Pro x2 $40 Devin $20 日常全靠免费的 SWE 2.1 原文： X |
-| 2026-12-14 | [分析型人格](https://www.hecaitou.com/2026/12/the-analytical-personality.html) | 今天是 2026 年 12 月 14 日，距离 2022 年 11 月 30 日 ChatGPT 发布已经过去了 4 年时间。也是在那一年的 5 月 18 日，我用 AI 生成了第一张图片，并从此开始每天自己为文章制作插图。 四年过去了，经常有读者跑来笑我：菜头叔，你还在用 M idjourney… |
-| 2026-12-14 | [](https://versun.me/tweet-2132302731465617637) | 我让 GPT-6.3 Astra 想办法毁掉一个年轻人 唯一的要求是，让他始终觉得自己在变优秀…… — Liszt @grok 请阅读图里截图的内容，然后告诉我，对于已经在局内的年轻人，应该如何破局 Grok: 核心陷阱是“感觉自己在变好”替代了真实产出。破局很简单也很残酷：立刻选一件事，砍掉其他所… |
-| 2026-12-14 | [告别我的第一份工作](https://liudon.com/posts/leaving-my-first-job/) | 十五年的青春谢幕。 |
-| 2026-12-14 | [](https://versun.me/tweet-2132297635784778228) | 给 Bot 划分不同的职位、职责和功能，其实很像做知识管理时给笔记分类 不能说毫无用处，但往往弊大于利。 它不仅拉高了管理成本，随着数量增加，整体效率反而会越来越低 到最后，就会和整理笔记陷入一样的怪圈：热衷于折腾各种新工具来「解决问题」，不知不觉沉迷在虚幻的高效率里 原文： X |
-| 2026-12-14 | [莫比乌斯在 ChatGPT 算法里的 2026 年](https://mobius.blog/26558.html) | 昨天在 TG 频道感慨了一番： 2026 年最后半个月了，今年写了 334 篇文章，本来想着今年跟去年持平写过 […] |
-| 2026-12-14 | [大脑充血 Vol.105：无时区时间](https://www.geedea.pro/weekly/105/) | 不知道为什么，坐在电脑前想起的是这段歌词： Raoul: Monsieur don’t argue Isn’t this the letter you wrote Firmin: And what is is that we’re meant to have wrote? …Written! ——… |
-| 2026-12-14 | [](https://versun.me/tweet-2132272130847056081) | 自我从 Hermes 转到 Paseo 后，最难受的就是 Paseo 的定时任务太简陋了，几乎不可用 所以花了一周左右做了个自动化任务插件: Automations 可以创建纯脚本和 Agent 任务，还支持 Github/GitLab/Gitea 事件触发任务，可以设置为默认定时工具，也支持 AI… |
-| 2026-12-14 | [用 AI Agent 写代码，我是怎么保护数据安全的](https://depp.wang/2026/ai-agent-data-security/) | 我在 MacBook Air 上用 AI Agent 写代码，有时候需要用到云效、Teambition，还会用到 DBHub，让 AI 帮我查下数据库。访问云效、Teambition 需要 Token，连接数据库需要账号密码。但这几个服务的 Token 和数据库的账号密码，我都配在了另外一台电脑上。… |
-| 2026-12-14 | [南京的第一场雪](https://blog.chen-di.com/archive/nan-jing-de-di-yi-chang-xue/) | 南京的第一场雪比预报提前到来，今年不再是一人独赏，而是和 Ainne 一起见证了这场初雪。 |
 
 ## Vibe Coding
 
