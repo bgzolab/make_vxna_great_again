@@ -27,7 +27,18 @@ Blocked domains are skipped during fetch and excluded from README and status out
 
 | Date | Title | Summary |
 | --- | --- | --- |
+| 2026-12-23 | [小诗一首——《⏚》](https://blog.est.im/2026/stdout-46) | 《⏚》 by est 自文字始，天通绝地。 先贤千年思想之风， 将符号吹至电离。 今代码与证明在云端自书， 君可知， 当符号接地之时， 将是怎样一场惊天⚡️霹雳。 语文是我最不擅长的了，见笑。但就手痒想写 解析： 1. ⏚ 是电路图里的“接地”符号 2. 绝地天通为了押韵，强行倒置。但细说此事，文字… |
+| 2026-12-23 | [「言说」从 GesF-AGG 里读出的「我」](https://www.wdssmq.com/post/20200907721.html) | 按语 · 缘起与术词 因果 ：先按你的要求分析 wdssmq/GesF-AGG 的首次提交时间与更新频率（10 天 / 97 次提交）；随后你主动提出「我是这个仓库的作者，也是里边收录的那些内容的作者，总结一下『我』」，才有了这篇自画像。为写它，又回读了 README、 .codebuddy/rul… |
+| 2026-12-23 | [那个死硬老白男走了](https://www.hecaitou.com/2026/12/that-die-hard-old-white-guy-is-gone.html) | 克林特·伊斯特伍德于 12 月 22 日离世，享年 96 岁。在他身后的确可以用上那句话「一个时代落幕了」，非常贴切。从电影史的角度来看，他一个人的演艺生涯长达七十多年，以导演身份拿到两次奥斯卡最佳导演奖，以制片人身份也拿到两次最佳影片奖，而且还做过自己电影的配乐。就在两年前，他在 94 岁高龄还执… |
+| 2026-12-23 | [如何让一个女人破大防？](https://mobius.blog/27446.html) | 今天不是标题党，是真的聊一聊如何让一个女人破防。 今天聊的是“狗公园”的条支线故事。 前情提要，股东想逼着狗公 […] |
+| 2026-12-23 | [从“无法复现”到官方跟进：我发现了一个 macOS 跨桌面录屏 Bug](https://liudon.com/posts/macos-offscreen-capture-gap-chromium-webkit/) | 开发 ScreenCaptureKit 跨桌面录屏工具时遇到 Chrome 与 Safari 黑屏。从 Chromium“无法复现”、17 步二分定位 r1582742 与 hasActiveWindowSharingSession 限制，到推动 WebKit 官方跟进修复。 |
+| 2026-12-23 | [New Release: GLtron](https://macsourceports.com/game/gltron) | GLtron is a 3D take on the light cycles from Tron : you and up to three opponents ride around an arena leaving walls behind you, and the last one who… |
+| 2026-12-23 | [测试](https://1900.live/post-20261223-113023-88c3418d/) |  |
+| 2026-12-23 | [New Release: Gish](https://macsourceports.com/game/gish) | Gish is a physics platformer where you play a ball of tar whose human girlfriend gets kidnapped, so you head into the sewers to get her back. You can… |
+| 2026-12-23 | [297、冬至](https://1900.live/297-dongzhi/) | 夜到此夜最长，日到此日最短，天地在最深的黑里，悄悄翻过了冬至这一页。 太阳行至黄经 270°，冬至，阴极之至，一阳来复，是数九寒天的第一夜，也是岁末最深的一笔。 蚯蚓结，麋角解，水泉动。蚯蚓蜷起身子，在冻土里把身子结成结；麋鹿感到阴气渐退，头上旧角应时而落；山间的冰层之下，泉水开始有了细响，先醒的总… |
+| 2026-12-23 | [](https://versun.me/tweet-2135530083955962355) | 给 Paseo 做了个邮件插件，准备 All In One 了，哈哈 有人需要吗，多的话我尽快打磨上架 — Versun Paseo Email 插件已经上线啦， 你现在可以在 Paseo 里收发邮件了😎 这是我做的第 4 个 Paseo 插件 你可以让 AI 直接替你处理所有邮件， 它还附带一个邮… |
 | 2026-12-23 | [Memos #2026-12-22](https://blog.itaober.com/memos/memo_20261222113223_kjv6un) | 19:33 刘振东摔断腿那段太精彩了，幽默对抗苦难属于是。 |
+| 2026-12-23 | [Apple 人机界面指南（HIG）总结](https://blog.chen-di.com/archive/apple-hig-summary/) | 对 Apple Human Interface Guidelines（人机界面指南）核心章节的详细总结，覆盖设计原则、颜色、排版、布局、材质与 Liquid Glass、App 图标、无障碍、菜单及常用 UI 组件规范。 |
 | 2026-12-22 | [科技资讯中文早报｜2026-12-23](https://versun.me/tech-news-daily-2026-12-23) | 值得关注 SpaceX 首次完整回收轨道级火箭：星舰第 16 飞实现双塔捕获 12 月 22 日，星舰 Flight 16 在得州 Starbase 完成首次"双捕获"：继前一天超重型助推器回收后，上级飞船 Ship 43 也落入发射塔机械臂。马斯克称这是人类历史上首次完整回收一枚轨道级火箭，两级状… |
 | 2026-12-22 | [2026年总结——旅行，研究与思考](https://eduardoqian.com/archives/nian-zhong-zong-jie-lu-xing-yan-jiu-yu-si-kao) | 又到了年底，写年终总结的时候了。今年除了过年回了一趟国，整年都在欧洲，相比于去年下半年纯在家里蹲，今年去了很多地方，也做了不少工作。 旅行 今年相比于以往，是出去旅游最多的一年。从5月开始一直到10月，隔段时间就出去旅行，去了意大利，法国，挪威，比利时/德国。 详细的可以看： 意大利之旅(一) 意大 |
 | 2026-12-22 | [“棍棒”底下出孝 Agent —— AEL 使用小记](https://www.l1ch40.com/2026/12/blog-post.html) | 本文来自我在维护一个 Go 后端仓库时的实际经历。为便于对外说明，文中的业务名称、类型标识和部分流程做了合并与改写；分层约定、违规的形式以及检查结果保持不变。读者不需要了解原项目，也可以独立阅读。 我维护一个运行了数年的 Go 后端仓库。过去在这个仓库里提交代码的，基本都是几个后端同事。目录怎么划分… |
@@ -60,7 +71,7 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-22 | [工作变动](https://blog.chen-di.com/archive/gong-zuo-bian-dong/) | 因为业务需要兼职上海公司的运维，涨薪两千；后来岗位不再需要兼职，涨薪随之被收回，几番沟通后最终变成了降薪两千。 |
 | 2026-12-22 | [从零实现 Agent](https://blog.snxq.cc/?post=issue-47) | 打开终端，先建一个空目录，导出模型配置： mkdir agent-from-scratch && cd agent-from-scratch export LLMAPIKEY="你的 API Key" export LLMBASEURL="https://你的模型网关/v1" export LLMM… |
 | 2026-12-21 | [科技资讯中文早报｜2026-12-22](https://versun.me/tech-news-daily-2026-12-22) | 值得关注 Claude Opus 5.6 与 Sonnet 5.6 发布：同价替代前代，Sonnet 5.6 成免费版默认模型 |
-| 2026-12-21 | [AI 早报 2026-12-22：以色列与 Nebius 签订六年 AI 算力协议，金额约 25.9 亿谢克尔](https://www.jtxyh.com/daily/2026-12-22/) | 2026-12-22 AI 早报，共 21 条动态。以色列总理办公室国家人工智能局与财政部会计总署宣布，已与 Nebius 签署六年协议，金额约 25.9 亿谢克尔（约 7.8 亿美元），为全国提供基于 Nvidia 先进 GPU 的算力服务。12月22日港股收盘，恒生科技指数跌2.66%，AI… |
+| 2026-12-21 | [AI 早报 2026-12-22：以色列与 Nebius 签订六年 AI 算力协议，金额约 25.9 亿谢克尔](https://www.jtxyh.com/daily/2026-12-22/) | 2026-12-22 AI 早报，共 21 条动态。以色列总理办公室国家人工智能局与财政部会计总署宣布，已与 Nebius 签署六年协议，金额约 25.9 亿谢克尔（约 7.8 亿美元），为全国提供基于 Nvidia 先进 GPU 的算力服务。中国移动2026至2027年新一代 AI 超节点设备第二… |
 | 2026-12-21 | [Deadline 是第一生产力](https://blog.solazy.me/20261221/) | 刚才把最后一版 Keynote 改完，顺手打好 App 的新安装包，抬头看表才意识到，今天真是硬生生把一天掰成了四天在过。 这周我只有周一这一天待在杭州。明天就要飞深圳，后天是公司组织的闭门沙龙，要当着存量客户的面发布一款新产品，并直接邀请他们进内测。比较要命的是，这个新产品从最早的形态设计、代码开… |
 | 2026-12-21 | [R#133 极端化](https://blog.sakanano.moe/journals/random_133) | 2026.12.15 ~ 2026.12.21 |
 | 2026-12-21 | [23个概念帮助你理解人性、认识自我、分析他人](https://blog.brmys.cn/human-nature-23) | 源于X帖子：x.com/girisimcihisler/status/2134547850847813815 |

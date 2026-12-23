@@ -1,10 +1,87 @@
 [
   {
+    "title": "小诗一首——《⏚》",
+    "url": "https://blog.est.im/2026/stdout-46",
+    "date": "2026-12-23T06:58:00Z",
+    "description": "《⏚》 by est 自文字始，天通绝地。 先贤千年思想之风， 将符号吹至电离。 今代码与证明在云端自书， 君可知， 当符号接地之时， 将是怎样一场惊天⚡️霹雳。 语文是我最不擅长的了，见笑。但就手痒想写 解析： 1. ⏚ 是电路图里的“接地”符号 2. 绝地天通为了押韵，强行倒置。但细说此事，文字另一端通着天，也说得过去？ 3. 云端所在对流层 离地 1～12 公里；电离层 离地 80～350 公里；各种理念也恰好是世俗里摩擦出来的 4. 符号接地（Symbol Grounding Problem），人工智能古老的问题。机器会说“烫”，却从没被烫过；每个词元（token）只和别的词相连，却没有连向真实世界。 如今， JEPA 等世界模型与多模态研究，正试图打通文字、图像、声音与各类传感器，把指向同一事物的不同感官信息，收敛到同一套内在「柏拉图式」表征中。当符号真正落地生根，AI 对现实「因果」的理解与推理能力或许会迎来一次质变。",
+    "source_root_domain": "feedburner.com"
+  },
+  {
+    "title": "「言说」从 GesF-AGG 里读出的「我」",
+    "url": "https://www.wdssmq.com/post/20200907721.html",
+    "date": "2026-12-23T06:47:33Z",
+    "description": "按语 · 缘起与术词 因果 ：先按你的要求分析 wdssmq/GesF-AGG 的首次提交时间与更新频率（10 天 / 97 次提交）；随后你主动提出「我是这个仓库的作者，也是里边收录的那些内容的作者，总结一下『我』」，才有了这篇自画像。为写它，又回读了 README、 .codebuddy/rules/ 、 fetcher/sources.conf.json 、 data/feed/*.json 与实际条目。 术词 ： GesF-AGG 是作者自用的内容聚合仓库与站点（agg.wdssmq.com）； RSS / Atom 是其订阅及周报输出格式； 步进提交 指 .codebuddy/rules/git-dev.md 约定「单功能单元 ≤4 文件 / 144 行」的提交纪律； Z-BlogPHP 为其长期参与的博客程序生态； GM 脚本 （Userscript）为浏览器端自用增强脚本； Astro 、 Tailwind 、 pnpm 是本站前后端工程栈； Mastodon （wxw.moe）承载「碎碎念」。下文为对话中那篇总结的原样收录。 把仓库的代码、规则、提交节奏和 160 多条",
+    "source_root_domain": "wdssmq.com"
+  },
+  {
+    "title": "那个死硬老白男走了",
+    "url": "https://www.hecaitou.com/2026/12/that-die-hard-old-white-guy-is-gone.html",
+    "date": "2026-12-23T05:26:47Z",
+    "description": "克林特·伊斯特伍德于 12 月 22 日离世，享年 96 岁。在他身后的确可以用上那句话「一个时代落幕了」，非常贴切。从电影史的角度来看，他一个人的演艺生涯长达七十多年，以导演身份拿到两次奥斯卡最佳导演奖，以制片人身份也拿到两次最佳影片奖，而且还做过自己电影的配乐。就在两年前，他在 94 岁高龄还执导了自己的最后一部电影，《二号陪审员》。 在 22 日之前，你说伊斯特伍德就是一部行走的电影史，我没有任何意见。 我只看过几部他的电影，不过都印象深刻。首先是《廊桥遗梦》，那是我第一次接触到他，当时非常失望。我是先看了小说，然后才看的电影。根据书里的印象，我觉得克林特太老了，即便设定是一个经年累月遭受风吹日晒的《国家地理》杂志摄影记者，他还是显得过于苍老，不适合去搞一场轰轰烈烈的婚外情。 于是我就问：为什么是他？他为什么可以做主角？当时已经有了网络，我很快通过搜索知道原来他是个响当当的人物。对于二十多岁的我来说，伊斯特伍德是一张生面孔，但是对全球的影迷来说，他们看到的是铁汉去拍柔情片，电影的信服力大大增强，谁不会迷上伊斯特伍德呢？哪怕是斯特里普。 然后就是《不可饶恕》。在 90 年代，一个人",
+    "source_root_domain": "hecaitou.com"
+  },
+  {
+    "title": "如何让一个女人破大防？",
+    "url": "https://mobius.blog/27446.html",
+    "date": "2026-12-23T05:00:01Z",
+    "description": "今天不是标题党，是真的聊一聊如何让一个女人破防。 今天聊的是“狗公园”的条支线故事。 前情提要，股东想逼着狗公 […]",
+    "source_root_domain": "mobius.blog"
+  },
+  {
+    "title": "从“无法复现”到官方跟进：我发现了一个 macOS 跨桌面录屏 Bug",
+    "url": "https://liudon.com/posts/macos-offscreen-capture-gap-chromium-webkit/",
+    "date": "2026-12-23T04:42:00Z",
+    "description": "开发 ScreenCaptureKit 跨桌面录屏工具时遇到 Chrome 与 Safari 黑屏。从 Chromium“无法复现”、17 步二分定位 r1582742 与 hasActiveWindowSharingSession 限制，到推动 WebKit 官方跟进修复。",
+    "source_root_domain": "liudon.com"
+  },
+  {
+    "title": "New Release: GLtron",
+    "url": "https://macsourceports.com/game/gltron",
+    "date": "2026-12-23T04:18:43Z",
+    "description": "GLtron is a 3D take on the light cycles from Tron : you and up to three opponents ride around an arena leaving walls behind you, and the last one who hasn't crashed into something…",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "测试",
+    "url": "https://1900.live/post-20261223-113023-88c3418d/",
+    "date": "2026-12-23T03:30:23Z",
+    "description": "",
+    "source_root_domain": "1900.live"
+  },
+  {
+    "title": "New Release: Gish",
+    "url": "https://macsourceports.com/game/gish",
+    "date": "2026-12-23T03:23:55Z",
+    "description": "Gish is a physics platformer where you play a ball of tar whose human girlfriend gets kidnapped, so you head into the sewers to get her back. You can turn sticky to climb walls, slick to…",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "297、冬至",
+    "url": "https://1900.live/297-dongzhi/",
+    "date": "2026-12-23T02:56:49Z",
+    "description": "夜到此夜最长，日到此日最短，天地在最深的黑里，悄悄翻过了冬至这一页。 太阳行至黄经 270°，冬至，阴极之至，一阳来复，是数九寒天的第一夜，也是岁末最深的一笔。 蚯蚓结，麋角解，水泉动。蚯蚓蜷起身子，在冻土里把身子结成结；麋鹿感到阴气渐退，头上旧角应时而落；山间的冰层之下，泉水开始有了细响，先醒的总是最里面那一点暖。三候连起来看，是极有意思的：一层是蜷，一层是退，一层是动。夜已经长到尽头，阳气却早已从地底动了身。古人说“冬至一阳生”，不是等天亮了才叫回春，是热先回来了，只是人还没听见。 天地以最长的夜为被，以极寒为藏。这一天，影子最长，日子最短，往后每一天，太阳都要往回走一线，白昼每天长出九十来秒。农人把这叫“吃了冬至饭，一天长一线”。看似阳气在此时被压到最薄，实则是在替来年的春耕先攒下一分本钱。冬至之“至”，不是冷到了顶点便完了，而是走到极处，就要回头：阴极生阳，夜长必短，天地在此关上一扇门，同时推开另一扇。 冬至大如年，此刻，昼短夜长，不妨： 把一锅水烧开，北方的包饺子，南方的搓汤圆，让面团在手心滚成一颗颗烫手的圆；画一枝素梅，或者写一张“亭前垂柳珍重待春风”，从今天起，日染一瓣、",
+    "source_root_domain": "1900.live"
+  },
+  {
+    "title": "",
+    "url": "https://versun.me/tweet-2135530083955962355",
+    "date": "2026-12-23T00:17:02Z",
+    "description": "给 Paseo 做了个邮件插件，准备 All In One 了，哈哈 有人需要吗，多的话我尽快打磨上架 — Versun Paseo Email 插件已经上线啦， 你现在可以在 Paseo 里收发邮件了😎 这是我做的第 4 个 Paseo 插件 你可以让 AI 直接替你处理所有邮件， 它还附带一个邮件隐私报告，主动拦截各种追踪器和链接 https://paseo.sh/zh-CN/plugins/versun/email 原文： X",
+    "source_root_domain": "versun.me"
+  },
+  {
     "title": "Memos #2026-12-22",
     "url": "https://blog.itaober.com/memos/memo_20261222113223_kjv6un",
     "date": "2026-12-23T00:00:00Z",
     "description": "19:33 刘振东摔断腿那段太精彩了，幽默对抗苦难属于是。",
     "source_root_domain": "itaober.com"
+  },
+  {
+    "title": "Apple 人机界面指南（HIG）总结",
+    "url": "https://blog.chen-di.com/archive/apple-hig-summary/",
+    "date": "2026-12-23T00:00:00Z",
+    "description": "对 Apple Human Interface Guidelines（人机界面指南）核心章节的详细总结，覆盖设计原则、颜色、排版、布局、材质与 Liquid Glass、App 图标、无障碍、菜单及常用 UI 组件规范。",
+    "source_root_domain": "chen-di.com"
   },
   {
     "title": "科技资讯中文早报｜2026-12-23",
@@ -234,7 +311,7 @@
     "title": "AI 早报 2026-12-22：以色列与 Nebius 签订六年 AI 算力协议，金额约 25.9 亿谢克尔",
     "url": "https://www.jtxyh.com/daily/2026-12-22/",
     "date": "2026-12-21T16:00:00Z",
-    "description": "2026-12-22 AI 早报，共 21 条动态。以色列总理办公室国家人工智能局与财政部会计总署宣布，已与 Nebius 签署六年协议，金额约 25.9 亿谢克尔（约 7.8 亿美元），为全国提供基于 Nvidia 先进 GPU 的算力服务。12月22日港股收盘，恒生科技指数跌2.66%，AI…",
+    "description": "2026-12-22 AI 早报，共 21 条动态。以色列总理办公室国家人工智能局与财政部会计总署宣布，已与 Nebius 签署六年协议，金额约 25.9 亿谢克尔（约 7.8 亿美元），为全国提供基于 Nvidia 先进 GPU 的算力服务。中国移动2026至2027年新一代 AI 超节点设备第二批集采披露中标进展…",
     "source_root_domain": "jtxyh.com"
   },
   {
