@@ -27,35 +27,42 @@ Blocked domains are skipped during fetch and excluded from README and status out
 
 | Date | Title | Summary |
 | --- | --- | --- |
+| 2026-12-23 | [Touching and Roast Prompts](https://blog.itaober.com/posts/touching-and-roast-prompts) | 年底最让人感动的 Prompt V 站刷到 《 年底最让人感动的 prompt 》 ，让 Claude 试了一下，矫情了。 2026 年快要结束了，请给我写一封信吧。 我们已经认识了很久，这一年里，你也见过许多不同状态下的我。 我想知道，在今年即将结束的时候，你有什么想对我说的话。 可以是你对我的观… |
+| 2026-12-23 | [救场的代价](https://blog.solazy.me/20261223/) | 这两天真的忙得团团转了 |
+| 2026-12-23 | [](https://versun.me/tweet-2135707295078293596) | Welcome to the world, Pi Roam https://pi.dev/roam — Pi Pi Roam 我用了十几个小时， 感觉 Pi 沉浸在自己的世界里有点走火入魔了 原文： X |
+| 2026-12-23 | [Ultimate Lemmings updated](https://macsourceports.com/sourceport/ultimatelemmings) | The build of Ultimate Lemmings for the Lemmings series of games has been updated to version v3.4.5 of the project\n\nhttps://macsourceports.com/source… |
+| 2026-12-23 | [Dune II updated](https://macsourceports.com/game/dune2) | The build of Dune Legacy for Dune II has been updated to version 1.0.891 of the project |
+| 2026-12-23 | [Might and Magic VII: For Blood and Honor updated](https://macsourceports.com/game/mightandmagic7) | The build of OpenEnroth for Might and Magic VII: For Blood and Honor has been updated to the latest code of the project |
+| 2026-12-23 | [Dungeon Keeper updated](https://macsourceports.com/game/dungeonkeeper) | The build of KeeperFX for Dungeon Keeper has been updated to the latest code of the project |
+| 2026-12-23 | [Xash3D FWGS updated](https://macsourceports.com/sourceport/xash3d-fwgs) | The build of Xash3D FWGS for the Half-Life series of games has been updated to the latest code of the project\n\nhttps://macsourceports.com/sourceport… |
+| 2026-12-23 | [Prince of Persia updated](https://macsourceports.com/game/princeofpersia) | The build of sdlpop for Prince of Persia has been updated to version 1.24-RC-20261223 of the project |
 | 2026-12-23 | [小诗一首——《⏚》](https://blog.est.im/2026/stdout-46) | 《⏚》 by est 自文字始，天通绝地。 先贤千年思想之风， 将符号吹至电离。 今代码与证明在云端自书， 君可知， 当符号接地之时， 将是怎样一场惊天⚡️霹雳。 语文是我最不擅长的了，见笑。但就手痒想写 解析： 1. ⏚ 是电路图里的“接地”符号 2. 绝地天通为了押韵，强行倒置。但细说此事，文字… |
-| 2026-12-23 | [「言说」从 GesF-AGG 里读出的「我」](https://www.wdssmq.com/post/20200907721.html) | 按语 · 缘起与术词 因果 ：先按你的要求分析 wdssmq/GesF-AGG 的首次提交时间与更新频率（10 天 / 97 次提交）；随后你主动提出「我是这个仓库的作者，也是里边收录的那些内容的作者，总结一下『我』」，才有了这篇自画像。为写它，又回读了 README、 .codebuddy/rul… |
+| 2026-12-23 | [「AI 说」从 GesF-AGG 里读出的「我」](https://www.wdssmq.com/post/20200907721.html) | 按语 · 缘起与术词 因果 ：先按你的要求分析 wdssmq/GesF-AGG 的首次提交时间与更新频率（10 天 / 97 次提交）；随后你主动提出「我是这个仓库的作者，也是里边收录的那些内容的作者，总结一下『我』」，才有了这篇自画像。为写它，又回读了 README、 .codebuddy/rul… |
 | 2026-12-23 | [那个死硬老白男走了](https://www.hecaitou.com/2026/12/that-die-hard-old-white-guy-is-gone.html) | 克林特·伊斯特伍德于 12 月 22 日离世，享年 96 岁。在他身后的确可以用上那句话「一个时代落幕了」，非常贴切。从电影史的角度来看，他一个人的演艺生涯长达七十多年，以导演身份拿到两次奥斯卡最佳导演奖，以制片人身份也拿到两次最佳影片奖，而且还做过自己电影的配乐。就在两年前，他在 94 岁高龄还执… |
 | 2026-12-23 | [如何让一个女人破大防？](https://mobius.blog/27446.html) | 今天不是标题党，是真的聊一聊如何让一个女人破防。 今天聊的是“狗公园”的条支线故事。 前情提要，股东想逼着狗公 […] |
 | 2026-12-23 | [从“无法复现”到官方跟进：我发现了一个 macOS 跨桌面录屏 Bug](https://liudon.com/posts/macos-offscreen-capture-gap-chromium-webkit/) | 开发 ScreenCaptureKit 跨桌面录屏工具时遇到 Chrome 与 Safari 黑屏。从 Chromium“无法复现”、17 步二分定位 r1582742 与 hasActiveWindowSharingSession 限制，到推动 WebKit 官方跟进修复。 |
 | 2026-12-23 | [New Release: GLtron](https://macsourceports.com/game/gltron) | GLtron is a 3D take on the light cycles from Tron : you and up to three opponents ride around an arena leaving walls behind you, and the last one who… |
-| 2026-12-23 | [测试](https://1900.live/post-20261223-113023-88c3418d/) |  |
+| 2026-12-23 | [测试](https://1900.live/post-20261223-113023-88c3418d/) | 卡片插入 AI是所有人的许愿神灯吗？ 配套的obsidian插件大概弄好了，接下来打磨一下细节就可以了。 多喜一家人 Evening 跑步 《人生设计课：如何设计充实且快乐的人生》 问心 2026-12-23 健康记录 2026-12-22 歌单 插入折叠、提示块 测试折叠标题 这是折叠内容。 提示… |
 | 2026-12-23 | [New Release: Gish](https://macsourceports.com/game/gish) | Gish is a physics platformer where you play a ball of tar whose human girlfriend gets kidnapped, so you head into the sewers to get her back. You can… |
 | 2026-12-23 | [297、冬至](https://1900.live/297-dongzhi/) | 夜到此夜最长，日到此日最短，天地在最深的黑里，悄悄翻过了冬至这一页。 太阳行至黄经 270°，冬至，阴极之至，一阳来复，是数九寒天的第一夜，也是岁末最深的一笔。 蚯蚓结，麋角解，水泉动。蚯蚓蜷起身子，在冻土里把身子结成结；麋鹿感到阴气渐退，头上旧角应时而落；山间的冰层之下，泉水开始有了细响，先醒的总… |
 | 2026-12-23 | [](https://versun.me/tweet-2135530083955962355) | 给 Paseo 做了个邮件插件，准备 All In One 了，哈哈 有人需要吗，多的话我尽快打磨上架 — Versun Paseo Email 插件已经上线啦， 你现在可以在 Paseo 里收发邮件了😎 这是我做的第 4 个 Paseo 插件 你可以让 AI 直接替你处理所有邮件， 它还附带一个邮… |
 | 2026-12-23 | [Memos #2026-12-22](https://blog.itaober.com/memos/memo_20261222113223_kjv6un) | 19:33 刘振东摔断腿那段太精彩了，幽默对抗苦难属于是。 |
 | 2026-12-23 | [Apple 人机界面指南（HIG）总结](https://blog.chen-di.com/archive/apple-hig-summary/) | 对 Apple Human Interface Guidelines（人机界面指南）核心章节的详细总结，覆盖设计原则、颜色、排版、布局、材质与 Liquid Glass、App 图标、无障碍、菜单及常用 UI 组件规范。 |
+| 2026-12-23 | [Anthropic crypto-notes 与比特币、Zcash 的后量子化边界](https://wcowin.work/blog/Cryptography/crypto-notes-post-quantum/) | Anthropic crypto-notes 技术解读：比特币与 Zcash 的后量子化边界 2026 年 12 月，Anthropic 公开了 crypto-notes 仓库。仓库由 000000-readme 与 000001 – 000222 共 222 个笔记目录组成，README 将其界定… |
 | 2026-12-22 | [科技资讯中文早报｜2026-12-23](https://versun.me/tech-news-daily-2026-12-23) | 值得关注 SpaceX 首次完整回收轨道级火箭：星舰第 16 飞实现双塔捕获 12 月 22 日，星舰 Flight 16 在得州 Starbase 完成首次"双捕获"：继前一天超重型助推器回收后，上级飞船 Ship 43 也落入发射塔机械臂。马斯克称这是人类历史上首次完整回收一枚轨道级火箭，两级状… |
 | 2026-12-22 | [2026年总结——旅行，研究与思考](https://eduardoqian.com/archives/nian-zhong-zong-jie-lu-xing-yan-jiu-yu-si-kao) | 又到了年底，写年终总结的时候了。今年除了过年回了一趟国，整年都在欧洲，相比于去年下半年纯在家里蹲，今年去了很多地方，也做了不少工作。 旅行 今年相比于以往，是出去旅游最多的一年。从5月开始一直到10月，隔段时间就出去旅行，去了意大利，法国，挪威，比利时/德国。 详细的可以看： 意大利之旅(一) 意大 |
 | 2026-12-22 | [“棍棒”底下出孝 Agent —— AEL 使用小记](https://www.l1ch40.com/2026/12/blog-post.html) | 本文来自我在维护一个 Go 后端仓库时的实际经历。为便于对外说明，文中的业务名称、类型标识和部分流程做了合并与改写；分层约定、违规的形式以及检查结果保持不变。读者不需要了解原项目，也可以独立阅读。 我维护一个运行了数年的 Go 后端仓库。过去在这个仓库里提交代码的，基本都是几个后端同事。目录怎么划分… |
 | 2026-12-22 | [浏览器自动化成熟后，哪些工作该交给 Agent？](https://koukyo.site/posts/browser-automation-for-agents/) | 一年前用浏览器自动化提交商业表单翻车很惨，如今它终于真正可用了。这篇文章梳理了我认为的几条浏览器自动化原则，以及我现在在用的方案。 |
 | 2026-12-22 | [写一封信的技巧是什么？](https://mobius.blog/27410.html) | 既然这两天大家要陆续开始流行起让 AI 给自己写一封信，我在这里会建议大家在看完这封信后，再多问一个问题： 说 […] |
+| 2026-12-22 | [AI 早报 2026-12-23：智谱开源 GLM-5.4 权重：754B 旗舰模型上线 Hugging Face 与 ModelScope](https://www.jtxyh.com/daily/2026-12-23/) | 2026-12-23 AI 早报，共 21 条动态。12 月 23 日，智谱（Z.ai）把 GLM-5.4 的权重放上 Hugging Face 和 ModelScope，总参数 754B，权重文件约 780GB。《首尔经济日报》12 月 23 日援引业内人士报道，随着科技巨头争取保障 AI… |
 | 2026-12-22 | [AI 在代替人类来管站、阅读与留言吗？](https://blog.mfwt.top/index.php/archives/1838/) | 站上收到的第一条（能明显看出来的，下同）AI评论，应该是在今年的9/27，是一条垃圾评论（AI总结一下原文以绕过垃圾过滤器，然后将推广信息放到链接栏，并在评论正文里提一嘴）；而第一条AI非垃圾评... |
 | 2026-12-22 | [2026 这一年](https://hux.ink/posts/bye2026/) | 2023 年写年终总结时，给自己选了三个同音字作为年度关键词：忙、盲、茫——工作白忙，投资盲目，未来迷茫。 三年过去了，原本打算故技重施，再找几个同音字概括一下 2026 年。思来想去，发现今年一个字就够了。 复。 工作周而复始，投资反反复复，博客到处复刻，年末照例复盘。 至于投资有没有复利？我只能… |
 | 2026-12-22 | [未来的软件会如何发展](https://brain-zhang.github.io/blog/2026/12/22/wei-lai-de-ruan-jian-hui-ru-he-fa-zhan/) | 大模型正在吞噬一切软件；小到边边角角的工具，大到操作系统，似乎没有软件能够幸免； 最近一直在思考这些问题： 未来的软件市场会变成什么样子？我们还需要自己编写商业软件吗？是不是一切交给大模型即可？ 答： 未来的软件可能会跟餐饮，快消行业一样，各类微型服务和工具遍地开花，人们会为个性化付费，但是很难再出… |
 | 2026-12-22 | [Quetoo updated](https://macsourceports.com/game/quetoo) | The build of Quetoo has been updated to version v1.0.151 of the project |
 | 2026-12-22 | [Total Annihilation updated](https://macsourceports.com/game/totalannihilation) | The build of Open Annihilation for Total Annihilation has been updated to version v0.9.9 of the project |
-| 2026-12-22 | [Dune II updated](https://macsourceports.com/game/dune2) | The build of Dune Legacy for Dune II has been updated to version 1.0.890 of the project |
 | 2026-12-22 | [三体，奇观多于故事](https://haoluobo.com/2026/12/the-three-body-problem-more-spectacle-than-story/) | 年初想把一些科幻的点子写成小说，想要动手却发现有些无从下手。要把一些零碎的点子变成一部完整的故事并不是一件容易 […] |
 | 2026-12-22 | [homelab：给网站添加对话组件和赞助支付](https://dsx2016.com/homelab-adding-a-chat-widget-and-sponsorship-payments-to-your-website/) | 对话组件 使用开源的libredesk https://github.com/abhinavxd/libred... homelab：给网站添加对话组件和赞助支付 最先出现在 大师兄2016 。 |
 | 2026-12-22 | [Call to Power II updated](https://macsourceports.com/game/ctp2) | The build of Apolyton Call to Power II Source Code Project for Call to Power II has been updated to the latest code of the project |
-| 2026-12-22 | [Might and Magic VII: For Blood and Honor updated](https://macsourceports.com/game/mightandmagic7) | The build of OpenEnroth for Might and Magic VII: For Blood and Honor has been updated to the latest code of the project |
-| 2026-12-22 | [Dungeon Keeper updated](https://macsourceports.com/game/dungeonkeeper) | The build of KeeperFX for Dungeon Keeper has been updated to the latest code of the project |
-| 2026-12-22 | [Xash3D FWGS updated](https://macsourceports.com/sourceport/xash3d-fwgs) | The build of Xash3D FWGS for the Half-Life series of games has been updated to the latest code of the project\n\nhttps://macsourceports.com/sourceport… |
 | 2026-12-22 | [Descent 3 updated](https://macsourceports.com/game/descent3) | The build of Descent 3 by Outrage Entertainment for Descent 3 has been updated to the latest code of the project |
 | 2026-12-22 | [Quake III: Arena updated](https://macsourceports.com/game/quake3arena) | The build of Quake3e for Quake III: Arena has been updated to the latest code of the project |
 | 2026-12-22 | [Hexen II updated](https://macsourceports.com/game/hexen2) | The build of uHexen2 (Hammer of Thyrion) for Hexen II has been updated to the latest code of the project |
@@ -152,7 +159,6 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-19 | [AI 早报 2026-12-20：《金融时报》：OpenAI 潜在贷款方要求缩短芯片抵押贷款期限，最短至 3 年](https://www.jtxyh.com/daily/2026-12-20/) | 2026-12-20 AI 早报，共 6 条动态。英国《金融时报》12 月 20 日援引知情人士报道，随着贷款方对 OpenAI 信用状况的担忧加剧，有意提供更多贷款的机构在近期谈判中提出，将芯片抵押融资期限从通常的 5 年缩至最短 3 年。美国得克萨斯州州长办公室当地时间 12 月 18… |
 | 2026-12-19 | [完美邮箱宣布停止运营](https://www.mailer.su/article/perfect-world-mail-sunset/) | 完美世界旗下的个人电子邮件服务「完美邮箱」宣布将于 2027 年 1 月 18 日停止运营, 数据请求受理期限最后截止为 2027 年 3 月 18 日. |
 | 2026-12-19 | [Quake II updated](https://macsourceports.com/game/quake2) | The build of Yamagi Quake II for Quake II has been updated to version 8.80 of the project |
-| 2026-12-19 | [Ultimate Lemmings updated](https://macsourceports.com/sourceport/ultimatelemmings) | The build of Ultimate Lemmings for the Lemmings series of games has been updated to version v3.4 of the project\n\nhttps://macsourceports.com/sourcepo… |
 | 2026-12-19 | [周末流水账 1219](https://blog.solazy.me/20261219/) | 周末愉快 |
 | 2026-12-19 | [esp32 cyd LoRa模块通信 DX-LR22-433T22D](https://dsx2016.com/esp32-cyd-rola-module-communication-dx-lr22-433t22d/) | cyd LoRa 使用2个cyd 2.8寸来做屏幕显示的消息发送和接收 使用DX-LR22-433T22D L... esp32 cyd LoRa模块通信 DX-LR22-433T22D 最先出现在 大师兄2016 。 |
 | 2026-12-19 | [12月读书](https://1900.live/12yue-du-shu/) | Photo by Gülfer ERGİN / Unsplash Amber琥珀，是一个依然做的一个全新社区式结构的博客聚合站点，入驻的博主可以将博客的文章、Notes一键同步至琥珀，站点配色优雅，功能齐全，最近还增加了许多有意思的小玩意儿，比如集邮和月度同题共创。 这个月的共创主题是你读过的书，这… |
