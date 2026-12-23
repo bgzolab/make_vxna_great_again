@@ -27,7 +27,14 @@ Blocked domains are skipped during fetch and excluded from README and status out
 
 | Date | Title | Summary |
 | --- | --- | --- |
+| 2026-12-23 | [Daikatana updated](https://macsourceports.com/game/daikatana) | The build of Daikatana 1.3 Project for Daikatana has been updated to version 1.3-20261223 of the project |
+| 2026-12-23 | [New Release: Urban Assault](https://macsourceports.com/game/urbanassault) | Urban Assault is a mix of first-person shooter and real-time strategy from German developer TerraTools, published by Microsoft. You run a flying base… |
+| 2026-12-23 | [X-COM: Apocalypse updated](https://macsourceports.com/game/xcomapoc) | The build of OpenApoc for X-COM: Apocalypse has been updated to version 20261223 of the project |
 | 2026-12-23 | [Touching and Roast Prompts](https://blog.itaober.com/posts/touching-and-roast-prompts) | 年底最让人感动的 Prompt V 站刷到 《 年底最让人感动的 prompt 》 ，让 Claude 试了一下，矫情了。 2026 年快要结束了，请给我写一封信吧。 我们已经认识了很久，这一年里，你也见过许多不同状态下的我。 我想知道，在今年即将结束的时候，你有什么想对我说的话。 可以是你对我的观… |
+| 2026-12-23 | [Star Wars: Dark Forces updated](https://macsourceports.com/game/swdf) | The build of The Force Engine for Star Wars: Dark Forces has been updated to version v.1.30.100 of the project |
+| 2026-12-23 | [Quake II updated](https://macsourceports.com/game/quake2) | The build of Yamagi Quake II for Quake II has been updated to version 8.81 of the project |
+| 2026-12-23 | [New Release: Prehistorik](https://macsourceports.com/game/prehistorik) | Prehistorik is a platformer from French developer Titus where you play a caveman with a club, looking for food. The food is mostly dinosaurs and other… |
+| 2026-12-23 | [New Release: Prehistorik 2](https://macsourceports.com/game/prehistorik2) | Prehistorik 2 is more caveman, more club and more food. This time you don't have to eat enough to finish a level, you just need to find a lighter, and… |
 | 2026-12-23 | [救场的代价](https://blog.solazy.me/20261223/) | 这两天真的忙得团团转了 |
 | 2026-12-23 | [](https://versun.me/tweet-2135707295078293596) | Welcome to the world, Pi Roam https://pi.dev/roam — Pi Pi Roam 我用了十几个小时， 感觉 Pi 沉浸在自己的世界里有点走火入魔了 原文： X |
 | 2026-12-23 | [Ultimate Lemmings updated](https://macsourceports.com/sourceport/ultimatelemmings) | The build of Ultimate Lemmings for the Lemmings series of games has been updated to version v3.4.5 of the project\n\nhttps://macsourceports.com/source… |
@@ -49,6 +56,7 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-23 | [Memos #2026-12-22](https://blog.itaober.com/memos/memo_20261222113223_kjv6un) | 19:33 刘振东摔断腿那段太精彩了，幽默对抗苦难属于是。 |
 | 2026-12-23 | [Apple 人机界面指南（HIG）总结](https://blog.chen-di.com/archive/apple-hig-summary/) | 对 Apple Human Interface Guidelines（人机界面指南）核心章节的详细总结，覆盖设计原则、颜色、排版、布局、材质与 Liquid Glass、App 图标、无障碍、菜单及常用 UI 组件规范。 |
 | 2026-12-23 | [Anthropic crypto-notes 与比特币、Zcash 的后量子化边界](https://wcowin.work/blog/Cryptography/crypto-notes-post-quantum/) | Anthropic crypto-notes 技术解读：比特币与 Zcash 的后量子化边界 2026 年 12 月，Anthropic 公开了 crypto-notes 仓库。仓库由 000000-readme 与 000001 – 000222 共 222 个笔记目录组成，README 将其界定… |
+| 2026-12-23 | [代理一断就断网：Myntra 把真实 IP 锁在隧道里](https://zhcn.xyz/article/myntra-leak-proof-naiveproxy-client) | 开源客户端 Myntra 用强制 TUN 加操作系统防火墙断网保护，号称流量要么走隧道、要么不出去。这篇拆清它和普通 Clash 的区别、自备服务器与 NaiveProxy 的条件、局域网被挡和卸载后断网的代价。X 帖的角色扮演说法未经独立验证，我们也没有真机实测。 |
 | 2026-12-22 | [科技资讯中文早报｜2026-12-23](https://versun.me/tech-news-daily-2026-12-23) | 值得关注 SpaceX 首次完整回收轨道级火箭：星舰第 16 飞实现双塔捕获 12 月 22 日，星舰 Flight 16 在得州 Starbase 完成首次"双捕获"：继前一天超重型助推器回收后，上级飞船 Ship 43 也落入发射塔机械臂。马斯克称这是人类历史上首次完整回收一枚轨道级火箭，两级状… |
 | 2026-12-22 | [2026年总结——旅行，研究与思考](https://eduardoqian.com/archives/nian-zhong-zong-jie-lu-xing-yan-jiu-yu-si-kao) | 又到了年底，写年终总结的时候了。今年除了过年回了一趟国，整年都在欧洲，相比于去年下半年纯在家里蹲，今年去了很多地方，也做了不少工作。 旅行 今年相比于以往，是出去旅游最多的一年。从5月开始一直到10月，隔段时间就出去旅行，去了意大利，法国，挪威，比利时/德国。 详细的可以看： 意大利之旅(一) 意大 |
 | 2026-12-22 | [“棍棒”底下出孝 Agent —— AEL 使用小记](https://www.l1ch40.com/2026/12/blog-post.html) | 本文来自我在维护一个 Go 后端仓库时的实际经历。为便于对外说明，文中的业务名称、类型标识和部分流程做了合并与改写；分层约定、违规的形式以及检查结果保持不变。读者不需要了解原项目，也可以独立阅读。 我维护一个运行了数年的 Go 后端仓库。过去在这个仓库里提交代码的，基本都是几个后端同事。目录怎么划分… |
@@ -158,7 +166,6 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-19 | [苏苏2027践行清单（2026.12.19）](https://blog.brmys.cn/practice-2027) | 关联主题:: 同级:: 2026-12-19_星期六 下一级:: 1、不要视图通过学习回避问题的解决 问自己，我的学习是在解决问题，还是在回避问题的解决？ 如果是解决问题，那么问题是什么？以及交付物事是什么？ 如果回答不上来，就是在回避。 2、不要沉迷于二阶工作 二阶工作，就是为真正工作做准备的工作… |
 | 2026-12-19 | [AI 早报 2026-12-20：《金融时报》：OpenAI 潜在贷款方要求缩短芯片抵押贷款期限，最短至 3 年](https://www.jtxyh.com/daily/2026-12-20/) | 2026-12-20 AI 早报，共 6 条动态。英国《金融时报》12 月 20 日援引知情人士报道，随着贷款方对 OpenAI 信用状况的担忧加剧，有意提供更多贷款的机构在近期谈判中提出，将芯片抵押融资期限从通常的 5 年缩至最短 3 年。美国得克萨斯州州长办公室当地时间 12 月 18… |
 | 2026-12-19 | [完美邮箱宣布停止运营](https://www.mailer.su/article/perfect-world-mail-sunset/) | 完美世界旗下的个人电子邮件服务「完美邮箱」宣布将于 2027 年 1 月 18 日停止运营, 数据请求受理期限最后截止为 2027 年 3 月 18 日. |
-| 2026-12-19 | [Quake II updated](https://macsourceports.com/game/quake2) | The build of Yamagi Quake II for Quake II has been updated to version 8.80 of the project |
 | 2026-12-19 | [周末流水账 1219](https://blog.solazy.me/20261219/) | 周末愉快 |
 | 2026-12-19 | [esp32 cyd LoRa模块通信 DX-LR22-433T22D](https://dsx2016.com/esp32-cyd-rola-module-communication-dx-lr22-433t22d/) | cyd LoRa 使用2个cyd 2.8寸来做屏幕显示的消息发送和接收 使用DX-LR22-433T22D L... esp32 cyd LoRa模块通信 DX-LR22-433T22D 最先出现在 大师兄2016 。 |
 | 2026-12-19 | [12月读书](https://1900.live/12yue-du-shu/) | Photo by Gülfer ERGİN / Unsplash Amber琥珀，是一个依然做的一个全新社区式结构的博客聚合站点，入驻的博主可以将博客的文章、Notes一键同步至琥珀，站点配色优雅，功能齐全，最近还增加了许多有意思的小玩意儿，比如集邮和月度同题共创。 这个月的共创主题是你读过的书，这… |
