@@ -27,6 +27,10 @@ Blocked domains are skipped during fetch and excluded from README and status out
 
 | Date | Title | Summary |
 | --- | --- | --- |
+| 2026-12-23 | [Memos #2026-12-22](https://blog.itaober.com/memos/memo_20261222113223_kjv6un) | 19:33 刘振东摔断腿那段太精彩了，幽默对抗苦难属于是。 |
+| 2026-12-22 | [科技资讯中文早报｜2026-12-23](https://versun.me/tech-news-daily-2026-12-23) | 值得关注 SpaceX 首次完整回收轨道级火箭：星舰第 16 飞实现双塔捕获 12 月 22 日，星舰 Flight 16 在得州 Starbase 完成首次"双捕获"：继前一天超重型助推器回收后，上级飞船 Ship 43 也落入发射塔机械臂。马斯克称这是人类历史上首次完整回收一枚轨道级火箭，两级状… |
+| 2026-12-22 | [2026年总结——旅行，研究与思考](https://eduardoqian.com/archives/nian-zhong-zong-jie-lu-xing-yan-jiu-yu-si-kao) | 又到了年底，写年终总结的时候了。今年除了过年回了一趟国，整年都在欧洲，相比于去年下半年纯在家里蹲，今年去了很多地方，也做了不少工作。 旅行 今年相比于以往，是出去旅游最多的一年。从5月开始一直到10月，隔段时间就出去旅行，去了意大利，法国，挪威，比利时/德国。 详细的可以看： 意大利之旅(一) 意大 |
+| 2026-12-22 | [“棍棒”底下出孝 Agent —— AEL 使用小记](https://www.l1ch40.com/2026/12/blog-post.html) | 本文来自我在维护一个 Go 后端仓库时的实际经历。为便于对外说明，文中的业务名称、类型标识和部分流程做了合并与改写；分层约定、违规的形式以及检查结果保持不变。读者不需要了解原项目，也可以独立阅读。 我维护一个运行了数年的 Go 后端仓库。过去在这个仓库里提交代码的，基本都是几个后端同事。目录怎么划分… |
 | 2026-12-22 | [浏览器自动化成熟后，哪些工作该交给 Agent？](https://koukyo.site/posts/browser-automation-for-agents/) | 一年前用浏览器自动化提交商业表单翻车很惨，如今它终于真正可用了。这篇文章梳理了我认为的几条浏览器自动化原则，以及我现在在用的方案。 |
 | 2026-12-22 | [写一封信的技巧是什么？](https://mobius.blog/27410.html) | 既然这两天大家要陆续开始流行起让 AI 给自己写一封信，我在这里会建议大家在看完这封信后，再多问一个问题： 说 […] |
 | 2026-12-22 | [AI 在代替人类来管站、阅读与留言吗？](https://blog.mfwt.top/index.php/archives/1838/) | 站上收到的第一条（能明显看出来的，下同）AI评论，应该是在今年的9/27，是一条垃圾评论（AI总结一下原文以绕过垃圾过滤器，然后将推广信息放到链接栏，并在评论正文里提一嘴）；而第一条AI非垃圾评... |
@@ -219,22 +223,6 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-16 | [Java自定义TrustStore导致单一窗口OAuth接口SSL校验失败排查](https://199604.com/3774) | Java自定义TrustStore导致单一窗口OAuth接口SSL校验失败排查 记录时间：2026-12-15 […] |
 | 2026-12-16 | [我现在怎么用 Paseo，在两台 Mac 上编排不同的 AI Agent](https://depp.wang/2026/paseo-multi-mac-agents/) | 我最开始想解决的问题是，能不能让 Codex 根据我要做的事情，自动帮我切换模型？ 比如平时问些简单的问题，用个便宜点的模型就行了。做一个需求，前面跟我沟通、讨论怎么做，用个好一点的模型，讨论清楚了，具体写代码可以用个差一点的模型，最后 Review 代码，再换个好一点的模型。这样也可以更充分利用额… |
 | 2026-12-16 | [艾尔登法环剧情知识整理](https://11010.net/p/elder-ring-reback/) | 昨天晚上闺女写完作业早，说好一块玩会儿《双人成行》，结果打开游戏要更新，最近 Xbox 晚上更新游戏好慢，我打开艾尔登法环玩了会儿（目前在湖中找魔法学院钥匙）。晚上睡前看了会儿攻略视频，感觉遗忘了好多东西，于是针对自己遗忘做了简单整理。 下面纯属个人理解，依然很多未解之谜 游戏世界观 黄金律法在玛莉… |
-| 2026-12-15 | [科技资讯中文早报｜2026-12-16](https://versun.me/tech-news-daily-2026-12-16) | 值得关注 OpenAI Skydive：语音驱动 ChatGPT 接管 Mac，速度号称提升 17 倍 |
-| 2026-12-15 | [写作的意义](https://tianheg.co/posts/why-i-write-a-blog/) | 写作的意义 16 Dec, 2026 写作写给谁？未来的自己。 写作的意义：记录当下，在未来回顾。 写作的媒介：博客（纯文本 Org-mode 公开发表）。 为什么要公开写作：因为有这样一种信念——期待与有趣的陌生人交流。 写作的方法：尽可能地还原自己的真实想法，表达自己的真实观点。 源文（.org… |
-| 2026-12-15 | [AI 早报 2026-12-16：意法半导体与 AWS 签第二笔数十亿美元协议，供 AI 数据中心激光芯片](https://www.jtxyh.com/daily/2026-12-16/) | 2026-12-16 AI 早报，共 25 条动态。意法半导体 12 月 16 日与亚马逊云科技（AWS）签下第二份多年期、数十亿美元的供货协议，为 AI 数据中心光互连供应磷化铟连续波激光芯片。罗得岛州、肯塔基州、新墨西哥州和新罕布什尔州的总检察长于 12 月 16 日在罗得岛州联邦地区法院提起诉… |
-| 2026-12-15 | [不要怀念过去](https://yipai.me/post/2561.html) | 这个想法，是我上周下班路上才意识到的。有些想法还是想到了及时记录下来为好：上周在“不要怀念从前”这件事上想的挺多，现在却几乎记不起来其中的逻辑了。不知道什么时候看过一个说法：怀念过去的人，往往是生活不如意的人。我生活不如意吗？从某种世俗的观点看，似乎也谈不上。然而评价生活是否如意，却不能从外部来看。… |
-| 2026-12-15 | [买包子](https://blog.solazy.me/20261215/) | 今天几个发生在我和我妈之间的生活小事儿 |
-| 2026-12-15 | [给博客做一份年度报告：Blog Wrapped 2026](https://liudon.com/posts/blog-wrapped-2026/) | 借助 AI 做了个开源的博客年度报告工具 Blog Wrapped：输入博客网址，一分钟回顾这一年的写作记录。 |
-| 2026-12-15 | [Goodbye, Douban](https://blog.est.im/2026/stdout-44) | 注册豆瓣7320天 标记过2213部电影 标记过347本书 标记过21张音乐 标记过142个喜欢 添加过12个条目 写过34篇评论 共有3个相册 上传过7张相片 参加了223个小组 关注过4个小站 小组 发起 877 回复 2868，9个小组的组长 记得豆瓣当年导流 qzone，社区氛围就下降一大截… |
-| 2026-12-15 | [](https://versun.me/tweet-2132712672424763821) | 给 Paseo 做了个邮件插件，准备 All In One 了，哈哈 有人需要吗，多的话我尽快打磨上架 原文： X |
-| 2026-12-15 | [那些我曾经喜欢过的音乐](https://www.hecaitou.com/2026/12/the-music-i-used-to-love.html) | 网易云刚刚发布十年总结，看到自己的榜单时，我陷入了迷惑。比如说，排名第三的这个哥们究竟是谁？再比如我怎么可能如此疯狂地听徐小凤，当时究竟是什么情况？我怎么一点印象都没有了？ 我想了很久，把榜单上的名字一个个点开，一张张专辑回忆。十年真的是一段太长的时间，以至于我根本忘记了十年前的我，或者也可以这样说… |
-| 2026-12-15 | [致歉信（2026 年版）](https://mobius.blog/26567.html) | 年底这段时间，一般是许多杂志、综艺节目做回顾专题的时候。而在所有的回顾专题里，「道歉」这个主题又是最容易引起爆 […] |
-| 2026-12-15 | [homelab：迁移paperless-ngx和calibreWeb到pve linux](https://dsx2016.com/moving-paperless-ngx-and-calibreweb-to-pve-linux-in-the-homelab/) | 继续迁移pve 上次迁移是因为docker占据win太多内存，而且开关机后重启服务不方便 本次是因为恢复移动硬... homelab：迁移paperless-ngx和calibreWeb到pve linux 最先出现在 大师兄2016 。 |
-| 2026-12-15 | [](https://versun.me/tweet-2132646917012390375) | 🚀 DeepSeek-V4.1-Flash-1214 is here! More autonomy. Less effort. Now live across Web, App & API, with stronger agentic capabilities and faster task com… |
-| 2026-12-15 | [打羽毛球时，我第一次用上了 AED](https://depp.wang/2026/first-time-using-an-aed/) | 前天打羽毛球，队友突然摔倒，失去了意识。吓死个人。 还好球馆里有 AED（自动体外除颤器）。这是我第一次实际使用 AED。我按照设备提示操作，队友似乎在一次电击后就恢复了意识。 说实话，当时真的很慌，脑子一片空白，完全不知道该怎么处理。事情过后，我马上去学了下 CPR（心肺复苏）和 AED 的基本知… |
-| 2026-12-15 | [](https://versun.me/tweet-2132640564554465719) | 🎉 LAUNCH DAY The new Gemini agent is one continuous thread, like texting a trusted assistant for quick questions and background errands. It's FREE and… |
-| 2026-12-15 | [近期 Plog](https://blog.itaober.com/posts/recent-plog) | 最近被 AI 抢走了所有的注意力，始终无法沉下心来写点什么。这事又不想让 AI 代劳，那就先发几张照片吧。 |
-| 2026-12-15 | [近期 Plog](https://blog.itaober.com/posts/plog) | 最近被 AI 抢走了所有的注意力，始终无法沉下心来写点什么。这事又不想让 AI 代劳，那就先发几张照片吧。 |
 
 ## Vibe Coding
 
