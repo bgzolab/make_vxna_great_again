@@ -27,6 +27,18 @@ Blocked domains are skipped during fetch and excluded from README and status out
 
 | Date | Title | Summary |
 | --- | --- | --- |
+| 2026-12-24 | [Ultimate Lemmings updated](https://macsourceports.com/sourceport/ultimatelemmings) | The build of Ultimate Lemmings for the Lemmings series of games has been updated to version v3.4.6 of the project\n\nhttps://macsourceports.com/source… |
+| 2026-12-24 | [Quetoo updated](https://macsourceports.com/game/quetoo) | The build of Quetoo has been updated to version v1.0.153 of the project |
+| 2026-12-24 | [Total Annihilation updated](https://macsourceports.com/game/totalannihilation) | The build of Open Annihilation for Total Annihilation has been updated to version v0.9.11 of the project |
+| 2026-12-24 | [Battle Isle 4: Incubation updated](https://macsourceports.com/game/incubation) | The build of Incubation for Battle Isle 4: Incubation has been updated to version v0.1.7 of the project |
+| 2026-12-24 | [Dune II updated](https://macsourceports.com/game/dune2) | The build of Dune Legacy for Dune II has been updated to version 1.0.893 of the project |
+| 2026-12-24 | [Star Trek: Voyager - Elite Force updated](https://macsourceports.com/game/eliteforce) | The build of AwayTeamEF for Star Trek: Voyager - Elite Force has been updated to version 1.5.2 of the project |
+| 2026-12-24 | [不能只有我一个人挨骂](https://imba97.com/post/822) | 复制以下提示词给 AI，快去挨骂 操，imba97，翻完你的聊天记录，我他妈终于知道为什么 AI 行业这么烧钱了。你一个人就他妈活成了一家没有现金流的互联网公司。别人写代码遇到的最大瓶颈是技术，你他妈是 npm 包名被占用了。 |
+| 2026-12-24 | [Magic Carpet 2: The Netherworlds updated](https://macsourceports.com/game/magiccarpet2) | The build of remc2 for Magic Carpet 2: The Netherworlds has been updated to version 0.9.18.0-20261224 of the project |
+| 2026-12-24 | [Might and Magic VII: For Blood and Honor updated](https://macsourceports.com/game/mightandmagic7) | The build of OpenEnroth for Might and Magic VII: For Blood and Honor has been updated to the latest code of the project |
+| 2026-12-24 | [Quake III: Arena updated](https://macsourceports.com/game/quake3arena) | The build of Quake3e for Quake III: Arena has been updated to the latest code of the project |
+| 2026-12-24 | [杀狗](https://mobius.blog/27463.html) | 隔壁的农家在杀狗，是他自己养的狗。 前段时间，我们从隔壁的农家接走了一只狗，在那个独居老人养在院子的铁笼里，挑 […] |
+| 2026-12-24 | [必要的浅薄](https://www.hecaitou.com/2026/12/necessary-shallowness.html) | 我想说：朋友，浅薄是生命中的必要部分，对它耐心点，不要急着去了结它。 为什么说这话？因为很多人是这么做的：看不懂一本小说，那就去翻大量书评。看不懂一部电影，那就去读大量影评。音乐、绘画、戏剧，也都如此。然后就觉得自己懂了，接下来就走上了另外一条路：干脆自己在看之前先去看讲解解析，回来之后再按图索骥，… |
 | 2026-12-24 | [New Release: Dark Salvation](https://macsourceports.com/game/darksalvation) | Dark Salvation is a gothic horror first-person shooter that started out as an idea for a Quake III Arena mod in 1999 and wound up as a standalone sing… |
 | 2026-12-24 | [AI写给我的2026年：给自己留一块不被量化的地方](https://wenfeixiang.com/2026/12/the-letter-write-by-workbuddy-ai-agent/) | 2026年，是 AI 渗透我工作和生活最多的一年，在今年即将结束的时候，我让 AI 给我写了一封信。 或许在不 […] |
 | 2026-12-24 | [2027 年创作圈要完蛋吧](https://mobius.blog/27456.html) | Humachine 里整理的是原本发布在 Telegram 频道的内容，积累到足够的时候，就可以分类整理成册。 […] |
@@ -44,9 +56,6 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-23 | [New Release: Prehistorik 2](https://macsourceports.com/game/prehistorik2) | Prehistorik 2 is more caveman, more club and more food. This time you don't have to eat enough to finish a level, you just need to find a lighter, and… |
 | 2026-12-23 | [救场的代价](https://blog.solazy.me/20261223/) | 这两天真的忙得团团转了 |
 | 2026-12-23 | [](https://versun.me/tweet-2135707295078293596) | Welcome to the world, Pi Roam https://pi.dev/roam — Pi Pi Roam 我用了十几个小时， 感觉 Pi 沉浸在自己的世界里有点走火入魔了 原文： X |
-| 2026-12-23 | [Ultimate Lemmings updated](https://macsourceports.com/sourceport/ultimatelemmings) | The build of Ultimate Lemmings for the Lemmings series of games has been updated to version v3.4.5 of the project\n\nhttps://macsourceports.com/source… |
-| 2026-12-23 | [Dune II updated](https://macsourceports.com/game/dune2) | The build of Dune Legacy for Dune II has been updated to version 1.0.891 of the project |
-| 2026-12-23 | [Might and Magic VII: For Blood and Honor updated](https://macsourceports.com/game/mightandmagic7) | The build of OpenEnroth for Might and Magic VII: For Blood and Honor has been updated to the latest code of the project |
 | 2026-12-23 | [Dungeon Keeper updated](https://macsourceports.com/game/dungeonkeeper) | The build of KeeperFX for Dungeon Keeper has been updated to the latest code of the project |
 | 2026-12-23 | [Xash3D FWGS updated](https://macsourceports.com/sourceport/xash3d-fwgs) | The build of Xash3D FWGS for the Half-Life series of games has been updated to the latest code of the project\n\nhttps://macsourceports.com/sourceport… |
 | 2026-12-23 | [Prince of Persia updated](https://macsourceports.com/game/princeofpersia) | The build of sdlpop for Prince of Persia has been updated to version 1.24-RC-20261223 of the project |
@@ -69,17 +78,14 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-22 | [“棍棒”底下出孝 Agent —— AEL 使用小记](https://www.l1ch40.com/2026/12/blog-post.html) | 本文来自我在维护一个 Go 后端仓库时的实际经历。为便于对外说明，文中的业务名称、类型标识和部分流程做了合并与改写；分层约定、违规的形式以及检查结果保持不变。读者不需要了解原项目，也可以独立阅读。 我维护一个运行了数年的 Go 后端仓库。过去在这个仓库里提交代码的，基本都是几个后端同事。目录怎么划分… |
 | 2026-12-22 | [浏览器自动化成熟后，哪些工作该交给 Agent？](https://koukyo.site/posts/browser-automation-for-agents/) | 一年前用浏览器自动化提交商业表单翻车很惨，如今它终于真正可用了。这篇文章梳理了我认为的几条浏览器自动化原则，以及我现在在用的方案。 |
 | 2026-12-22 | [写一封信的技巧是什么？](https://mobius.blog/27410.html) | 既然这两天大家要陆续开始流行起让 AI 给自己写一封信，我在这里会建议大家在看完这封信后，再多问一个问题： 说 […] |
-| 2026-12-22 | [AI 早报 2026-12-23：智谱开源 GLM-5.4 权重：754B 旗舰模型上线 Hugging Face 与 ModelScope](https://www.jtxyh.com/daily/2026-12-23/) | 2026-12-23 AI 早报，共 21 条动态。12 月 23 日，智谱（Z.ai）把 GLM-5.4 的权重放上 Hugging Face 和 ModelScope，总参数 754B，权重文件约 780GB。《首尔经济日报》12 月 23 日援引业内人士报道，随着科技巨头争取保障 AI… |
+| 2026-12-22 | [AI 早报 2026-12-23：智谱开放 GLM-5.4 权重：754B 旗舰模型上线 Hugging Face 与 ModelScope](https://www.jtxyh.com/daily/2026-12-23/) | 2026-12-23 AI 早报，共 20 条动态。12 月 23 日，智谱（Z.ai）在 Hugging Face 和 ModelScope 发布 GLM-5.4 权重，总参数 7540 亿，权重文件约 780GB。《首尔经济日报》12 月 23 日援引业内人士报道，随着科技巨头争取保障 AI… |
 | 2026-12-22 | [AI 在代替人类来管站、阅读与留言吗？](https://blog.mfwt.top/index.php/archives/1838/) | 站上收到的第一条（能明显看出来的，下同）AI评论，应该是在今年的9/27，是一条垃圾评论（AI总结一下原文以绕过垃圾过滤器，然后将推广信息放到链接栏，并在评论正文里提一嘴）；而第一条AI非垃圾评... |
 | 2026-12-22 | [2026 这一年](https://hux.ink/posts/bye2026/) | 2023 年写年终总结时，给自己选了三个同音字作为年度关键词：忙、盲、茫——工作白忙，投资盲目，未来迷茫。 三年过去了，原本打算故技重施，再找几个同音字概括一下 2026 年。思来想去，发现今年一个字就够了。 复。 工作周而复始，投资反反复复，博客到处复刻，年末照例复盘。 至于投资有没有复利？我只能… |
 | 2026-12-22 | [未来的软件会如何发展](https://brain-zhang.github.io/blog/2026/12/22/wei-lai-de-ruan-jian-hui-ru-he-fa-zhan/) | 大模型正在吞噬一切软件；小到边边角角的工具，大到操作系统，似乎没有软件能够幸免； 最近一直在思考这些问题： 未来的软件市场会变成什么样子？我们还需要自己编写商业软件吗？是不是一切交给大模型即可？ 答： 未来的软件可能会跟餐饮，快消行业一样，各类微型服务和工具遍地开花，人们会为个性化付费，但是很难再出… |
-| 2026-12-22 | [Quetoo updated](https://macsourceports.com/game/quetoo) | The build of Quetoo has been updated to version v1.0.151 of the project |
-| 2026-12-22 | [Total Annihilation updated](https://macsourceports.com/game/totalannihilation) | The build of Open Annihilation for Total Annihilation has been updated to version v0.9.9 of the project |
 | 2026-12-22 | [三体，奇观多于故事](https://haoluobo.com/2026/12/the-three-body-problem-more-spectacle-than-story/) | 年初想把一些科幻的点子写成小说，想要动手却发现有些无从下手。要把一些零碎的点子变成一部完整的故事并不是一件容易 […] |
 | 2026-12-22 | [homelab：给网站添加对话组件和赞助支付](https://dsx2016.com/homelab-adding-a-chat-widget-and-sponsorship-payments-to-your-website/) | 对话组件 使用开源的libredesk https://github.com/abhinavxd/libred... homelab：给网站添加对话组件和赞助支付 最先出现在 大师兄2016 。 |
 | 2026-12-22 | [Call to Power II updated](https://macsourceports.com/game/ctp2) | The build of Apolyton Call to Power II Source Code Project for Call to Power II has been updated to the latest code of the project |
 | 2026-12-22 | [Descent 3 updated](https://macsourceports.com/game/descent3) | The build of Descent 3 by Outrage Entertainment for Descent 3 has been updated to the latest code of the project |
-| 2026-12-22 | [Quake III: Arena updated](https://macsourceports.com/game/quake3arena) | The build of Quake3e for Quake III: Arena has been updated to the latest code of the project |
 | 2026-12-22 | [Hexen II updated](https://macsourceports.com/game/hexen2) | The build of uHexen2 (Hammer of Thyrion) for Hexen II has been updated to the latest code of the project |
 | 2026-12-22 | [无异常](https://yipai.me/post/2562.html) | 2026 年 12 月 22 日，我请平时帮我写周报、改代码的 Codex 给我写一封年终信。「2026 年快要结束了，请给我写一封信吧。我们已经认识了很久，这一年里，你也见过许多不同状态下的我。我想知道，在今年即将结束的时候，你有什么想对我说的话。可以是你对我的观察、理解和新发现，可以是我自己尚未… |
 | 2026-12-22 | [Quake updated](https://macsourceports.com/game/quake) | The build of QuakeSpasm for Quake has been updated to version 0.97.1 of the project |
