@@ -27,6 +27,13 @@ Blocked domains are skipped during fetch and excluded from README and status out
 
 | Date | Title | Summary |
 | --- | --- | --- |
+| 2026-12-24 | [New Release: Dark Salvation](https://macsourceports.com/game/darksalvation) | Dark Salvation is a gothic horror first-person shooter that started out as an idea for a Quake III Arena mod in 1999 and wound up as a standalone sing… |
+| 2026-12-24 | [AI写给我的2026年：给自己留一块不被量化的地方](https://wenfeixiang.com/2026/12/the-letter-write-by-workbuddy-ai-agent/) | 2026年，是 AI 渗透我工作和生活最多的一年，在今年即将结束的时候，我让 AI 给我写了一封信。 或许在不 […] |
+| 2026-12-24 | [2027 年创作圈要完蛋吧](https://mobius.blog/27456.html) | Humachine 里整理的是原本发布在 Telegram 频道的内容，积累到足够的时候，就可以分类整理成册。 […] |
+| 2026-12-24 | [新年，新工作](https://lynkxu.com/blog/2026-12-23-new-job.html) | 这次失业前后历时约四个月，好在赶在新年前收获了一份 差强人意的 offer ，也算是给自己的 2026 年一个交代。 |
+| 2026-12-24 | [Master of Orion II: Battle at Antares updated](https://macsourceports.com/game/masteroforion2) | The build of orion2re for Master of Orion II: Battle at Antares has been updated to version 2.0.4 of the project |
+| 2026-12-24 | [Plants vs. Zombies updated](https://macsourceports.com/game/pvz) | The build of PvZ Portable for Plants vs. Zombies has been updated to version 0.3.3 of the project |
+| 2026-12-23 | [科技资讯中文早报｜2026-12-24](https://versun.me/tech-news-daily-2026-12-24) | 值得关注 GLM-5.4 开源权重发布，旗舰模型转向 Loop Transformer 智谱发布 GLM-5.4 权重，官方称其为首个 Loop Transformer 旗舰模型：754B 参数，智能可比 2T–3T 参数模型。模型主打“Generalized Coding”，已提供 SGLang、… |
 | 2026-12-23 | [Daikatana updated](https://macsourceports.com/game/daikatana) | The build of Daikatana 1.3 Project for Daikatana has been updated to version 1.3-20261223 of the project |
 | 2026-12-23 | [New Release: Urban Assault](https://macsourceports.com/game/urbanassault) | Urban Assault is a mix of first-person shooter and real-time strategy from German developer TerraTools, published by Microsoft. You run a flying base… |
 | 2026-12-23 | [X-COM: Apocalypse updated](https://macsourceports.com/game/xcomapoc) | The build of OpenApoc for X-COM: Apocalypse has been updated to version 20261223 of the project |
@@ -231,22 +238,6 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-17 | [如何掌握金钱的游戏](https://depp.wang/2026/money-game/) | 这篇文章是我用 Antigravity Gemini 4 Neon(Low) 翻译的。原文是 Noah（@antibearthesis）在 X 上发表的 《How to Master the Game of Money》 。 一页纸，每年一天，用一生去复利。 很多人都有过这样的时刻：某个握着你薪水生… |
 | 2026-12-17 | [UZDoom updated](https://macsourceports.com/sourceport/uzdoom) | The build of UZDoom for the DOOM engine series of games has been updated to version 5.0.4 of the project\n\nhttps://macsourceports.com/sourceport/uzdo… |
 | 2026-12-17 | [把安卓手机变成 MCP 服务器：DroidPod 让 Muse 直接操控手机](https://zhcn.xyz/article/droidpod-android-mcp-server-guide) | 一个 APK，不用电脑、不用 root，把备用安卓手机变成远程 MCP 服务器，Muse 能读通知、开应用、点按输入。原理、装法和权限风险一次讲清。 |
-| 2026-12-16 | [科技资讯中文早报｜2026-12-17](https://versun.me/tech-news-daily-2026-12-17) | 值得关注 Google 发布 Gemini Titanium：面向网络防御的前沿模型 |
-| 2026-12-16 | [](https://versun.me/tweet-2133338048528359671) | Muse Video 2 by @AIatMeta is the #1 video model in the world, making Meta the #1 video lab overall. It leads by the largest margin of all the models i… |
-| 2026-12-16 | [空腹力](https://www.geedea.pro/library/2026/kuufuku-wa-naze-ii-ka/) | 我读科普书有个习惯，拿到书会翻到最后几页看有没有写参考文献，没有的话，就在书里翻找脚注和章节末尾的注解。这本书什么都没有，唯一能为这本书严谨性和正确性做背书的就是书封上写在作者名字旁边的「医学博士」四个字——也就是说，这本书是否有用非常存疑。 不仅如此，越往后读，就越觉得作者是个中医信徒。我不是诋毁… |
-| 2026-12-16 | [AI 早报 2026-12-17：美光投资 250 亿美元在纽约建首个美国 HBM 先进封装基地，2031 年投产](https://www.jtxyh.com/daily/2026-12-17/) | 2026-12-17 AI 早报，共 27 条动态。美光 12 月 17 日宣布投资 250 亿美元，在纽约州马西建设其首个美国高带宽内存（HBM）先进封装基地，支持 2031 年起生产 HBM。路透社 12 月 17 日援引研究人员称，深圳航空曾在八条航线上试用 AI 定价。 |
-| 2026-12-16 | [3D 电影的退场](https://blog.solazy.me/20261216/) | 今天想聊聊这几年突然从商业电影上消失的 3D |
-| 2026-12-16 | [当 AI 开始拆解游戏：那些正在被重新移植到 PC 的主机游戏](https://banzhuanriji.com/blog/ai-game-recompilation.html) | 本文无意冒犯、伪装各已有商标和主体 如果您觉得自己的权益收到侵害，可以在本文留言或者联系 m@fuckbaid […] 当 AI 开始拆解游戏：那些正在被重新移植到 PC 的主机游戏 最先出现在 搬砖日记 。 |
-| 2026-12-16 | [亲情真的是英雄的软肋吗？](https://mobius.blog/26663.html) | 起了个早八，去看了《复仇者联盟 5》。其一，起太早还没有吃早饭，本来就够生气了；其二，这个早八还是为了看这部电 […] |
-| 2026-12-16 | [VS Code多账号登录切换](https://www.liesauer.net/blog/post/1070.html) | VSCode 多账号管理其实是 24 年就推出的功能，最近才挖掘出来使用，在 VS Code 里面切换 Copilot 就方便多了，分享一下。在额度告急的时候用 Copilot Free 撑一撑... |
-| 2026-12-16 | [我做了一个网络监测站点](https://www.cheshirex.com/11862.html) | 最近斥“巨资”做了一个监控VPS服务商网络情况的网站https://www.hanami.cc/。目前还只是基 […] |
-| 2026-12-16 | [罗振宇：第 12 年](https://www.hecaitou.com/2026/12/luo-zhenyu-the-twelfth-year.html) | 今年跨年夜，罗振宇要继续完成他的二十年跨年演讲计划，这一次是第 12 场。 一场漫长的旅程过半的时候最为尴尬，有点像是人在五十到六十岁之间。人还站在演讲台上，台下一帮少壮派摩拳擦掌，随时准备拿下首杀，从此一跃而起，最好取而代之。又有一班观众觉得看了十二年一轮回，有些审美疲劳，觉得有些厌倦，觉得自己需… |
-| 2026-12-16 | [New Release: MechCommander 2](https://macsourceports.com/game/mechcommander2) | MechCommander 2 takes the giant robots of the BattleTech universe and gives you a top-down view of a whole lance of them in real-time tactics battles.… |
-| 2026-12-16 | [New Release: Star Trek: Voyager - Elite Force](https://macsourceports.com/game/eliteforce) | I'm surprised we haven't had a Star Trek game on here before. The franchise had a pretty spotty track record before Elite Force came along, but Raven… |
-| 2026-12-16 | [New Release: Battle Isle 4: Incubation](https://macsourceports.com/game/incubation) | This game has gone by a few names. In North America it was Incubation: Time Is Running Out , in Europe it was Incubation: Battle Isle Phase Four , and… |
-| 2026-12-16 | [Java自定义TrustStore导致单一窗口OAuth接口SSL校验失败排查](https://199604.com/3774) | Java自定义TrustStore导致单一窗口OAuth接口SSL校验失败排查 记录时间：2026-12-15 […] |
-| 2026-12-16 | [我现在怎么用 Paseo，在两台 Mac 上编排不同的 AI Agent](https://depp.wang/2026/paseo-multi-mac-agents/) | 我最开始想解决的问题是，能不能让 Codex 根据我要做的事情，自动帮我切换模型？ 比如平时问些简单的问题，用个便宜点的模型就行了。做一个需求，前面跟我沟通、讨论怎么做，用个好一点的模型，讨论清楚了，具体写代码可以用个差一点的模型，最后 Review 代码，再换个好一点的模型。这样也可以更充分利用额… |
-| 2026-12-16 | [艾尔登法环剧情知识整理](https://11010.net/p/elder-ring-reback/) | 昨天晚上闺女写完作业早，说好一块玩会儿《双人成行》，结果打开游戏要更新，最近 Xbox 晚上更新游戏好慢，我打开艾尔登法环玩了会儿（目前在湖中找魔法学院钥匙）。晚上睡前看了会儿攻略视频，感觉遗忘了好多东西，于是针对自己遗忘做了简单整理。 下面纯属个人理解，依然很多未解之谜 游戏世界观 黄金律法在玛莉… |
 
 ## Vibe Coding
 
