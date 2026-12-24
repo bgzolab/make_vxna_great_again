@@ -54,6 +54,9 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-23 | [Quake II updated](https://macsourceports.com/game/quake2) | The build of Yamagi Quake II for Quake II has been updated to version 8.81 of the project |
 | 2026-12-23 | [New Release: Prehistorik](https://macsourceports.com/game/prehistorik) | Prehistorik is a platformer from French developer Titus where you play a caveman with a club, looking for food. The food is mostly dinosaurs and other… |
 | 2026-12-23 | [New Release: Prehistorik 2](https://macsourceports.com/game/prehistorik2) | Prehistorik 2 is more caveman, more club and more food. This time you don't have to eat enough to finish a level, you just need to find a lighter, and… |
+| 2026-12-23 | [AI 早报 2026-12-24：据报字节跳动前 AI 负责人吴永辉将离职，CEO 梁汝波两周前刚接管 Seed](https://www.jtxyh.com/daily/2026-12-24/) | 2026-12-24 AI 早报，共 20 条动态。《The Information》援引三位知情人士报道，吴永辉已告知员工将离开字节跳动，理由是个人原因，公司尚未正式公告。印度科技部技术发展委员会 12 月 24 日宣布，研发与创新（RDI）计划第二批支持 23 个项目，承诺提供 1,214.33… |
+| 2026-12-23 | [2026游戏短评](https://elmagnifico.tech/2026/12/24/Game-Comment7/) | Foreword 又到了一年一度短评环节，今年玩了很多挂机游戏、还有一些搜打撤类型的游戏 Steam 自建的 2026 年游戏回顾： https://store.steampowered.com/replay/76561198094167163/2026 和去年比差不少。今年 Replay 记到 1… |
+| 2026-12-23 | [为什么用了 AI，事情反而更乱了？](https://www.tortorse.com/archives/why-ai-makes-things-messier/) | 书桌前越堆越高的未归类文档 |
 | 2026-12-23 | [救场的代价](https://blog.solazy.me/20261223/) | 这两天真的忙得团团转了 |
 | 2026-12-23 | [](https://versun.me/tweet-2135707295078293596) | Welcome to the world, Pi Roam https://pi.dev/roam — Pi Pi Roam 我用了十几个小时， 感觉 Pi 沉浸在自己的世界里有点走火入魔了 原文： X |
 | 2026-12-23 | [Dungeon Keeper updated](https://macsourceports.com/game/dungeonkeeper) | The build of KeeperFX for Dungeon Keeper has been updated to the latest code of the project |
