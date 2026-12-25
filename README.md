@@ -27,6 +27,8 @@ Blocked domains are skipped during fetch and excluded from README and status out
 
 | Date | Title | Summary |
 | --- | --- | --- |
+| 2026-12-25 | [Descent updated](https://macsourceports.com/game/descent) | The build of DXX-Rebirth (D1X-Rebirth) for Descent has been updated to the latest code of the project |
+| 2026-12-25 | [Descent II updated](https://macsourceports.com/game/descent2) | The build of DXX-Rebirth (D2X-Rebirth) for Descent II has been updated to the latest code of the project |
 | 2026-12-25 | [VCMI updated](https://macsourceports.com/sourceport/vcmi) | The build of VCMI for the Heroes of Might and Magic III series of games has been updated to version 1.8.0 of the project\n\nhttps://macsourceports.com… |
 | 2026-12-25 | [Ultimate Lemmings updated](https://macsourceports.com/sourceport/ultimatelemmings) | The build of Ultimate Lemmings for the Lemmings series of games has been updated to version v3.5 of the project\n\nhttps://macsourceports.com/sourcepo… |
 | 2026-12-25 | [BattleTech: The Crescent Hawks' Revenge updated](https://macsourceports.com/game/crescenthawksrevenge) | The build of Revenge Rebuild for BattleTech: The Crescent Hawks' Revenge has been updated to version 1.3.1 of the project |
@@ -66,6 +68,7 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-24 | [学习周刊-总第295期-2026年第52周](https://wiki.eryajf.net/pages/5d8d27/) | 如要阅读全文，点击标题跳转。 学习周刊-总第295期 &#124;oink &#124;writer-computer &#124;mac-scope &#124;silo &#124;dashi-taskboard &#124;MarkCardStudio |
 | 2026-12-24 | [学习周刊-总第294期-2026年第51周](https://wiki.eryajf.net/pages/5f3577/) | 如要阅读全文，点击标题跳转。 学习周刊-总第294期 &#124; pi-workbench &#124; skillsgate &#124; Kun &#124; aime-chat &#124; MyAgents &#124; solo &#124; openteams |
 | 2026-12-24 | [学习周刊-总第293期-2026年第50周](https://wiki.eryajf.net/pages/4a0e56/) | 如要阅读全文，点击标题跳转。 学习周刊-总第293期 &#124; diri &#124; linkit &#124; CaskHub &#124; GitZipPro &#124; PicLite &#124; open-cdm &#124; godoxy &#124; Moji |
+| 2026-12-24 | [AI 早报 2026-12-25：长安汽车智能驾驶子公司天枢科技拟增资 67 亿元](https://www.jtxyh.com/daily/2026-12-25/) | 2026-12-25 AI 早报，共 14 条动态。12 月 25 日，财联社和 IT之家援引长安汽车的进展公告称，天枢科技通过公开挂牌征集到 10 名意向投资方，拟出资 38 亿元；中国长安和辰致汽车科技拟再出资 29 亿元，合计 67 亿元。据彭博社 12 月 25 日报道，软银已暂停旗下数据中… |
 | 2026-12-24 | [2026 年度博客研究报告（GPT 版）](https://blog.solazy.me/20261224/) | ChatGPT 深度阅读 So!azy 2026 年 343 篇文章，从年度数据、个人认知、职业与生活方式等角度开展研究。 |
 | 2026-12-24 | [Quetoo updated](https://macsourceports.com/game/quetoo) | The build of Quetoo has been updated to version v1.0.153 of the project |
 | 2026-12-24 | [Total Annihilation updated](https://macsourceports.com/game/totalannihilation) | The build of Open Annihilation for Total Annihilation has been updated to version v0.9.11 of the project |

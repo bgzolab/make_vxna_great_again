@@ -1,5 +1,19 @@
 [
   {
+    "title": "Descent updated",
+    "url": "https://macsourceports.com/game/descent",
+    "date": "2026-12-25T16:03:38Z",
+    "description": "The build of DXX-Rebirth (D1X-Rebirth) for Descent has been updated to the latest code of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "Descent II updated",
+    "url": "https://macsourceports.com/game/descent2",
+    "date": "2026-12-25T16:03:37Z",
+    "description": "The build of DXX-Rebirth (D2X-Rebirth) for Descent II has been updated to the latest code of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
     "title": "VCMI updated",
     "url": "https://macsourceports.com/sourceport/vcmi",
     "date": "2026-12-25T12:00:37Z",
@@ -271,6 +285,13 @@
     "date": "2026-12-24T22:18:30Z",
     "description": "如要阅读全文，点击标题跳转。 学习周刊-总第293期 | diri | linkit | CaskHub | GitZipPro | PicLite | open-cdm | godoxy | Moji",
     "source_root_domain": "eryajf.net"
+  },
+  {
+    "title": "AI 早报 2026-12-25：长安汽车智能驾驶子公司天枢科技拟增资 67 亿元",
+    "url": "https://www.jtxyh.com/daily/2026-12-25/",
+    "date": "2026-12-24T16:00:00Z",
+    "description": "2026-12-25 AI 早报，共 14 条动态。12 月 25 日，财联社和 IT之家援引长安汽车的进展公告称，天枢科技通过公开挂牌征集到 10 名意向投资方，拟出资 38 亿元；中国长安和辰致汽车科技拟再出资 29 亿元，合计 67 亿元。据彭博社 12 月 25 日报道，软银已暂停旗下数据中心子公司 SB…",
+    "source_root_domain": "jtxyh.com"
   },
   {
     "title": "2026 年度博客研究报告（GPT 版）",
