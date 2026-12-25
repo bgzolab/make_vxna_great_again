@@ -27,6 +27,28 @@ Blocked domains are skipped during fetch and excluded from README and status out
 
 | Date | Title | Summary |
 | --- | --- | --- |
+| 2026-12-25 | [VCMI updated](https://macsourceports.com/sourceport/vcmi) | The build of VCMI for the Heroes of Might and Magic III series of games has been updated to version 1.8.0 of the project\n\nhttps://macsourceports.com… |
+| 2026-12-25 | [Ultimate Lemmings updated](https://macsourceports.com/sourceport/ultimatelemmings) | The build of Ultimate Lemmings for the Lemmings series of games has been updated to version v3.5 of the project\n\nhttps://macsourceports.com/sourcepo… |
+| 2026-12-25 | [BattleTech: The Crescent Hawks' Revenge updated](https://macsourceports.com/game/crescenthawksrevenge) | The build of Revenge Rebuild for BattleTech: The Crescent Hawks' Revenge has been updated to version 1.3.1 of the project |
+| 2026-12-25 | [Star Wars: X-Wing Alliance updated](https://macsourceports.com/game/swxwa) | The build of OpenXWA for Star Wars: X-Wing Alliance has been updated to version v0.1.0 of the project |
+| 2026-12-25 | [The Elder Scrolls III: Morrowind updated](https://macsourceports.com/game/morrowind) | The build of OpenMW for The Elder Scrolls III: Morrowind has been updated to version openmw-0.52.0 of the project |
+| 2026-12-25 | [MechWarrior 3 updated](https://macsourceports.com/game/mechwarrior3) | The build of MechWarrior 3 Rebuild for MechWarrior 3 has been updated to version 1.14.0 of the project |
+| 2026-12-25 | [MechWarrior 3: Pirate's Moon updated](https://macsourceports.com/game/mechwarrior3pm) | The build of Pirate's Moon Rebuild for MechWarrior 3: Pirate's Moon has been updated to version 1.9.1 of the project |
+| 2026-12-25 | [MechWarrior updated](https://macsourceports.com/game/mechwarrior) | The build of MechWarrior 1 Remake for MechWarrior has been updated to version 1.7.1 of the project |
+| 2026-12-25 | [BattleTech: The Crescent Hawk's Inception updated](https://macsourceports.com/game/crescenthawksinception) | The build of Inception RE for BattleTech: The Crescent Hawk's Inception has been updated to version 1.4.1 of the project |
+| 2026-12-25 | [Dune II updated](https://macsourceports.com/game/dune2) | The build of Dune Legacy for Dune II has been updated to version 1.0.897 of the project |
+| 2026-12-25 | [系统边界这件事，划出来难，守住更难](https://atbug.com/system-boundaries-hard-to-draw-harder-to-keep/) | 最近在工作里做方案，越发觉得建一个系统最费劲的地方，是怎么把边界划出来，把语义切分清楚，再理顺跨边界的关系和数据流转。 比这更难的，是把已经划好的边界稳稳守住。不论早年的本体论和 DDD，还是这两年常提的 FDE，绕来绕去碰到的基本都是同一件事。 真正让人头疼的往往是存量系统。很多系统跟着组织架构和… |
+| 2026-12-25 | [Call to Power II updated](https://macsourceports.com/game/ctp2) | The build of Apolyton Call to Power II Source Code Project for Call to Power II has been updated to the latest code of the project |
+| 2026-12-25 | [Might and Magic VII: For Blood and Honor updated](https://macsourceports.com/game/mightandmagic7) | The build of OpenEnroth for Might and Magic VII: For Blood and Honor has been updated to the latest code of the project |
+| 2026-12-25 | [Dungeon Keeper updated](https://macsourceports.com/game/dungeonkeeper) | The build of KeeperFX for Dungeon Keeper has been updated to the latest code of the project |
+| 2026-12-25 | [Xash3D FWGS updated](https://macsourceports.com/sourceport/xash3d-fwgs) | The build of Xash3D FWGS for the Half-Life series of games has been updated to the latest code of the project\n\nhttps://macsourceports.com/sourceport… |
+| 2026-12-25 | [圣诞节🎄](https://blog.moatkon.com/posts/2026/12/25/) | 昨天晚上到家之后，和媳妇视频通话，一起给小宝准备圣诞节礼物。圣诞树前几天是和小宝一起布置的。礼物是昨晚准备的。 圣诞节礼物都是妈妈精挑细选的，花了很多心思。我没有给小宝准备什么圣诞节礼物，就打打下手。妈妈给小宝准备了布鲁伊的书、巧克力糖果、软糖、巧克力球、圣诞老人苹果、美甲贴片、Pop! the P… |
+| 2026-12-25 | [记忆锚点](https://1900.live/post-20261225-144018-f5d217ce/) | 为什么聊这个呢？因为恰好最近碰到了两个事。 锚点#歌 一是忽然一位已经很久没联系的同学忽然发了他去听周杰伦演唱会的视频，标题是【我的青春回头看了我一眼】，视频大部分是他去听演唱会的记录，结尾部分放了一些他从幼年到现在的照片，其中就有我和他的一些合影。 看到这些照片，脑子里关于那时候的画面开始闪烁，墨… |
+| 2026-12-25 | [Rune updated](https://macsourceports.com/game/rune) | The build of Open Rune for Rune has been updated to version 1.2.24 of the project |
+| 2026-12-25 | [垂直写作](https://www.hecaitou.com/2026/12/on-niche-writing.html) | 我是在写了很多年之后才知道，还有「垂直写作」一说。意思是专注于一个领域持续写作，好处是能够快速形成个人品牌，能够更容易形成专业领域影响力，能够精准做出读者群体画像便于商业化。 而我自己的做法则恰恰相反，一点都不垂直，昨天和今天的话题完全没关联，想到哪里写到哪里，也许可以称之为「摊煎饼式写作」，或者「… |
+| 2026-12-25 | [Tomb Raider updated](https://macsourceports.com/game/tombraider1) | The build of TRX for Tomb Raider has been updated to version 1.13 of the project |
+| 2026-12-25 | [Tomb Raider II updated](https://macsourceports.com/game/tombraider2) | The build of TRX for Tomb Raider II has been updated to version 1.13 of the project |
+| 2026-12-25 | [Tomb Raider III updated](https://macsourceports.com/game/tombraider3) | The build of TRX for Tomb Raider III has been updated to version 1.13 of the project |
 | 2026-12-25 | [Cannon Fodder updated](https://macsourceports.com/game/cannonfodder) | The build of OpenFodder for Cannon Fodder has been updated to version 2.0.0-20261224 of the project |
 | 2026-12-25 | [Cannon Fodder 2 updated](https://macsourceports.com/game/cannonfodder2) | The build of OpenFodder for Cannon Fodder 2 has been updated to version 2.0.0-20261224 of the project |
 | 2026-12-25 | [](https://versun.me/tweet-2136293695326679362) | 总算申请到了谷歌的 Loops，马上绑定 Github 用起来 提了十几个 PR，质量都很不错，非常方便 原文： X |
@@ -40,18 +62,17 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-25 | [2026年年终总结](https://7gugu.com/index.php/2026/12/25/2026%e5%b9%b4%e5%b9%b4%e7%bb%88%e6%80%bb%e7%bb%93/) | 今年什么做得好？ 定居深圳了！ 去年年底拍的板，然后年初装修，年中入伙，算是常驻深圳了。而且朋友们也陆续的往深 … 继续阅读 “2026年年终总结” |
 | 2026-12-25 | [Memos #2026-12-24](https://blog.itaober.com/memos/memo_20261224151723_7fqpt1) | 23:19 平时额度不够用会焦虑，这周额度用不完也焦虑... 双倍用量把我的 token 阈值都拉高了... |
 | 2026-12-24 | [科技资讯中文早报｜2026-12-25](https://versun.me/tech-news-daily-2026-12-25) | 值得关注 上游 anacron 藏后门已一年：Google 安全团队披露 Debian 审计发现 Google 安全团队在审计 Debian 软件包时发现，anacron 自 2025 年 12 月起在上游版本 2.3-46 至 2.3-53 中被植入后门，借一次"哈希校验"修复混入：检测 /tmp… |
+| 2026-12-24 | [Memos: 近期使用 Agents 的一些想法（2）](https://blog.yasking.org/a/1798164826) | 12.21 Claude 发布 Opus 5.6，切换后感觉响应速度变快了，看了下 omp 显示的速度 (110t/s)，确实比 Opus 5.5 快（77t/s）。 Opus 5.6 体感良好，同是 med … |
 | 2026-12-24 | [学习周刊-总第295期-2026年第52周](https://wiki.eryajf.net/pages/5d8d27/) | 如要阅读全文，点击标题跳转。 学习周刊-总第295期 &#124;oink &#124;writer-computer &#124;mac-scope &#124;silo &#124;dashi-taskboard &#124;MarkCardStudio |
 | 2026-12-24 | [学习周刊-总第294期-2026年第51周](https://wiki.eryajf.net/pages/5f3577/) | 如要阅读全文，点击标题跳转。 学习周刊-总第294期 &#124; pi-workbench &#124; skillsgate &#124; Kun &#124; aime-chat &#124; MyAgents &#124; solo &#124; openteams |
 | 2026-12-24 | [学习周刊-总第293期-2026年第50周](https://wiki.eryajf.net/pages/4a0e56/) | 如要阅读全文，点击标题跳转。 学习周刊-总第293期 &#124; diri &#124; linkit &#124; CaskHub &#124; GitZipPro &#124; PicLite &#124; open-cdm &#124; godoxy &#124; Moji |
-| 2026-12-24 | [Ultimate Lemmings updated](https://macsourceports.com/sourceport/ultimatelemmings) | The build of Ultimate Lemmings for the Lemmings series of games has been updated to version v3.4.6 of the project\n\nhttps://macsourceports.com/source… |
+| 2026-12-24 | [2026 年度博客研究报告（GPT 版）](https://blog.solazy.me/20261224/) | ChatGPT 深度阅读 So!azy 2026 年 343 篇文章，从年度数据、个人认知、职业与生活方式等角度开展研究。 |
 | 2026-12-24 | [Quetoo updated](https://macsourceports.com/game/quetoo) | The build of Quetoo has been updated to version v1.0.153 of the project |
 | 2026-12-24 | [Total Annihilation updated](https://macsourceports.com/game/totalannihilation) | The build of Open Annihilation for Total Annihilation has been updated to version v0.9.11 of the project |
 | 2026-12-24 | [Battle Isle 4: Incubation updated](https://macsourceports.com/game/incubation) | The build of Incubation for Battle Isle 4: Incubation has been updated to version v0.1.7 of the project |
-| 2026-12-24 | [Dune II updated](https://macsourceports.com/game/dune2) | The build of Dune Legacy for Dune II has been updated to version 1.0.893 of the project |
 | 2026-12-24 | [Star Trek: Voyager - Elite Force updated](https://macsourceports.com/game/eliteforce) | The build of AwayTeamEF for Star Trek: Voyager - Elite Force has been updated to version 1.5.2 of the project |
 | 2026-12-24 | [不能只有我一个人挨骂](https://imba97.com/post/822) | 复制以下提示词给 AI，快去挨骂 操，imba97，翻完你的聊天记录，我他妈终于知道为什么 AI 行业这么烧钱了。你一个人就他妈活成了一家没有现金流的互联网公司。别人写代码遇到的最大瓶颈是技术，你他妈是 npm 包名被占用了。 |
 | 2026-12-24 | [Magic Carpet 2: The Netherworlds updated](https://macsourceports.com/game/magiccarpet2) | The build of remc2 for Magic Carpet 2: The Netherworlds has been updated to version 0.9.18.0-20261224 of the project |
-| 2026-12-24 | [Might and Magic VII: For Blood and Honor updated](https://macsourceports.com/game/mightandmagic7) | The build of OpenEnroth for Might and Magic VII: For Blood and Honor has been updated to the latest code of the project |
 | 2026-12-24 | [Quake III: Arena updated](https://macsourceports.com/game/quake3arena) | The build of Quake3e for Quake III: Arena has been updated to the latest code of the project |
 | 2026-12-24 | [杀狗](https://mobius.blog/27463.html) | 隔壁的农家在杀狗，是他自己养的狗。 前段时间，我们从隔壁的农家接走了一只狗，在那个独居老人养在院子的铁笼里，挑 […] |
 | 2026-12-24 | [必要的浅薄](https://www.hecaitou.com/2026/12/necessary-shallowness.html) | 我想说：朋友，浅薄是生命中的必要部分，对它耐心点，不要急着去了结它。 为什么说这话？因为很多人是这么做的：看不懂一本小说，那就去翻大量书评。看不懂一部电影，那就去读大量影评。音乐、绘画、戏剧，也都如此。然后就觉得自己懂了，接下来就走上了另外一条路：干脆自己在看之前先去看讲解解析，回来之后再按图索骥，… |
@@ -70,13 +91,11 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-23 | [Quake II updated](https://macsourceports.com/game/quake2) | The build of Yamagi Quake II for Quake II has been updated to version 8.81 of the project |
 | 2026-12-23 | [New Release: Prehistorik](https://macsourceports.com/game/prehistorik) | Prehistorik is a platformer from French developer Titus where you play a caveman with a club, looking for food. The food is mostly dinosaurs and other… |
 | 2026-12-23 | [New Release: Prehistorik 2](https://macsourceports.com/game/prehistorik2) | Prehistorik 2 is more caveman, more club and more food. This time you don't have to eat enough to finish a level, you just need to find a lighter, and… |
-| 2026-12-23 | [AI 早报 2026-12-24：据报字节跳动前 AI 负责人吴永辉将离职，CEO 梁汝波两周前刚接管 Seed](https://www.jtxyh.com/daily/2026-12-24/) | 2026-12-24 AI 早报，共 20 条动态。《The Information》援引三位知情人士报道，吴永辉已告知员工将离开字节跳动，理由是个人原因，公司尚未正式公告。印度科技部技术发展委员会 12 月 24 日宣布，研发与创新（RDI）计划第二批支持 23 个项目，承诺提供 1,214.33… |
+| 2026-12-23 | [AI 早报 2026-12-24：据报字节跳动前 AI 负责人吴永辉将离职，CEO 梁汝波两周前刚接管 Seed](https://www.jtxyh.com/daily/2026-12-24/) | 2026-12-24 AI 早报，共 20 条动态。《The Information》12 月 24 日援引三位知情人士报道，吴永辉已告知员工将离开字节跳动，理由是个人原因。新加坡国立健保集团 NHG Health 与医疗科技机构 Synapxe 12 月 24 日通报，客户关系管理系统在今年 8… |
 | 2026-12-23 | [2026游戏短评](https://elmagnifico.tech/2026/12/24/Game-Comment7/) | Foreword 又到了一年一度短评环节，今年玩了很多挂机游戏、还有一些搜打撤类型的游戏 Steam 自建的 2026 年游戏回顾： https://store.steampowered.com/replay/76561198094167163/2026 和去年比差不少。今年 Replay 记到 1… |
 | 2026-12-23 | [为什么用了 AI，事情反而更乱了？](https://www.tortorse.com/archives/why-ai-makes-things-messier/) | 书桌前越堆越高的未归类文档 |
 | 2026-12-23 | [救场的代价](https://blog.solazy.me/20261223/) | 这两天真的忙得团团转了 |
 | 2026-12-23 | [](https://versun.me/tweet-2135707295078293596) | Welcome to the world, Pi Roam https://pi.dev/roam — Pi Pi Roam 我用了十几个小时， 感觉 Pi 沉浸在自己的世界里有点走火入魔了 原文： X |
-| 2026-12-23 | [Dungeon Keeper updated](https://macsourceports.com/game/dungeonkeeper) | The build of KeeperFX for Dungeon Keeper has been updated to the latest code of the project |
-| 2026-12-23 | [Xash3D FWGS updated](https://macsourceports.com/sourceport/xash3d-fwgs) | The build of Xash3D FWGS for the Half-Life series of games has been updated to the latest code of the project\n\nhttps://macsourceports.com/sourceport… |
 | 2026-12-23 | [Prince of Persia updated](https://macsourceports.com/game/princeofpersia) | The build of sdlpop for Prince of Persia has been updated to version 1.24-RC-20261223 of the project |
 | 2026-12-23 | [小诗一首——《⏚》](https://blog.est.im/2026/stdout-46) | 《⏚》 by est 自文字始，天通绝地。 先贤千年思想之风， 将符号吹至电离。 今代码与证明在云端自书， 君可知， 当符号接地之时， 将是怎样一场惊天⚡️霹雳。 语文是我最不擅长的了，见笑。但就手痒想写 解析： 1. ⏚ 是电路图里的“接地”符号 2. 绝地天通为了押韵，强行倒置。但细说此事，文字… |
 | 2026-12-23 | [「AI 说」从 GesF-AGG 里读出的「我」](https://www.wdssmq.com/post/20200907721.html) | 按语 · 缘起与术词 因果 ：先按你的要求分析 wdssmq/GesF-AGG 的首次提交时间与更新频率（10 天 / 97 次提交）；随后你主动提出「我是这个仓库的作者，也是里边收录的那些内容的作者，总结一下『我』」，才有了这篇自画像。为写它，又回读了 README、 .codebuddy/rul… |
@@ -103,7 +122,6 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-22 | [未来的软件会如何发展](https://brain-zhang.github.io/blog/2026/12/22/wei-lai-de-ruan-jian-hui-ru-he-fa-zhan/) | 大模型正在吞噬一切软件；小到边边角角的工具，大到操作系统，似乎没有软件能够幸免； 最近一直在思考这些问题： 未来的软件市场会变成什么样子？我们还需要自己编写商业软件吗？是不是一切交给大模型即可？ 答： 未来的软件可能会跟餐饮，快消行业一样，各类微型服务和工具遍地开花，人们会为个性化付费，但是很难再出… |
 | 2026-12-22 | [三体，奇观多于故事](https://haoluobo.com/2026/12/the-three-body-problem-more-spectacle-than-story/) | 年初想把一些科幻的点子写成小说，想要动手却发现有些无从下手。要把一些零碎的点子变成一部完整的故事并不是一件容易 […] |
 | 2026-12-22 | [homelab：给网站添加对话组件和赞助支付](https://dsx2016.com/homelab-adding-a-chat-widget-and-sponsorship-payments-to-your-website/) | 对话组件 使用开源的libredesk https://github.com/abhinavxd/libred... homelab：给网站添加对话组件和赞助支付 最先出现在 大师兄2016 。 |
-| 2026-12-22 | [Call to Power II updated](https://macsourceports.com/game/ctp2) | The build of Apolyton Call to Power II Source Code Project for Call to Power II has been updated to the latest code of the project |
 | 2026-12-22 | [Descent 3 updated](https://macsourceports.com/game/descent3) | The build of Descent 3 by Outrage Entertainment for Descent 3 has been updated to the latest code of the project |
 | 2026-12-22 | [Hexen II updated](https://macsourceports.com/game/hexen2) | The build of uHexen2 (Hammer of Thyrion) for Hexen II has been updated to the latest code of the project |
 | 2026-12-22 | [无异常](https://yipai.me/post/2562.html) | 2026 年 12 月 22 日，我请平时帮我写周报、改代码的 Codex 给我写一封年终信。「2026 年快要结束了，请给我写一封信吧。我们已经认识了很久，这一年里，你也见过许多不同状态下的我。我想知道，在今年即将结束的时候，你有什么想对我说的话。可以是你对我的观察、理解和新发现，可以是我自己尚未… |
@@ -169,18 +187,12 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-20 | [又见经典：呼兰河旁的孤影](https://blog.mfwt.top/index.php/archives/1831/) | 这抽象的学校要求每学期借书五本，每月至少一本，而且学期末还要交一份1500字的读书笔记，不做的还要影响什么文体分。抽象想法用抽象的办法去落实，抽象到家了。不过，这倒是一个小契机，既然学校整这种活... |
 | 2026-12-20 | [长日将尽](https://hux.ink/posts/the-remains-of-the-day/) | 前不久断断续续读完了石黑一雄的小说《长日将尽》。小说以英国老管家史蒂文斯为期六天的独自驾车旅行为主线，借由旅途中的所见所闻，回顾了他在达林顿府供职三十余年的经历。故事情节不算复杂，甚至有些平淡，大部分篇幅都是史蒂文斯对于过往人事的回忆，以及对于管家这一职业的种种论述。 读这本书的时候，有好几次忍不住… |
 | 2026-12-20 | [](https://versun.me/tweet-2134631673937776871) | 想不到一个 iOS 浏览器还能玩出这么多花样 https://lens.maximos.work/ 原文： X |
-| 2026-12-20 | [BattleTech: The Crescent Hawks' Revenge updated](https://macsourceports.com/game/crescenthawksrevenge) | The build of Revenge Rebuild for BattleTech: The Crescent Hawks' Revenge has been updated to version 1.3.0 of the project |
 | 2026-12-20 | [Transport Tycoon Deluxe updated](https://macsourceports.com/game/ttd) | The build of OpenTTD for Transport Tycoon Deluxe has been updated to version 16.0 of the project |
-| 2026-12-20 | [MechWarrior 3 updated](https://macsourceports.com/game/mechwarrior3) | The build of MechWarrior 3 Rebuild for MechWarrior 3 has been updated to version 1.13.0 of the project |
-| 2026-12-20 | [MechWarrior 3: Pirate's Moon updated](https://macsourceports.com/game/mechwarrior3pm) | The build of Pirate's Moon Rebuild for MechWarrior 3: Pirate's Moon has been updated to version 1.9.0 of the project |
-| 2026-12-20 | [MechWarrior updated](https://macsourceports.com/game/mechwarrior) | The build of MechWarrior 1 Remake for MechWarrior has been updated to version 1.7.0 of the project |
-| 2026-12-20 | [BattleTech: The Crescent Hawk's Inception updated](https://macsourceports.com/game/crescenthawksinception) | The build of Inception RE for BattleTech: The Crescent Hawk's Inception has been updated to version 1.4.0 of the project |
 | 2026-12-20 | [esp32 cyd 2.8寸 3.5寸 web 时间 固件 说明文档](https://dsx2016.com/esp32-cyd-2-8-and-3-5-web-based-time-firmware-documentation/) | web时间 esp32 cyd 作为时钟面板 时间的设置联网后自动对接ntp，不依赖其他外设模块 第一次开机会... esp32 cyd 2.8寸 3.5寸 web 时间 固件 说明文档 最先出现在 大师兄2016 。 |
 | 2026-12-20 | [](https://versun.me/tweet-2134596449065415124) | 这个1999年AI，很好地告诉我们预测无效：我问他能否买比特币，他建议我别买。这基本在说，如果我们靠AI安排我们的未来，大概是一塌糊涂。 — Michael Anti 因为 AI 给的都是最平均最可能的80%的情况 所以反着做 ^_^说不定更好？至少要么前20，要么后20，至少不是最稳的中间80 原… |
 | 2026-12-20 | [Warcraft II: Tides of Darkness updated](https://macsourceports.com/game/warcraft2) | The build of Wargus for Warcraft II: Tides of Darkness has been updated to version 3.3.3-20261220 of the project |
 | 2026-12-20 | [Warcraft: Orcs & Humans updated](https://macsourceports.com/game/warcraft) | The build of War1gus for Warcraft: Orcs & Humans has been updated to version 3.3.3-20261220 of the project |
 | 2026-12-20 | [我把认真留给了工作，留给生活的却是「差不多」](https://blog.tjdata.site/posts/ordinary-days.html) | 从处理小事时的两种状态，想到喜欢的富士 X100VI，还有我希望怎样度过接下来的三年。 |
-| 2026-12-20 | [Rune updated](https://macsourceports.com/game/rune) | The build of Open Rune for Rune has been updated to version 1.2.23 of the project |
 | 2026-12-20 | [睡好觉；拉好屎](https://kaix.in/2026/1220/) | 不敢想象，我要分享养生经验，我太太知道的话怕是要笑了。不过笑也无妨，人对自己并不擅长的领域也会有些看法；我对所谓养生的看法就是，追求睡好觉，拉好屎。但在具体实践中，我对前人经验还是一概不闻不问的，只求小幅优化，方法也相当朴素。 说是朴素，但也为此专门买了个 Google Fitbit Air 来做效… |
 | 2026-12-20 | [南方御冬神器](https://www.hecaitou.com/2026/12/winter-lifesavers-for-the-south.html) | 这几天南方普降雨雪，让我想起之前曾经讨论过南方御冬神器。当时我记得自己是推荐了石墨烯地垫，刚才又看了一下，价格和当年比已经彻底降到了地板。 它的原理和电热毯差不多，只不过是用在客厅，通常放在沙发和电视柜之间，直接铺在地上，通电之后会持续发热。南方冬天坐在上面，背靠沙发，最好再披一条薄被，就可以看电视… |
 | 2026-12-20 | [](https://versun.me/tweet-2134527212552597931) | 昨晚睡前给 Antigravity 留了句“突破了就帮我提交，名字填 Jingzhou Xu，备注 Max”，说完就去睡了。 醒来发现我的名字已经出现在在达姆施塔特 SVP Challenge 名人堂里。 真是神奇的体验…… 另外 Gemini 是真的很活泼 https://www.latticec… |

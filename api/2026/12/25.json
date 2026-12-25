@@ -1,5 +1,159 @@
 [
   {
+    "title": "VCMI updated",
+    "url": "https://macsourceports.com/sourceport/vcmi",
+    "date": "2026-12-25T12:00:37Z",
+    "description": "The build of VCMI for the Heroes of Might and Magic III series of games has been updated to version 1.8.0 of the project\\n\\nhttps://macsourceports.com/sourceport/vcmi\\n\\n#macgaming #retrogaming #macOS #vcmi #gaming #apple #m1 #m2 #m3 #applesilicon\\n\\n",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "Ultimate Lemmings updated",
+    "url": "https://macsourceports.com/sourceport/ultimatelemmings",
+    "date": "2026-12-25T12:00:36Z",
+    "description": "The build of Ultimate Lemmings for the Lemmings series of games has been updated to version v3.5 of the project\\n\\nhttps://macsourceports.com/sourceport/ultimatelemmings\\n\\n#macgaming #retrogaming #macOS #ultimatelemmings #gaming #apple #m1 #m2 #m3 #applesilicon\\n\\n",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "BattleTech: The Crescent Hawks' Revenge updated",
+    "url": "https://macsourceports.com/game/crescenthawksrevenge",
+    "date": "2026-12-25T12:00:35Z",
+    "description": "The build of Revenge Rebuild for BattleTech: The Crescent Hawks' Revenge has been updated to version 1.3.1 of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "Star Wars: X-Wing Alliance updated",
+    "url": "https://macsourceports.com/game/swxwa",
+    "date": "2026-12-25T12:00:34Z",
+    "description": "The build of OpenXWA for Star Wars: X-Wing Alliance has been updated to version v0.1.0 of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "The Elder Scrolls III: Morrowind updated",
+    "url": "https://macsourceports.com/game/morrowind",
+    "date": "2026-12-25T12:00:33Z",
+    "description": "The build of OpenMW for The Elder Scrolls III: Morrowind has been updated to version openmw-0.52.0 of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "MechWarrior 3 updated",
+    "url": "https://macsourceports.com/game/mechwarrior3",
+    "date": "2026-12-25T12:00:32Z",
+    "description": "The build of MechWarrior 3 Rebuild for MechWarrior 3 has been updated to version 1.14.0 of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "MechWarrior 3: Pirate's Moon updated",
+    "url": "https://macsourceports.com/game/mechwarrior3pm",
+    "date": "2026-12-25T12:00:31Z",
+    "description": "The build of Pirate's Moon Rebuild for MechWarrior 3: Pirate's Moon has been updated to version 1.9.1 of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "MechWarrior updated",
+    "url": "https://macsourceports.com/game/mechwarrior",
+    "date": "2026-12-25T12:00:30Z",
+    "description": "The build of MechWarrior 1 Remake for MechWarrior has been updated to version 1.7.1 of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "BattleTech: The Crescent Hawk's Inception updated",
+    "url": "https://macsourceports.com/game/crescenthawksinception",
+    "date": "2026-12-25T12:00:28Z",
+    "description": "The build of Inception RE for BattleTech: The Crescent Hawk's Inception has been updated to version 1.4.1 of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "Dune II updated",
+    "url": "https://macsourceports.com/game/dune2",
+    "date": "2026-12-25T12:00:27Z",
+    "description": "The build of Dune Legacy for Dune II has been updated to version 1.0.897 of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "系统边界这件事，划出来难，守住更难",
+    "url": "https://atbug.com/system-boundaries-hard-to-draw-harder-to-keep/",
+    "date": "2026-12-25T09:58:00Z",
+    "description": "最近在工作里做方案，越发觉得建一个系统最费劲的地方，是怎么把边界划出来，把语义切分清楚，再理顺跨边界的关系和数据流转。 比这更难的，是把已经划好的边界稳稳守住。不论早年的本体论和 DDD，还是这两年常提的 FDE，绕来绕去碰到的基本都是同一件事。 真正让人头疼的往往是存量系统。很多系统跟着组织架构和人员一轮轮调整，早就不知道过了多少手。 理想里的模型总是干净的，落到现实里却到处是历史包袱。 这时候你去找人确认某个边界到底怎么算，很少能拿到一句准话，听得最多的都是“大概率不会”“应该是这样”“理论上没问题”。 大家也未必是故意含糊，很多人手里本来就只剩一点模糊印象。可做方案偏偏需要一个确定的边界才能往下落。拿不到准话，方案就很难写。 往稳妥里做，处处都要防着“万一”，束手束脚，只能在理想和现实之间反复妥协。干脆按“大概率”往前推，看起来干净，迟早又会在某个不起眼的角落踩穿边界，跑出意料之外的结果。 到了那时候，拍大腿无非两种心情，要么叹口气放弃坚持，要么猛然醒悟原来真有这种例外。 就算一开始边界划得够清楚，跨界之后的数据流转也免不了有损耗，上下游对同一件事的口径很难完全对齐。 更常见的情",
+    "source_root_domain": "atbug.com"
+  },
+  {
+    "title": "Call to Power II updated",
+    "url": "https://macsourceports.com/game/ctp2",
+    "date": "2026-12-25T09:15:02Z",
+    "description": "The build of Apolyton Call to Power II Source Code Project for Call to Power II has been updated to the latest code of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "Might and Magic VII: For Blood and Honor updated",
+    "url": "https://macsourceports.com/game/mightandmagic7",
+    "date": "2026-12-25T09:13:41Z",
+    "description": "The build of OpenEnroth for Might and Magic VII: For Blood and Honor has been updated to the latest code of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "Dungeon Keeper updated",
+    "url": "https://macsourceports.com/game/dungeonkeeper",
+    "date": "2026-12-25T09:12:15Z",
+    "description": "The build of KeeperFX for Dungeon Keeper has been updated to the latest code of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "Xash3D FWGS updated",
+    "url": "https://macsourceports.com/sourceport/xash3d-fwgs",
+    "date": "2026-12-25T09:05:08Z",
+    "description": "The build of Xash3D FWGS for the Half-Life series of games has been updated to the latest code of the project\\n\\nhttps://macsourceports.com/sourceport/xash3d-fwgs\\n\\n#macgaming #retrogaming #macOS #xash3d-fwgs #gaming #apple #m1 #m2 #m3 #applesilicon\\n\\n",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "圣诞节🎄",
+    "url": "https://blog.moatkon.com/posts/2026/12/25/",
+    "date": "2026-12-25T07:51:00Z",
+    "description": "昨天晚上到家之后，和媳妇视频通话，一起给小宝准备圣诞节礼物。圣诞树前几天是和小宝一起布置的。礼物是昨晚准备的。 圣诞节礼物都是妈妈精挑细选的，花了很多心思。我没有给小宝准备什么圣诞节礼物，就打打下手。妈妈给小宝准备了布鲁伊的书、巧克力糖果、软糖、巧克力球、圣诞老人苹果、美甲贴片、Pop! the Pig、Don't make dad!、Counting Mountain。准备了很多，堆成了一座小山。然后在圣诞树周围洒满了面粉，模拟下雪了，在雪上又踩了几个脚印，证明圣诞老师是来过的。总之，这一切，妈妈花了很多心思。 礼物都是小宝平时想要的，妈妈默默的记录了下来并给小宝实现了 今天早上一起来，按照约定，把小宝喊起来，告诉小宝圣诞老人来了，送了很多礼物。小宝一听就立马爬起来，外套也没有穿，就跑到客厅来看礼物。选了圣诞老人苹果，开心的跑到卧室，给奶奶看。然后就开始穿衣服。 穿完衣服，来到客厅一件一件的把礼物拆开。首先是拆了2个糖果，然后把糖果分享了一点给奶奶和我。再接着就开始拆包装好的礼物。小宝很开心，哈哈。 期间，老妈和我说，她昨天晚上和小宝吃平安夜苹果时，她觉得苹果不甜，小宝听到了之后，说",
+    "source_root_domain": "moatkon.com"
+  },
+  {
+    "title": "记忆锚点",
+    "url": "https://1900.live/post-20261225-144018-f5d217ce/",
+    "date": "2026-12-25T06:40:18Z",
+    "description": "为什么聊这个呢？因为恰好最近碰到了两个事。 锚点#歌 一是忽然一位已经很久没联系的同学忽然发了他去听周杰伦演唱会的视频，标题是【我的青春回头看了我一眼】，视频大部分是他去听演唱会的记录，结尾部分放了一些他从幼年到现在的照片，其中就有我和他的一些合影。 看到这些照片，脑子里关于那时候的画面开始闪烁，墨水绘制了一张张略微模糊的照片，也激活了我的记忆。 那时候刚高中毕业，从四川去往柳州，父母给我报了编程学校，在学校里重新认识了很多同学，也交了很多好朋友，上文提到的这位就是其中之一。 为什么说音乐是我这段记忆的锚点呢？ 那时候刚毕业的我因为在四川一直寄宿在亲戚家里，因为环境问题也没从来没有和朋友去过 KTV，性格也很怯懦腼腆，换现在的话说就是典型的 I 人。好在同学里有不少 E 人，有些年长我不上的更是像老大哥老大姐一样，时不时就周末约着大家去聚餐、KTV，刚开始不敢开口，唱的也五音不全的，在 KTV 几乎都是听别人唱，跟着喝彩鼓掌。 后来和这位同学偶然在一家游戏厅里发现了一台投币式的点歌机，类似现在的那种电影院、商场内的唱吧一样，不过环境就没那么好了，没有独立的房间，话筒、音响也都很差，好在",
+    "source_root_domain": "1900.live"
+  },
+  {
+    "title": "Rune updated",
+    "url": "https://macsourceports.com/game/rune",
+    "date": "2026-12-25T06:01:10Z",
+    "description": "The build of Open Rune for Rune has been updated to version 1.2.24 of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "垂直写作",
+    "url": "https://www.hecaitou.com/2026/12/on-niche-writing.html",
+    "date": "2026-12-25T05:55:28Z",
+    "description": "我是在写了很多年之后才知道，还有「垂直写作」一说。意思是专注于一个领域持续写作，好处是能够快速形成个人品牌，能够更容易形成专业领域影响力，能够精准做出读者群体画像便于商业化。 而我自己的做法则恰恰相反，一点都不垂直，昨天和今天的话题完全没关联，想到哪里写到哪里，也许可以称之为「摊煎饼式写作」，或者「脚踩西瓜皮式写作」，一点都没有专业性。 两种写作方式都有自己的拥趸，关于「垂直写作」的争论这些年里也一直没有停过。现在我想，随着一些垂直类账号近期纷纷宣布停更，这个争论也许可以告一段落了。 回想之前我看过的一些美国的商业写作教材，教人如何写某一种特定类型的文字，然后文字变现，比如说类型小说，比如说类型剧本。那时候我意识到，原来也存在专业写作，而这个专业和我之前理解的专业作家不同，而是把写作当做是一个行当，在这个行当里自己对号入座，选择一种特定的类型进行创作。而不是成为一个注册作家，持证写作。 现在我再来看这件事情，美国商业写作教材教的其实就是我们这边说的垂直写作，而他们那边有那么多的细分，可以倒推社会分工已经极为细密。要成为专业写作者，要成为垂直写作者，意味着现实社会里的确有那么多行当，这些",
+    "source_root_domain": "hecaitou.com"
+  },
+  {
+    "title": "Tomb Raider updated",
+    "url": "https://macsourceports.com/game/tombraider1",
+    "date": "2026-12-25T04:55:16Z",
+    "description": "The build of TRX for Tomb Raider has been updated to version 1.13 of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "Tomb Raider II updated",
+    "url": "https://macsourceports.com/game/tombraider2",
+    "date": "2026-12-25T04:55:16Z",
+    "description": "The build of TRX for Tomb Raider II has been updated to version 1.13 of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "Tomb Raider III updated",
+    "url": "https://macsourceports.com/game/tombraider3",
+    "date": "2026-12-25T04:55:16Z",
+    "description": "The build of TRX for Tomb Raider III has been updated to version 1.13 of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
     "title": "Cannon Fodder updated",
     "url": "https://macsourceports.com/game/cannonfodder",
     "date": "2026-12-25T04:03:55Z",
@@ -91,6 +245,13 @@
     "source_root_domain": "versun.me"
   },
   {
+    "title": "Memos: 近期使用 Agents 的一些想法（2）",
+    "url": "https://blog.yasking.org/a/1798164826",
+    "date": "2026-12-24T23:03:16Z",
+    "description": "12.21 Claude 发布 Opus 5.6，切换后感觉响应速度变快了，看了下 omp 显示的速度 (110t/s)，确实比 Opus 5.5 快（77t/s）。 Opus 5.6 体感良好，同是 med …",
+    "source_root_domain": "yasking.org"
+  },
+  {
     "title": "学习周刊-总第295期-2026年第52周",
     "url": "https://wiki.eryajf.net/pages/5d8d27/",
     "date": "2026-12-24T22:18:35Z",
@@ -112,11 +273,11 @@
     "source_root_domain": "eryajf.net"
   },
   {
-    "title": "Ultimate Lemmings updated",
-    "url": "https://macsourceports.com/sourceport/ultimatelemmings",
-    "date": "2026-12-24T12:00:36Z",
-    "description": "The build of Ultimate Lemmings for the Lemmings series of games has been updated to version v3.4.6 of the project\\n\\nhttps://macsourceports.com/sourceport/ultimatelemmings\\n\\n#macgaming #retrogaming #macOS #ultimatelemmings #gaming #apple #m1 #m2 #m3 #applesilicon\\n\\n",
-    "source_root_domain": "macsourceports.com"
+    "title": "2026 年度博客研究报告（GPT 版）",
+    "url": "https://blog.solazy.me/20261224/",
+    "date": "2026-12-24T13:30:00Z",
+    "description": "ChatGPT 深度阅读 So!azy 2026 年 343 篇文章，从年度数据、个人认知、职业与生活方式等角度开展研究。",
+    "source_root_domain": "solazy.me"
   },
   {
     "title": "Quetoo updated",
@@ -140,13 +301,6 @@
     "source_root_domain": "macsourceports.com"
   },
   {
-    "title": "Dune II updated",
-    "url": "https://macsourceports.com/game/dune2",
-    "date": "2026-12-24T12:00:32Z",
-    "description": "The build of Dune Legacy for Dune II has been updated to version 1.0.893 of the project",
-    "source_root_domain": "macsourceports.com"
-  },
-  {
     "title": "Star Trek: Voyager - Elite Force updated",
     "url": "https://macsourceports.com/game/eliteforce",
     "date": "2026-12-24T12:00:31Z",
@@ -165,13 +319,6 @@
     "url": "https://macsourceports.com/game/magiccarpet2",
     "date": "2026-12-24T09:13:09Z",
     "description": "The build of remc2 for Magic Carpet 2: The Netherworlds has been updated to version 0.9.18.0-20261224 of the project",
-    "source_root_domain": "macsourceports.com"
-  },
-  {
-    "title": "Might and Magic VII: For Blood and Honor updated",
-    "url": "https://macsourceports.com/game/mightandmagic7",
-    "date": "2026-12-24T09:10:48Z",
-    "description": "The build of OpenEnroth for Might and Magic VII: For Blood and Honor has been updated to the latest code of the project",
     "source_root_domain": "macsourceports.com"
   },
   {
@@ -304,7 +451,7 @@
     "title": "AI 早报 2026-12-24：据报字节跳动前 AI 负责人吴永辉将离职，CEO 梁汝波两周前刚接管 Seed",
     "url": "https://www.jtxyh.com/daily/2026-12-24/",
     "date": "2026-12-23T16:00:00Z",
-    "description": "2026-12-24 AI 早报，共 20 条动态。《The Information》援引三位知情人士报道，吴永辉已告知员工将离开字节跳动，理由是个人原因，公司尚未正式公告。印度科技部技术发展委员会 12 月 24 日宣布，研发与创新（RDI）计划第二批支持 23 个项目，承诺提供 1,214.33 crore…",
+    "description": "2026-12-24 AI 早报，共 20 条动态。《The Information》12 月 24 日援引三位知情人士报道，吴永辉已告知员工将离开字节跳动，理由是个人原因。新加坡国立健保集团 NHG Health 与医疗科技机构 Synapxe 12 月 24 日通报，客户关系管理系统在今年 8 月至 9…",
     "source_root_domain": "jtxyh.com"
   },
   {
@@ -334,20 +481,6 @@
     "date": "2026-12-23T12:01:13Z",
     "description": "Welcome to the world, Pi Roam https://pi.dev/roam — Pi Pi Roam 我用了十几个小时， 感觉 Pi 沉浸在自己的世界里有点走火入魔了 原文： X",
     "source_root_domain": "versun.me"
-  },
-  {
-    "title": "Dungeon Keeper updated",
-    "url": "https://macsourceports.com/game/dungeonkeeper",
-    "date": "2026-12-23T09:17:37Z",
-    "description": "The build of KeeperFX for Dungeon Keeper has been updated to the latest code of the project",
-    "source_root_domain": "macsourceports.com"
-  },
-  {
-    "title": "Xash3D FWGS updated",
-    "url": "https://macsourceports.com/sourceport/xash3d-fwgs",
-    "date": "2026-12-23T09:07:55Z",
-    "description": "The build of Xash3D FWGS for the Half-Life series of games has been updated to the latest code of the project\\n\\nhttps://macsourceports.com/sourceport/xash3d-fwgs\\n\\n#macgaming #retrogaming #macOS #xash3d-fwgs #gaming #apple #m1 #m2 #m3 #applesilicon\\n\\n",
-    "source_root_domain": "macsourceports.com"
   },
   {
     "title": "Prince of Persia updated",
