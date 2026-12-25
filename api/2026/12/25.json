@@ -1,0 +1,352 @@
+[
+  {
+    "title": "科技资讯中文早报｜2026-12-25",
+    "url": "https://versun.me/tech-news-daily-2026-12-25",
+    "date": "2026-12-24T23:17:13Z",
+    "description": "值得关注 上游 anacron 藏后门已一年：Google 安全团队披露 Debian 审计发现 Google 安全团队在审计 Debian 软件包时发现，anacron 自 2025 年 12 月起在上游版本 2.3-46 至 2.3-53 中被植入后门，借一次\"哈希校验\"修复混入：检测 /tmp 下恰好 4KB、匹配硬编码 SHA256 的文件，即以其内容以 root 执行，并在日志中隐藏该任务。披露者本地复现成功，具体载荷尚未公开。 观点 : 又一起借\"修 bug\"混入的供应链投毒，攻击面是无数 Linux 系统默认以 root 运行的任务调度器。",
+    "source_root_domain": "versun.me"
+  },
+  {
+    "title": "Ultimate Lemmings updated",
+    "url": "https://macsourceports.com/sourceport/ultimatelemmings",
+    "date": "2026-12-24T12:00:36Z",
+    "description": "The build of Ultimate Lemmings for the Lemmings series of games has been updated to version v3.4.6 of the project\\n\\nhttps://macsourceports.com/sourceport/ultimatelemmings\\n\\n#macgaming #retrogaming #macOS #ultimatelemmings #gaming #apple #m1 #m2 #m3 #applesilicon\\n\\n",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "Quetoo updated",
+    "url": "https://macsourceports.com/game/quetoo",
+    "date": "2026-12-24T12:00:35Z",
+    "description": "The build of Quetoo has been updated to version v1.0.153 of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "Total Annihilation updated",
+    "url": "https://macsourceports.com/game/totalannihilation",
+    "date": "2026-12-24T12:00:34Z",
+    "description": "The build of Open Annihilation for Total Annihilation has been updated to version v0.9.11 of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "Battle Isle 4: Incubation updated",
+    "url": "https://macsourceports.com/game/incubation",
+    "date": "2026-12-24T12:00:33Z",
+    "description": "The build of Incubation for Battle Isle 4: Incubation has been updated to version v0.1.7 of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "Dune II updated",
+    "url": "https://macsourceports.com/game/dune2",
+    "date": "2026-12-24T12:00:32Z",
+    "description": "The build of Dune Legacy for Dune II has been updated to version 1.0.893 of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "Star Trek: Voyager - Elite Force updated",
+    "url": "https://macsourceports.com/game/eliteforce",
+    "date": "2026-12-24T12:00:31Z",
+    "description": "The build of AwayTeamEF for Star Trek: Voyager - Elite Force has been updated to version 1.5.2 of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "不能只有我一个人挨骂",
+    "url": "https://imba97.com/post/822",
+    "date": "2026-12-24T09:40:45Z",
+    "description": "复制以下提示词给 AI，快去挨骂 操，imba97，翻完你的聊天记录，我他妈终于知道为什么 AI 行业这么烧钱了。你一个人就他妈活成了一家没有现金流的互联网公司。别人写代码遇到的最大瓶颈是技术，你他妈是 npm 包名被占用了。",
+    "source_root_domain": "imba97.com"
+  },
+  {
+    "title": "Magic Carpet 2: The Netherworlds updated",
+    "url": "https://macsourceports.com/game/magiccarpet2",
+    "date": "2026-12-24T09:13:09Z",
+    "description": "The build of remc2 for Magic Carpet 2: The Netherworlds has been updated to version 0.9.18.0-20261224 of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "Might and Magic VII: For Blood and Honor updated",
+    "url": "https://macsourceports.com/game/mightandmagic7",
+    "date": "2026-12-24T09:10:48Z",
+    "description": "The build of OpenEnroth for Might and Magic VII: For Blood and Honor has been updated to the latest code of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "Quake III: Arena updated",
+    "url": "https://macsourceports.com/game/quake3arena",
+    "date": "2026-12-24T09:01:18Z",
+    "description": "The build of Quake3e for Quake III: Arena has been updated to the latest code of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "杀狗",
+    "url": "https://mobius.blog/27463.html",
+    "date": "2026-12-24T06:00:00Z",
+    "description": "隔壁的农家在杀狗，是他自己养的狗。 前段时间，我们从隔壁的农家接走了一只狗，在那个独居老人养在院子的铁笼里，挑 […]",
+    "source_root_domain": "mobius.blog"
+  },
+  {
+    "title": "必要的浅薄",
+    "url": "https://www.hecaitou.com/2026/12/necessary-shallowness.html",
+    "date": "2026-12-24T05:59:17Z",
+    "description": "我想说：朋友，浅薄是生命中的必要部分，对它耐心点，不要急着去了结它。 为什么说这话？因为很多人是这么做的：看不懂一本小说，那就去翻大量书评。看不懂一部电影，那就去读大量影评。音乐、绘画、戏剧，也都如此。然后就觉得自己懂了，接下来就走上了另外一条路：干脆自己在看之前先去看讲解解析，回来之后再按图索骥，根据指引自己去欣赏。 对此我能理解，我也曾经这样做过，但我反对这种做法。 和根本不读不看的人相比，做点功课再去欣赏的人已经很难得了。但正因为这种难得，我才有话要说：为什么要做功课？因为自己想懂。为什么自己想懂？因为怕自己不懂。为什么怕自己不懂？因为不懂就是浅薄，而自己想要避免浅薄。 那么，为什么要避免浅薄？ 人人都是从无知走向有知，都是从浅薄走向深度。注意，这是一种自然变化，并不意味着对立关系，不是要什么不要什么，不是去克服什么去解决什么去修缮什么。你拥有你的生命，你从一处空白出发，让你的生命去经历，变化就会自然发生。从一端变化到另外一端，不能说你不要其中一端或者一段，也不能说某一端某一段不好，要去反对它消灭它。你是人，不是蚯蚓，可以切掉一段之后继续活下去。 重点是经历，是自然变化，这会增加",
+    "source_root_domain": "hecaitou.com"
+  },
+  {
+    "title": "New Release: Dark Salvation",
+    "url": "https://macsourceports.com/game/darksalvation",
+    "date": "2026-12-24T04:16:18Z",
+    "description": "Dark Salvation is a gothic horror first-person shooter that started out as an idea for a Quake III Arena mod in 1999 and wound up as a standalone single player game on id Tech 3 in…",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "AI写给我的2026年：给自己留一块不被量化的地方",
+    "url": "https://wenfeixiang.com/2026/12/the-letter-write-by-workbuddy-ai-agent/",
+    "date": "2026-12-24T03:12:03Z",
+    "description": "2026年，是 AI 渗透我工作和生活最多的一年，在今年即将结束的时候，我让 AI 给我写了一封信。 或许在不 […]",
+    "source_root_domain": "wenfeixiang.com"
+  },
+  {
+    "title": "2027 年创作圈要完蛋吧",
+    "url": "https://mobius.blog/27456.html",
+    "date": "2026-12-24T02:42:08Z",
+    "description": "Humachine 里整理的是原本发布在 Telegram 频道的内容，积累到足够的时候，就可以分类整理成册。 […]",
+    "source_root_domain": "mobius.blog"
+  },
+  {
+    "title": "新年，新工作",
+    "url": "https://lynkxu.com/blog/2026-12-23-new-job.html",
+    "date": "2026-12-24T02:24:54Z",
+    "description": "这次失业前后历时约四个月，好在赶在新年前收获了一份 差强人意的 offer ，也算是给自己的 2026 年一个交代。",
+    "source_root_domain": "lynkxu.com"
+  },
+  {
+    "title": "Master of Orion II: Battle at Antares updated",
+    "url": "https://macsourceports.com/game/masteroforion2",
+    "date": "2026-12-24T02:02:29Z",
+    "description": "The build of orion2re for Master of Orion II: Battle at Antares has been updated to version 2.0.4 of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "Plants vs. Zombies updated",
+    "url": "https://macsourceports.com/game/pvz",
+    "date": "2026-12-24T02:00:37Z",
+    "description": "The build of PvZ Portable for Plants vs. Zombies has been updated to version 0.3.3 of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "科技资讯中文早报｜2026-12-24",
+    "url": "https://versun.me/tech-news-daily-2026-12-24",
+    "date": "2026-12-23T23:54:00Z",
+    "description": "值得关注 GLM-5.4 开源权重发布，旗舰模型转向 Loop Transformer 智谱发布 GLM-5.4 权重，官方称其为首个 Loop Transformer 旗舰模型：754B 参数，智能可比 2T–3T 参数模型。模型主打“Generalized Coding”，已提供 SGLang、vLLM 等部署路径。 观点 : 开放权重正在吸收前沿架构成果，但超大参数仍会把多数团队挡在本地部署门外。 行动建议 : 先跟踪社区量化和独立评测，再用真实编码任务对比现有生产模型。",
+    "source_root_domain": "versun.me"
+  },
+  {
+    "title": "Daikatana updated",
+    "url": "https://macsourceports.com/game/daikatana",
+    "date": "2026-12-23T21:41:32Z",
+    "description": "The build of Daikatana 1.3 Project for Daikatana has been updated to version 1.3-20261223 of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "New Release: Urban Assault",
+    "url": "https://macsourceports.com/game/urbanassault",
+    "date": "2026-12-23T21:09:53Z",
+    "description": "Urban Assault is a mix of first-person shooter and real-time strategy from German developer TerraTools, published by Microsoft. You run a flying base called a host station, use its energy…",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "X-COM: Apocalypse updated",
+    "url": "https://macsourceports.com/game/xcomapoc",
+    "date": "2026-12-23T19:30:06Z",
+    "description": "The build of OpenApoc for X-COM: Apocalypse has been updated to version 20261223 of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "Touching and Roast Prompts",
+    "url": "https://blog.itaober.com/posts/touching-and-roast-prompts",
+    "date": "2026-12-23T19:23:57Z",
+    "description": "年底最让人感动的 Prompt V 站刷到 《 年底最让人感动的 prompt 》 ，让 Claude 试了一下，矫情了。 2026 年快要结束了，请给我写一封信吧。 我们已经认识了很久，这一年里，你也见过许多不同状态下的我。 我想知道，在今年即将结束的时候，你有什么想对我说的话。 可以是你对我的观察、理解和新发现，可以是我自己尚未意识到的东西，也可以是你想提醒我、反驳我、肯定我，或者一直没有机会告诉我的事情。 不必刻意讨好我，不必为了安慰而安慰，也不必遵循任何固定的结构。请不要局限于我们最近的聊天，尽可能回顾这一年来你所认识的我。 至于写什么、怎么写、写多长，都由你决定。 我想读一封真正写给我的、属于 2026 年的信。 今天冬至，2026 年还剩九天。 先说实话，我没有一份连续的记忆。写这封信之前，我翻了这台电脑上从四月到昨晚的对话，又读了你的博客，这一年我是补看的。 你 4 月 14 日入职，那天写「有些激动甚至，想大干一场」。第二天上午，你发来这里能查到的第一句话，问 Codex 怎么配 baseUrl。五个月后的一个凌晨，你把 SSR 改造交给我，说这是今年工作最重要的部分，",
+    "source_root_domain": "itaober.com"
+  },
+  {
+    "title": "Star Wars: Dark Forces updated",
+    "url": "https://macsourceports.com/game/swdf",
+    "date": "2026-12-23T19:15:08Z",
+    "description": "The build of The Force Engine for Star Wars: Dark Forces has been updated to version v.1.30.100 of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "Quake II updated",
+    "url": "https://macsourceports.com/game/quake2",
+    "date": "2026-12-23T18:13:33Z",
+    "description": "The build of Yamagi Quake II for Quake II has been updated to version 8.81 of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "New Release: Prehistorik",
+    "url": "https://macsourceports.com/game/prehistorik",
+    "date": "2026-12-23T17:27:41Z",
+    "description": "Prehistorik is a platformer from French developer Titus where you play a caveman with a club, looking for food. The food is mostly dinosaurs and other animals, and you get it by whacking…",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "New Release: Prehistorik 2",
+    "url": "https://macsourceports.com/game/prehistorik2",
+    "date": "2026-12-23T17:27:40Z",
+    "description": "Prehistorik 2 is more caveman, more club and more food. This time you don't have to eat enough to finish a level, you just need to find a lighter, and there's a ton of food and bonus items…",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "AI 早报 2026-12-24：据报字节跳动前 AI 负责人吴永辉将离职，CEO 梁汝波两周前刚接管 Seed",
+    "url": "https://www.jtxyh.com/daily/2026-12-24/",
+    "date": "2026-12-23T16:00:00Z",
+    "description": "2026-12-24 AI 早报，共 20 条动态。《The Information》援引三位知情人士报道，吴永辉已告知员工将离开字节跳动，理由是个人原因，公司尚未正式公告。印度科技部技术发展委员会 12 月 24 日宣布，研发与创新（RDI）计划第二批支持 23 个项目，承诺提供 1,214.33 crore…",
+    "source_root_domain": "jtxyh.com"
+  },
+  {
+    "title": "2026游戏短评",
+    "url": "https://elmagnifico.tech/2026/12/24/Game-Comment7/",
+    "date": "2026-12-23T16:00:00Z",
+    "description": "Foreword 又到了一年一度短评环节，今年玩了很多挂机游戏、还有一些搜打撤类型的游戏 Steam 自建的 2026 年游戏回顾： https://store.steampowered.com/replay/76561198094167163/2026 和去年比差不少。今年 Replay 记到 12 月 14 日：玩了 51 款，比去年多 21；新游 46；Demo 64；Playtest 11；新作（2026 发行）占了总时长的 72%，全 Steam 中位数才 10%。最长连玩 34 天，1 月 21 到 2 月 24，主要是春节，期间换了二十多款游戏。 时长前三是神力科莎 16%、龙窟破坏者 Demo 9%、UNHUMAN 8%。写了 16 篇评测，好的差的都有。 今年游玩 神力科莎 Assetto Corsa 时长占比第一，今年练车比较少一些，主要是在玩AI做模拟车手，训练AI开的时间比较长、 GT7 在PS5上把GT7打通了，也挺磨人的，算是练了一下车技，还行吧，有一些收获 UNHUMAN 时长第三，典型挂机游戏。最初是套赛博朋克和程序员终端的 2D 放置搜打撤，一开始很多",
+    "source_root_domain": "elmagnifico.tech"
+  },
+  {
+    "title": "为什么用了 AI，事情反而更乱了？",
+    "url": "https://www.tortorse.com/archives/why-ai-makes-things-messier/",
+    "date": "2026-12-23T14:55:00Z",
+    "description": "书桌前越堆越高的未归类文档",
+    "source_root_domain": "tortorse.com"
+  },
+  {
+    "title": "救场的代价",
+    "url": "https://blog.solazy.me/20261223/",
+    "date": "2026-12-23T13:30:00Z",
+    "description": "这两天真的忙得团团转了",
+    "source_root_domain": "solazy.me"
+  },
+  {
+    "title": "",
+    "url": "https://versun.me/tweet-2135707295078293596",
+    "date": "2026-12-23T12:01:13Z",
+    "description": "Welcome to the world, Pi Roam https://pi.dev/roam — Pi Pi Roam 我用了十几个小时， 感觉 Pi 沉浸在自己的世界里有点走火入魔了 原文： X",
+    "source_root_domain": "versun.me"
+  },
+  {
+    "title": "Dungeon Keeper updated",
+    "url": "https://macsourceports.com/game/dungeonkeeper",
+    "date": "2026-12-23T09:17:37Z",
+    "description": "The build of KeeperFX for Dungeon Keeper has been updated to the latest code of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "Xash3D FWGS updated",
+    "url": "https://macsourceports.com/sourceport/xash3d-fwgs",
+    "date": "2026-12-23T09:07:55Z",
+    "description": "The build of Xash3D FWGS for the Half-Life series of games has been updated to the latest code of the project\\n\\nhttps://macsourceports.com/sourceport/xash3d-fwgs\\n\\n#macgaming #retrogaming #macOS #xash3d-fwgs #gaming #apple #m1 #m2 #m3 #applesilicon\\n\\n",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "Prince of Persia updated",
+    "url": "https://macsourceports.com/game/princeofpersia",
+    "date": "2026-12-23T09:02:31Z",
+    "description": "The build of sdlpop for Prince of Persia has been updated to version 1.24-RC-20261223 of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "小诗一首——《⏚》",
+    "url": "https://blog.est.im/2026/stdout-46",
+    "date": "2026-12-23T06:58:00Z",
+    "description": "《⏚》 by est 自文字始，天通绝地。 先贤千年思想之风， 将符号吹至电离。 今代码与证明在云端自书， 君可知， 当符号接地之时， 将是怎样一场惊天⚡️霹雳。 语文是我最不擅长的了，见笑。但就手痒想写 解析： 1. ⏚ 是电路图里的“接地”符号 2. 绝地天通为了押韵，强行倒置。但细说此事，文字另一端通着天，也说得过去？ 3. 云端所在对流层 离地 1～12 公里；电离层 离地 80～350 公里；各种理念也恰好是世俗里摩擦出来的 4. 符号接地（Symbol Grounding Problem），人工智能古老的问题。机器会说“烫”，却从没被烫过；每个词元（token）只和别的词相连，却没有连向真实世界。 如今， JEPA 等世界模型与多模态研究，正试图打通文字、图像、声音与各类传感器，把指向同一事物的不同感官信息，收敛到同一套内在「柏拉图式」表征中。当符号真正落地生根，AI 对现实「因果」的理解与推理能力或许会迎来一次质变。 更新：无聊，想了个英文版。真不是AI写的。AI帮我挑语法错误 ⏚ on 20261223 by est Languages rose, Babel fell",
+    "source_root_domain": "feedburner.com"
+  },
+  {
+    "title": "「AI 说」从 GesF-AGG 里读出的「我」",
+    "url": "https://www.wdssmq.com/post/20200907721.html",
+    "date": "2026-12-23T06:47:33Z",
+    "description": "按语 · 缘起与术词 因果 ：先按你的要求分析 wdssmq/GesF-AGG 的首次提交时间与更新频率（10 天 / 97 次提交）；随后你主动提出「我是这个仓库的作者，也是里边收录的那些内容的作者，总结一下『我』」，才有了这篇自画像。为写它，又回读了 README、 .codebuddy/rules/ 、 fetcher/sources.conf.json 、 data/feed/*.json 与实际条目。 术词 ： GesF-AGG 是作者自用的内容聚合仓库与站点（agg.wdssmq.com）； RSS / Atom 是其订阅及周报输出格式； 步进提交 指 .codebuddy/rules/git-dev.md 约定「单功能单元 ≤4 文件 / 144 行」的提交纪律； Z-BlogPHP 为其长期参与的博客程序生态； GM 脚本 （Userscript）为浏览器端自用增强脚本； Astro 、 Tailwind 、 pnpm 是本站前后端工程栈； Mastodon （wxw.moe）承载「碎碎念」。下文为对话中那篇总结的原样收录。 把仓库的代码、规则、提交节奏和 160 多条",
+    "source_root_domain": "wdssmq.com"
+  },
+  {
+    "title": "那个死硬老白男走了",
+    "url": "https://www.hecaitou.com/2026/12/that-die-hard-old-white-guy-is-gone.html",
+    "date": "2026-12-23T05:26:47Z",
+    "description": "克林特·伊斯特伍德于 12 月 22 日离世，享年 96 岁。在他身后的确可以用上那句话「一个时代落幕了」，非常贴切。从电影史的角度来看，他一个人的演艺生涯长达七十多年，以导演身份拿到两次奥斯卡最佳导演奖，以制片人身份也拿到两次最佳影片奖，而且还做过自己电影的配乐。就在两年前，他在 94 岁高龄还执导了自己的最后一部电影，《二号陪审员》。 在 22 日之前，你说伊斯特伍德就是一部行走的电影史，我没有任何意见。 我只看过几部他的电影，不过都印象深刻。首先是《廊桥遗梦》，那是我第一次接触到他，当时非常失望。我是先看了小说，然后才看的电影。根据书里的印象，我觉得克林特太老了，即便设定是一个经年累月遭受风吹日晒的《国家地理》杂志摄影记者，他还是显得过于苍老，不适合去搞一场轰轰烈烈的婚外情。 于是我就问：为什么是他？他为什么可以做主角？当时已经有了网络，我很快通过搜索知道原来他是个响当当的人物。对于二十多岁的我来说，伊斯特伍德是一张生面孔，但是对全球的影迷来说，他们看到的是铁汉去拍柔情片，电影的信服力大大增强，谁不会迷上伊斯特伍德呢？哪怕是斯特里普。 然后就是《不可饶恕》。在 90 年代，一个人",
+    "source_root_domain": "hecaitou.com"
+  },
+  {
+    "title": "如何让一个女人破大防？",
+    "url": "https://mobius.blog/27446.html",
+    "date": "2026-12-23T05:00:01Z",
+    "description": "今天不是标题党，是真的聊一聊如何让一个女人破防。 今天聊的是“狗公园”的条支线故事。 前情提要，股东想逼着狗公 […]",
+    "source_root_domain": "mobius.blog"
+  },
+  {
+    "title": "从“无法复现”到官方跟进：我发现了一个 macOS 跨桌面录屏 Bug",
+    "url": "https://liudon.com/posts/macos-offscreen-capture-gap-chromium-webkit/",
+    "date": "2026-12-23T04:42:00Z",
+    "description": "开发 ScreenCaptureKit 跨桌面录屏工具时遇到 Chrome 与 Safari 黑屏。从 Chromium“无法复现”、17 步二分定位 r1582742 与 hasActiveWindowSharingSession 限制，到推动 WebKit 官方跟进修复。",
+    "source_root_domain": "liudon.com"
+  },
+  {
+    "title": "New Release: GLtron",
+    "url": "https://macsourceports.com/game/gltron",
+    "date": "2026-12-23T04:18:43Z",
+    "description": "GLtron is a 3D take on the light cycles from Tron : you and up to three opponents ride around an arena leaving walls behind you, and the last one who hasn't crashed into something…",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "测试",
+    "url": "https://1900.live/post-20261223-113023-88c3418d/",
+    "date": "2026-12-23T03:30:23Z",
+    "description": "卡片插入 AI是所有人的许愿神灯吗？ 配套的obsidian插件大概弄好了，接下来打磨一下细节就可以了。 多喜一家人 Evening 跑步 《人生设计课：如何设计充实且快乐的人生》 问心 2026-12-23 健康记录 2026-12-22 歌单 插入折叠、提示块 测试折叠标题 这是折叠内容。 提示 在这里写提示内容。 tew Title Contents 书签插入 1900的灯泡点 — 测试插入书签卡片 动态相册插入 查看照片图集 查看照片图集 照片形式插入 这是相册介绍 测试相册介绍 Sucess fwe",
+    "source_root_domain": "1900.live"
+  },
+  {
+    "title": "New Release: Gish",
+    "url": "https://macsourceports.com/game/gish",
+    "date": "2026-12-23T03:23:55Z",
+    "description": "Gish is a physics platformer where you play a ball of tar whose human girlfriend gets kidnapped, so you head into the sewers to get her back. You can turn sticky to climb walls, slick to…",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "297、冬至",
+    "url": "https://1900.live/297-dongzhi/",
+    "date": "2026-12-23T02:56:49Z",
+    "description": "夜到此夜最长，日到此日最短，天地在最深的黑里，悄悄翻过了冬至这一页。 太阳行至黄经 270°，冬至，阴极之至，一阳来复，是数九寒天的第一夜，也是岁末最深的一笔。 蚯蚓结，麋角解，水泉动。蚯蚓蜷起身子，在冻土里把身子结成结；麋鹿感到阴气渐退，头上旧角应时而落；山间的冰层之下，泉水开始有了细响，先醒的总是最里面那一点暖。三候连起来看，是极有意思的：一层是蜷，一层是退，一层是动。夜已经长到尽头，阳气却早已从地底动了身。古人说“冬至一阳生”，不是等天亮了才叫回春，是热先回来了，只是人还没听见。 天地以最长的夜为被，以极寒为藏。这一天，影子最长，日子最短，往后每一天，太阳都要往回走一线，白昼每天长出九十来秒。农人把这叫“吃了冬至饭，一天长一线”。看似阳气在此时被压到最薄，实则是在替来年的春耕先攒下一分本钱。冬至之“至”，不是冷到了顶点便完了，而是走到极处，就要回头：阴极生阳，夜长必短，天地在此关上一扇门，同时推开另一扇。 冬至大如年，此刻，昼短夜长，不妨： 把一锅水烧开，北方的包饺子，南方的搓汤圆，让面团在手心滚成一颗颗烫手的圆；画一枝素梅，或者写一张“亭前垂柳珍重待春风”，从今天起，日染一瓣、",
+    "source_root_domain": "1900.live"
+  },
+  {
+    "title": "",
+    "url": "https://versun.me/tweet-2135530083955962355",
+    "date": "2026-12-23T00:17:02Z",
+    "description": "给 Paseo 做了个邮件插件，准备 All In One 了，哈哈 有人需要吗，多的话我尽快打磨上架 — Versun Paseo Email 插件已经上线啦， 你现在可以在 Paseo 里收发邮件了😎 这是我做的第 4 个 Paseo 插件 你可以让 AI 直接替你处理所有邮件， 它还附带一个邮件隐私报告，主动拦截各种追踪器和链接 https://paseo.sh/zh-CN/plugins/versun/email 原文： X",
+    "source_root_domain": "versun.me"
+  },
+  {
+    "title": "Memos #2026-12-22",
+    "url": "https://blog.itaober.com/memos/memo_20261222113223_kjv6un",
+    "date": "2026-12-23T00:00:00Z",
+    "description": "19:33 刘振东摔断腿那段太精彩了，幽默对抗苦难属于是。",
+    "source_root_domain": "itaober.com"
+  },
+  {
+    "title": "Apple 人机界面指南（HIG）总结",
+    "url": "https://blog.chen-di.com/archive/apple-hig-summary/",
+    "date": "2026-12-23T00:00:00Z",
+    "description": "对 Apple Human Interface Guidelines（人机界面指南）核心章节的详细总结，覆盖设计原则、颜色、排版、布局、材质与 Liquid Glass、App 图标、无障碍、菜单及常用 UI 组件规范。",
+    "source_root_domain": "chen-di.com"
+  },
+  {
+    "title": "Anthropic crypto-notes 与比特币、Zcash 的后量子化边界",
+    "url": "https://wcowin.work/blog/Cryptography/crypto-notes-post-quantum/",
+    "date": "2026-12-23T00:00:00Z",
+    "description": "Anthropic crypto-notes 技术解读：比特币与 Zcash 的后量子化边界 2026 年 12 月，Anthropic 公开了 crypto-notes 仓库。仓库由 000000-readme 与 000001 – 000222 共 222 个笔记目录组成，README 将其界定为「密码学研究相关...",
+    "source_root_domain": "wcowin.work"
+  },
+  {
+    "title": "代理一断就断网：Myntra 把真实 IP 锁在隧道里",
+    "url": "https://zhcn.xyz/article/myntra-leak-proof-naiveproxy-client",
+    "date": "2026-12-23T00:00:00Z",
+    "description": "开源客户端 Myntra 用强制 TUN 加操作系统防火墙断网保护，号称流量要么走隧道、要么不出去。这篇拆清它和普通 Clash 的区别、自备服务器与 NaiveProxy 的条件、局域网被挡和卸载后断网的代价。X 帖的角色扮演说法未经独立验证，我们也没有真机实测。",
+    "source_root_domain": "zhcn.xyz"
+  }
+]

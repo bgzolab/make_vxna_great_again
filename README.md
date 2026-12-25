@@ -27,6 +27,7 @@ Blocked domains are skipped during fetch and excluded from README and status out
 
 | Date | Title | Summary |
 | --- | --- | --- |
+| 2026-12-24 | [科技资讯中文早报｜2026-12-25](https://versun.me/tech-news-daily-2026-12-25) | 值得关注 上游 anacron 藏后门已一年：Google 安全团队披露 Debian 审计发现 Google 安全团队在审计 Debian 软件包时发现，anacron 自 2025 年 12 月起在上游版本 2.3-46 至 2.3-53 中被植入后门，借一次"哈希校验"修复混入：检测 /tmp… |
 | 2026-12-24 | [Ultimate Lemmings updated](https://macsourceports.com/sourceport/ultimatelemmings) | The build of Ultimate Lemmings for the Lemmings series of games has been updated to version v3.4.6 of the project\n\nhttps://macsourceports.com/source… |
 | 2026-12-24 | [Quetoo updated](https://macsourceports.com/game/quetoo) | The build of Quetoo has been updated to version v1.0.153 of the project |
 | 2026-12-24 | [Total Annihilation updated](https://macsourceports.com/game/totalannihilation) | The build of Open Annihilation for Total Annihilation has been updated to version v0.9.11 of the project |
@@ -224,29 +225,6 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-18 | [Memos #2026-12-17](https://blog.itaober.com/memos/memo_20261217115230_u43q2w) | 19:52 珍惜现在还能一起打游戏的朋友。 |
 | 2026-12-18 | [年终总结（2026）](https://blog.chen-di.com/archive/year-end-summary-2026/) | 2026 年的年终总结：从消费、运动、学习、播客和常用软件几个方面，回顾这一年的生活与状态。 |
 | 2026-12-18 | [2026年第50、51周](https://blog.sakoamc.com/posts/265051/) | 题记：二零二六年第五十、五十一周，匆匆逛了雨中的西湖，下周休假出发成都，又到了年底的欢乐时光。 |
-| 2026-12-17 | [科技资讯中文早报｜2026-12-18](https://versun.me/tech-news-daily-2026-12-18) | 值得关注 企业级 AI 进入零数据保留时代：Anthropic 与 Vercel 同日推出 ZDR 产品 |
-| 2026-12-17 | [Toots 448 2026 Nov.29 - Dec.5](https://z.arlmy.me/posts/MastodonArchives/2026/MastodonTootsArchives_20261205/) | 「躲着龙走。」 |
-| 2026-12-17 | [最近惦念 20261120](https://z.arlmy.me/posts/TILs/thoughts/20261120_Recently/) | 「反走进化论。」 |
-| 2026-12-17 | [AI 早报 2026-12-18：IREN 称德州四个项目共 3.2 吉瓦纳入电网接入研究](https://www.jtxyh.com/daily/2026-12-18/) | 2026-12-18 AI 早报，共 23 条动态。IREN 12 月 18 日表示，公用事业合作方已确认，公司在德州的四个项目被纳入电网运营商 ERCOT 的 Batch Zero 接入研究，并归为基础负荷，合计 3.2 吉瓦。Digi Power X 12 月 18 日宣布，已与一家未具名的算力… |
-| 2026-12-17 | [逆向UU远程的会员锁](https://elmagnifico.tech/2026/12/18/UU-Remote-Unlock/) | Foreword UU远程好好的也开始收费了，原来串流能用的帧率、码率都给限制了。网上一堆UU收费了，拿什么替代，我是懒得弄以前那一套Moon，虽然也能用，但是UU确实更方便一些，我随便换台机器，扫个码立马就能连了。 我家里两台机器，一台主控一台被控，P2P直连，又不需要你中转。帧率高一点，码率大一… |
-| 2026-12-17 | [影视作品的除名与连坐](https://blog.solazy.me/20261217/) | 今天聊聊日常很少涉及到的新闻 |
-| 2026-12-17 | [Ambermoon updated](https://macsourceports.com/game/ambermoon) | The build of Ambermoon.net for Ambermoon has been updated to version v1.17.1 of the project |
-| 2026-12-17 | [好好的你查他干什么玩意呢](https://mobius.blog/26793.html) | 跟一个人聊天，他对美国国会调查黄仁勋这件事非常恼火，因为调查得越深入，他在山顶接盘的英伟达就跌得越惨。 我反问 […] |
-| 2026-12-17 | [Cannon Fodder updated](https://macsourceports.com/game/cannonfodder) | The build of OpenFodder for Cannon Fodder has been updated to version 2.0.0-20261217 of the project |
-| 2026-12-17 | [Cannon Fodder 2 updated](https://macsourceports.com/game/cannonfodder2) | The build of OpenFodder for Cannon Fodder 2 has been updated to version 2.0.0-20261217 of the project |
-| 2026-12-17 | [AI Infra：从 Tenstorrent 看 AI 芯片架构的演进](https://luweiqing.com/gossip/AI-Infra-Tenstorrent-AI.html) | 过去十年，AI 芯片的技术竞争主要围绕算力展开。更先进的制程、更多的计算单元、更高的浮点运算能力，支撑了大模型训练规模的持续扩张。进入推理时代，衡量算力价值的标准正在发生变化。对于推理服务商而言... |
-| 2026-12-17 | [活动星系](https://physnya.top/astro-physics/lesson-12-active-galaxies/) | 星暴星系：在红外光度明显高于光学光度，内部有巨大恒星形成的爆发区. 极亮红外星系：红外波段释放大部分能量的星系. 活动星系核 (AGN)：中心区域有一个极小而极亮的核，有强的非热连续谱. 活动星系的数量约为正常星系总数的 1 % 1\% 1% . |
-| 2026-12-17 | [引力波天文学简介](https://physnya.top/compact-object/lesson-13-intro-gravitational-waves/) | 电磁波的辐射是： P = 2 3 q 2 ∣ v ⃗ ˙ ∣ 2 3 c 3 = 2 D ¨ 2 3 c 2 P = \frac{2}{3}\frac{q^2&#124;\dot{\vec{v}}&#124;^2}{3c^3}=\frac{2\ddot{D}^2}{3c^2} P = 3 2 ​ 3 c 3 q 2 ∣… |
-| 2026-12-17 | [Type Ia 和核塌缩型的偏振](https://physnya.top/posts/note-on-polarimetry-of-supernova/) | 注意 导师在组会做的一个小报告，权当备忘录 Why geometry? A new dimension. How to measure? Polometry. Ia 的两个问题是：我们不知道它是简并还是非简并的 (也就是伴星是不是也是白矮星)；也不知道激波的某些具体细节. 而核塌缩型超新星的爆炸也很… |
-| 2026-12-17 | [聊聊阿斯巴甜](https://www.evan.xin/5156/) | 很多无糖食品里都有阿斯巴甜，不少人听过它的争议，却不清楚到底是什么。 阿斯巴甜是一种低热量人工甜味剂，甜度大约 […] |
-| 2026-12-17 | [说王即王菲，是名王菲](https://www.hecaitou.com/2026/12/Merely Called Faye Wong.html) | 这两天一直在循环王菲的新专辑《是名王菲》。按照我的个人标准，这就是好专辑的证据---能循环下去而不会伸手点关闭。 我算是赶上了好时候。王菲出了新专辑（严格说是 EP，我知道了，不用纠正了），而且是免费放在流媒体上，我刚好又有免费送的会员。然后还在听王菲的人都开始气血衰微，不是以一群血气方刚的青少年为… |
-| 2026-12-17 | [homelab：磁盘空间和数据恢复](https://dsx2016.com/homelab-disk-space-and-data-recovery/) | 数据恢复 5t的移动硬盘花了45个小时扫描，终于扫描完毕 一共恢复了1t的视频，但是最核心的视频没有被恢复，还... homelab：磁盘空间和数据恢复 最先出现在 大师兄2016 。 |
-| 2026-12-17 | [New Release: Jump 'n Bump](https://macsourceports.com/game/jumpnbump) | Jump 'n Bump is a 1998 freeware DOS game where up to four bunnies hop around a level trying to land on each other's heads, which squishes the victim i… |
-| 2026-12-17 | [用价格行为百科全书读懂开盘到午盘：Brad Wolff 的二元决策与早盘剧本](https://blog.forecho.com/brad-wolff-open-to-midday-encyclopedia-guide.html) | 引言 看完了 Brooks Trading Course 频道里 Brad Wolff 的那场公开课—— Using Encyclopedia on the Open, Opening Range, and up to Midday ，感触挺深的。 我自己以前学 Al Brooks 价格行为学时，也… |
-| 2026-12-17 | [读完《如何掌握金钱的游戏》，我给自己写了一份财富操作手册](https://depp.wang/2026/wealth-day/) | 12 月 8 日，Noah 在 X 上发了一篇长文，叫《如何掌握金钱的游戏》。全文读下来大概要半个小时。我看的时候，发出来还不到十天，页面上的浏览量已经有三千多万了。我也把这篇文章翻译成了中文。 原文 · 中文译文 文章里的投资思路其实跟我以前听过的差不多，比如定期买费率低的指数基金、别借钱炒股。读… |
-| 2026-12-17 | [如何掌握金钱的游戏](https://depp.wang/2026/money-game/) | 这篇文章是我用 Antigravity Gemini 4 Neon(Low) 翻译的。原文是 Noah（@antibearthesis）在 X 上发表的 《How to Master the Game of Money》 。 一页纸，每年一天，用一生去复利。 很多人都有过这样的时刻：某个握着你薪水生… |
-| 2026-12-17 | [UZDoom updated](https://macsourceports.com/sourceport/uzdoom) | The build of UZDoom for the DOOM engine series of games has been updated to version 5.0.4 of the project\n\nhttps://macsourceports.com/sourceport/uzdo… |
-| 2026-12-17 | [把安卓手机变成 MCP 服务器：DroidPod 让 Muse 直接操控手机](https://zhcn.xyz/article/droidpod-android-mcp-server-guide) | 一个 APK，不用电脑、不用 root，把备用安卓手机变成远程 MCP 服务器，Muse 能读通知、开应用、点按输入。原理、装法和权限风险一次讲清。 |
 
 ## Vibe Coding
 
