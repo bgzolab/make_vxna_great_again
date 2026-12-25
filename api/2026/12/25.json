@@ -1,5 +1,33 @@
 [
   {
+    "title": "Command & Conquer: Generals updated",
+    "url": "https://macsourceports.com/game/cncgenerals",
+    "date": "2026-12-25T23:42:30Z",
+    "description": "The build of GeneralsX (for Command & Conquer: Generals) for Command & Conquer: Generals has been updated to version 1.5.2 of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "Command & Conquer: Generals - Zero Hour updated",
+    "url": "https://macsourceports.com/game/cncgeneralszh",
+    "date": "2026-12-25T23:42:29Z",
+    "description": "The build of GeneralsX (for Command & Conquer: Generals - Zero Hour) for Command & Conquer: Generals - Zero Hour has been updated to version 1.5.2 of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "科技资讯中文早报｜2026-12-26",
+    "url": "https://versun.me/tech-news-daily-2026-12-26",
+    "date": "2026-12-25T23:20:10Z",
+    "description": "值得关注 定时任务工具 Anacron 被植入后门，潜伏一年无人察觉 Matthew Garrett 披露 Linux 定时任务工具 Anacron 被植入后门约一年才被发现，已进入 Debian Testing、Ubuntu 26.10 及多个衍生发行版，最终由 Google 方面察觉。后门隐藏方式怪异，能躲过维护者 review，且为本地提权而非远程攻击。Garrett 实测中等档 LLM 一眼将补丁标记为可疑，最低档模型甚至仅靠二进制就找出了后门。 观点 : xz 之后业界设想的\"加强 review、提高信任门槛\"防线在此案中全部失效，LLM 审计可能是当下性价比最高的兜底手段。",
+    "source_root_domain": "versun.me"
+  },
+  {
+    "title": "2026，把杂活交给 AI，把日子放慢一点",
+    "url": "https://www.wangwangit.com/2026-%E6%8A%8A%E6%9D%82%E6%B4%BB%E4%BA%A4%E7%BB%99-AI-%E6%8A%8A%E6%97%A5%E5%AD%90%E6%94%BE%E6%85%A2%E4%B8%80%E7%82%B9/",
+    "date": "2026-12-25T23:18:22Z",
+    "description": "2026 年终自述：把服务器、网站和自动化全交给 AI 维护后，人力省了下来，人却在风口焦虑与“清高”质疑里停了下来。聊聊套利与做工具的分歧、世界这个草台班子、我对情商的看法，以及 2027 年安安静静做有趣实用小工具的小念头。",
+    "source_root_domain": "wangwangit.com"
+  },
+  {
     "title": "Descent updated",
     "url": "https://macsourceports.com/game/descent",
     "date": "2026-12-25T16:03:38Z",

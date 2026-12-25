@@ -27,6 +27,10 @@ Blocked domains are skipped during fetch and excluded from README and status out
 
 | Date | Title | Summary |
 | --- | --- | --- |
+| 2026-12-25 | [Command & Conquer: Generals updated](https://macsourceports.com/game/cncgenerals) | The build of GeneralsX (for Command & Conquer: Generals) for Command & Conquer: Generals has been updated to version 1.5.2 of the project |
+| 2026-12-25 | [Command & Conquer: Generals - Zero Hour updated](https://macsourceports.com/game/cncgeneralszh) | The build of GeneralsX (for Command & Conquer: Generals - Zero Hour) for Command & Conquer: Generals - Zero Hour has been updated to version 1.5.2 of… |
+| 2026-12-25 | [科技资讯中文早报｜2026-12-26](https://versun.me/tech-news-daily-2026-12-26) | 值得关注 定时任务工具 Anacron 被植入后门，潜伏一年无人察觉 Matthew Garrett 披露 Linux 定时任务工具 Anacron 被植入后门约一年才被发现，已进入 Debian Testing、Ubuntu 26.10 及多个衍生发行版，最终由 Google 方面察觉。后门隐藏方… |
+| 2026-12-25 | [2026，把杂活交给 AI，把日子放慢一点](https://www.wangwangit.com/2026-%E6%8A%8A%E6%9D%82%E6%B4%BB%E4%BA%A4%E7%BB%99-AI-%E6%8A%8A%E6%97%A5%E5%AD%90%E6%94%BE%E6%85%A2%E4%B8%80%E7%82%B9/) | 2026 年终自述：把服务器、网站和自动化全交给 AI 维护后，人力省了下来，人却在风口焦虑与“清高”质疑里停了下来。聊聊套利与做工具的分歧、世界这个草台班子、我对情商的看法，以及 2027 年安安静静做有趣实用小工具的小念头。 |
 | 2026-12-25 | [Descent updated](https://macsourceports.com/game/descent) | The build of DXX-Rebirth (D1X-Rebirth) for Descent has been updated to the latest code of the project |
 | 2026-12-25 | [Descent II updated](https://macsourceports.com/game/descent2) | The build of DXX-Rebirth (D2X-Rebirth) for Descent II has been updated to the latest code of the project |
 | 2026-12-25 | [VCMI updated](https://macsourceports.com/sourceport/vcmi) | The build of VCMI for the Heroes of Might and Magic III series of games has been updated to version 1.8.0 of the project\n\nhttps://macsourceports.com… |
@@ -201,8 +205,6 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-20 | [](https://versun.me/tweet-2134527212552597931) | 昨晚睡前给 Antigravity 留了句“突破了就帮我提交，名字填 Jingzhou Xu，备注 Max”，说完就去睡了。 醒来发现我的名字已经出现在在达姆施塔特 SVP Challenge 名人堂里。 真是神奇的体验…… 另外 Gemini 是真的很活泼 https://www.latticec… |
 | 2026-12-20 | [New Release: Flashback](https://macsourceports.com/game/flashback) | Flashback (released in the US as Flashback: The Quest for Identity ) is a cinematic platformer from Delphine Software, the same studio that did Anothe… |
 | 2026-12-20 | [esp32 cyd 2.8寸 3.5寸 web radio 固件 说明文档](https://dsx2016.com/esp32-cy-d-2-8-inch-and-3-5-inch-web-radio-firmware-guide/) | speak喇叭 web电台需要cyd接外设speak喇叭 也就是cyd上的2口接线端子speak接口 设置wi... esp32 cyd 2.8寸 3.5寸 web radio 固件 说明文档 最先出现在 大师兄2016 。 |
-| 2026-12-20 | [Command & Conquer: Generals updated](https://macsourceports.com/game/cncgenerals) | The build of GeneralsX (for Command & Conquer: Generals) for Command & Conquer: Generals has been updated to version 1.5.1 of the project |
-| 2026-12-20 | [Command & Conquer: Generals - Zero Hour updated](https://macsourceports.com/game/cncgeneralszh) | The build of GeneralsX (for Command & Conquer: Generals - Zero Hour) for Command & Conquer: Generals - Zero Hour has been updated to version 1.5.1 of… |
 | 2026-12-20 | [New Release: Chasm: The Rift](https://macsourceports.com/game/chasmtherift) | I honestly can't tell if I had heard of this game before or if I'm confusing it with another game with a similar name. Part of that era where we had t… |
 | 2026-12-20 | [≡ 025｜赋予意义有何意义？](https://mobius.blog/26948.html) | 这周的博客没啥好聊的，明显就是为了年底休息开的“天窗”。就跟综艺节目提前录制过年节目一样，看上去大家热热闹闹地 […] |
 | 2026-12-20 | [Atlantis Native updated](https://macsourceports.com/sourceport/atlantisnative) | The build of Atlantis Native for the Atlantis series of games has been updated to version 1.0.5 of the project\n\nhttps://macsourceports.com/sourcepor… |
