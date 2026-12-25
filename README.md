@@ -27,7 +27,22 @@ Blocked domains are skipped during fetch and excluded from README and status out
 
 | Date | Title | Summary |
 | --- | --- | --- |
+| 2026-12-25 | [Cannon Fodder updated](https://macsourceports.com/game/cannonfodder) | The build of OpenFodder for Cannon Fodder has been updated to version 2.0.0-20261224 of the project |
+| 2026-12-25 | [Cannon Fodder 2 updated](https://macsourceports.com/game/cannonfodder2) | The build of OpenFodder for Cannon Fodder 2 has been updated to version 2.0.0-20261224 of the project |
+| 2026-12-25 | [](https://versun.me/tweet-2136293695326679362) | 总算申请到了谷歌的 Loops，马上绑定 Github 用起来 提了十几个 PR，质量都很不错，非常方便 原文： X |
+| 2026-12-25 | [New Release: Fallout: New Vegas](https://macsourceports.com/game/falloutnv) | So the first two Fallout games were done by Black Isle Studios. I've read mixed reports as to if Black Isle was considered a separate company or if it… |
+| 2026-12-25 | [Marry Christmas！](https://mobius.blog/27479.html) | 标题不是写错了，是个直钩，想看看有没有“翻译专家”前来纠正。 前几年，会有“网络纠察队”，到处截图他人的社交媒 […] |
+| 2026-12-25 | [](https://versun.me/tweet-2136268060613034154) | 孩他妈：“这么冷的天，应该没啥小孩出去吧，舟舟没有玩具抢，会无聊到哭吧” 我：那这些小孩是不是还得感谢这天气😇😇 原文： X |
+| 2026-12-25 | [](https://versun.me/tweet-2136266079693652344) | 今天才发现 Paseo 还有一个 Hub 功能，可以部署在公网的服务器上，运行在 daemons 上层，可以与团队共享 Agents，可接收公共 Webhook、处理团队访问权限并运行多租户环境，本地不受影响，实现非常优雅 https://paseo.sh/hub 原文： X |
+| 2026-12-25 | [「我先下了，明天聊」](https://www.linggandianbo.com/newsletter-145/) | 同样是晚睡一个小时，哪一晚你愿意再过一遍？｜灵感电波 #145 |
+| 2026-12-25 | [Quake 4 updated](https://macsourceports.com/game/quake4) | The build of openQ4 for Quake 4 has been updated to version v0.16.0 of the project |
+| 2026-12-25 | [科技爱好者周刊（第 425 期）：数学末日](http://www.ruanyifeng.com/blog/2026/12/weekly-issue-425.html) | 这里记录每周值得分享的科技内容，周五发布。 本杂志 开源 ，欢迎 投稿 。另有 《谁在招人》 服务，发布程序员招聘信息。合作请 邮件联系 （yifeng.ruan@gmail.com）。 封面图 成都新建成的一个社区公园，取名为"墙墙猫公园"，原因是以前这块空地上，经常有小朋友玩躲猫猫游戏。（ vi… |
+| 2026-12-25 | [2026年年终总结](https://7gugu.com/index.php/2026/12/25/2026%e5%b9%b4%e5%b9%b4%e7%bb%88%e6%80%bb%e7%bb%93/) | 今年什么做得好？ 定居深圳了！ 去年年底拍的板，然后年初装修，年中入伙，算是常驻深圳了。而且朋友们也陆续的往深 … 继续阅读 “2026年年终总结” |
+| 2026-12-25 | [Memos #2026-12-24](https://blog.itaober.com/memos/memo_20261224151723_7fqpt1) | 23:19 平时额度不够用会焦虑，这周额度用不完也焦虑... 双倍用量把我的 token 阈值都拉高了... |
 | 2026-12-24 | [科技资讯中文早报｜2026-12-25](https://versun.me/tech-news-daily-2026-12-25) | 值得关注 上游 anacron 藏后门已一年：Google 安全团队披露 Debian 审计发现 Google 安全团队在审计 Debian 软件包时发现，anacron 自 2025 年 12 月起在上游版本 2.3-46 至 2.3-53 中被植入后门，借一次"哈希校验"修复混入：检测 /tmp… |
+| 2026-12-24 | [学习周刊-总第295期-2026年第52周](https://wiki.eryajf.net/pages/5d8d27/) | 如要阅读全文，点击标题跳转。 学习周刊-总第295期 &#124;oink &#124;writer-computer &#124;mac-scope &#124;silo &#124;dashi-taskboard &#124;MarkCardStudio |
+| 2026-12-24 | [学习周刊-总第294期-2026年第51周](https://wiki.eryajf.net/pages/5f3577/) | 如要阅读全文，点击标题跳转。 学习周刊-总第294期 &#124; pi-workbench &#124; skillsgate &#124; Kun &#124; aime-chat &#124; MyAgents &#124; solo &#124; openteams |
+| 2026-12-24 | [学习周刊-总第293期-2026年第50周](https://wiki.eryajf.net/pages/4a0e56/) | 如要阅读全文，点击标题跳转。 学习周刊-总第293期 &#124; diri &#124; linkit &#124; CaskHub &#124; GitZipPro &#124; PicLite &#124; open-cdm &#124; godoxy &#124; Moji |
 | 2026-12-24 | [Ultimate Lemmings updated](https://macsourceports.com/sourceport/ultimatelemmings) | The build of Ultimate Lemmings for the Lemmings series of games has been updated to version v3.4.6 of the project\n\nhttps://macsourceports.com/source… |
 | 2026-12-24 | [Quetoo updated](https://macsourceports.com/game/quetoo) | The build of Quetoo has been updated to version v1.0.153 of the project |
 | 2026-12-24 | [Total Annihilation updated](https://macsourceports.com/game/totalannihilation) | The build of Open Annihilation for Total Annihilation has been updated to version v0.9.11 of the project |
