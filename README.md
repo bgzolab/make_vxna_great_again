@@ -27,10 +27,15 @@ Blocked domains are skipped during fetch and excluded from README and status out
 
 | Date | Title | Summary |
 | --- | --- | --- |
+| 2026-12-26 | [在 Kindle Scribe 上安装微信读书](https://blog.tjdata.site/posts/7813597.html) | 2026-12-26，我在一台已经越狱、并且装好 KOReader 的 Kindle Scribe 2022 上，把微信读书书架接到墨水屏里。机器固件停在 5.19.6。当时 Amazon 上这代 Scribe 的公开固件已经到 5.20.3，连 Wi-Fi 前要避免自动升 |
+| 2026-12-26 | [森林通报](https://mobius.blog/27504.html) |  |
+| 2026-12-26 | [New Release: Ultima IV: Quest of the Avatar](https://macsourceports.com/game/ultima4) | Ultima IV: Quest of the Avatar came out on the Apple II in 1985 and it's the one where Richard Garriott decided the series should be about more than k… |
+| 2026-12-26 | [](https://versun.me/tweet-2136630640170954843) | 我们已经开源 Bunny ，欢迎大家直接到@MiniMax_Code 体验！ https://github.com/MiniMax-AI/minimax-code — XingZhu-星筑 Mininax code 开源了！ 感谢！最近还想着要怎么复现Bunny呢，现在开源了就方便好多了！ 原文：… |
 | 2026-12-25 | [Command & Conquer: Generals updated](https://macsourceports.com/game/cncgenerals) | The build of GeneralsX (for Command & Conquer: Generals) for Command & Conquer: Generals has been updated to version 1.5.2 of the project |
 | 2026-12-25 | [Command & Conquer: Generals - Zero Hour updated](https://macsourceports.com/game/cncgeneralszh) | The build of GeneralsX (for Command & Conquer: Generals - Zero Hour) for Command & Conquer: Generals - Zero Hour has been updated to version 1.5.2 of… |
 | 2026-12-25 | [科技资讯中文早报｜2026-12-26](https://versun.me/tech-news-daily-2026-12-26) | 值得关注 定时任务工具 Anacron 被植入后门，潜伏一年无人察觉 Matthew Garrett 披露 Linux 定时任务工具 Anacron 被植入后门约一年才被发现，已进入 Debian Testing、Ubuntu 26.10 及多个衍生发行版，最终由 Google 方面察觉。后门隐藏方… |
 | 2026-12-25 | [2026，把杂活交给 AI，把日子放慢一点](https://www.wangwangit.com/2026-%E6%8A%8A%E6%9D%82%E6%B4%BB%E4%BA%A4%E7%BB%99-AI-%E6%8A%8A%E6%97%A5%E5%AD%90%E6%94%BE%E6%85%A2%E4%B8%80%E7%82%B9/) | 2026 年终自述：把服务器、网站和自动化全交给 AI 维护后，人力省了下来，人却在风口焦虑与“清高”质疑里停了下来。聊聊套利与做工具的分歧、世界这个草台班子、我对情商的看法，以及 2027 年安安静静做有趣实用小工具的小念头。 |
+| 2026-12-25 | [AI 说测试通过了，然后呢？](https://www.tortorse.com/archives/ai-says-tests-passed-now-what/) | 屏幕上一片绿色通过，桌前的人却还在盯着看 |
 | 2026-12-25 | [Descent updated](https://macsourceports.com/game/descent) | The build of DXX-Rebirth (D1X-Rebirth) for Descent has been updated to the latest code of the project |
 | 2026-12-25 | [Descent II updated](https://macsourceports.com/game/descent2) | The build of DXX-Rebirth (D2X-Rebirth) for Descent II has been updated to the latest code of the project |
 | 2026-12-25 | [VCMI updated](https://macsourceports.com/sourceport/vcmi) | The build of VCMI for the Heroes of Might and Magic III series of games has been updated to version 1.8.0 of the project\n\nhttps://macsourceports.com… |
@@ -226,37 +231,6 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-19 | [](https://versun.me/tweet-2134088541357678609) | 🚨 OPEN MODEL ALERT 🚨 1/ muse glimmer 1.5 is here as our next open model! same 30b architecture as glimmer 1.0, but with a massive leap in performance.… |
 | 2026-12-19 | [你的博客值多少钱？Blog Worth](https://liudon.com/posts/blog-worth/) | 借助 AI 做了个开源的博客估价工具 Blog Worth：输入博客网址，基于公开写作数据估算身价，支持双人对战与排行榜。 |
 | 2026-12-19 | [如何从苹果官网购买美区礼品卡](https://razeen.me/posts/how-to-buy-us-apple-gift-card/) | 分享在支付宝 Pockyt 长期处于补货中的情况下，如何直接通过苹果官网使用信用卡或 Apple Pay 购买美区苹果礼品卡的步骤，包括邮箱填写、游客结算、遇到 404 页面排查及免税地址填写等实操说明。 |
-| 2026-12-18 | [科技资讯中文早报｜2026-12-19](https://versun.me/tech-news-daily-2026-12-19) | 值得关注 Redis 确认 GitHub 入侵波及 APT 签名密钥，旧 key 固定用户遭遇 NO_PUBKEY |
-| 2026-12-18 | [](https://versun.me/tweet-2134063991127421170) | Gemini Helium brings best-in-class intelligence with speed and efficiency for high volume workflows https://x.com/i/article/2133966452306710528 — Goog… |
-| 2026-12-18 | [DOOM for the 3DO updated](https://macsourceports.com/game/doom3do) | The build of BurgerDoom for DOOM for the 3DO has been updated to version 2.0.2 of the project |
-| 2026-12-18 | [AI 早报 2026-12-19：世界人工智能合作组织在上海正式实体化运行，首任秘书长已任命](https://www.jtxyh.com/daily/2026-12-19/) | 2026-12-19 AI 早报，共 21 条动态。12 月 19 日，世界人工智能合作组织理事会在上海召开首次全体会议。路透社 12 月 19 日报道，接受采访的印度六所大学均称，本轮本校学生获 IT 企业招聘的情况明显转弱。据中央社 12 月 19 日报道，台湾经济主管部门表示，将分析涉事厂商的… |
-| 2026-12-18 | [2026游戏短评](https://elmagnifico.tech/2026/12/19/Game-Comment7/) | Foreword 又到了一年一度短评环节，今年玩了很多挂机游戏、还有一些搜打撤类型的游戏 Steam 自建的 2026 年游戏回顾： https://store.steampowered.com/replay/76561198094167163/2026 和去年比差不少。今年 Replay 记到 1… |
-| 2026-12-18 | [New Release: C-Dogs](https://macsourceports.com/game/cdogs) | C-Dogs is a freeware DOS top-down shooter by Ronny Wester, the sequel to his Cyberdogs . You run and gun through mission-based campaigns, either solo… |
-| 2026-12-18 | [New Release: Dink Smallwood](https://macsourceports.com/game/dinksmallwood) | Dink Smallwood is a top-down action RPG starring a pig farmer whose house burns down, sending him off to stop an evil cult and save the kingdom. It pl… |
-| 2026-12-18 | [New Release: Supaplex](https://macsourceports.com/game/supaplex) | SUPA. PLEX. SUPA. PLEX. SUPA- Sorry, old habit. Supaplex is a Boulder Dash clone with a computer theme: you play Murphy, a red ball who eats through c… |
-| 2026-12-18 | [我不喜欢](https://hux.ink/posts/what-i-dislike/) | 常言道「听其言，观其行」，但有些人甚至用不着去「观其行」，单是在言语层面，就已经做不到前后一致了。 今天一业务线同事找我领导，也把我喊了过去。大意是公司让她牵头一家子公司的业务拓展，她手里有一些可以撮合的业务和资源。 对方开篇先来了一句：「其实我个人是不在乎业务提成激励的」。紧接着便噼里啪啦说了一大… |
-| 2026-12-18 | [活在现实之外的一个我](https://www.geedea.pro/article/detached-from-reality/) | 换了新工作，和同事熟悉的时候，自然会被问到关于生活和爱好的问题。我其实不太喜欢这些问题，因为我总是不知道怎么回答，我真实的爱好很难用一两句话讲清楚，最后的结果就是，我不打游戏、不喜欢运动，好像没什么生活。其实我打游戏，也运动，但我为什么就是讲不出来呢？ 从小以来，我就感到身边人无法理解我的想法。我记… |
-| 2026-12-18 | [Wine 模拟器的 macOS ARM64 版本](https://springwood.me/wine-mac-arm64/) | （摘要）Wine 11.23 开始支持 macOS ARM64 架构，但是官方的版本只能运行 ARM64 的 Windows 程序，想要运行 x86 的 Windows 程序则需要额外的补丁。目前在 Github 上有两个编译版本支持这种补丁，其中一个是中国人，居然对我展开了疯狂的攻击。 |
-| 2026-12-18 | [当你成为 AI 的老板](https://www.tortorse.com/archives/when-you-become-ais-boss/) | 书桌前与五个各忙各的 AI 助手 |
-| 2026-12-18 | [homelab：停止liunx shellclash改为pve openwrt](https://dsx2016.com/homelab-switching-from-linux-shellclash-to-pve-openwrt/) | shellclash 如果只有几个docker compose或者简单的应用服务，可以使用shellclash... homelab：停止liunx shellclash改为pve openwrt 最先出现在 大师兄2016 。 |
-| 2026-12-18 | [](https://versun.me/tweet-2133886777589153855) | 给 Paseo 做了个邮件插件，准备 All In One 了，哈哈 有人需要吗，多的话我尽快打磨上架 — Versun 给邮件加了 AI 功能了，下周应该就能发版了😎 如果我儿子周末乖的话，周日就可以🥲 原文： X |
-| 2026-12-18 | [Kind Words Are a Cornerstone of Civilization](https://victor42.eth.limo/post-en/human-warmth-in-ai-era/) | During a routine hospital checkup, the phlebotomist had such a deft touch that I did not feel the needle go in at all, so I paid her a quick complimen… |
-| 2026-12-18 | [嘴甜是文明的一块基石](https://victor42.eth.limo/post/human-warmth-in-ai-era/) | 在医院例行体检抽血，抽血护士手艺好啊，针扎进去一点感觉都没有，就顺便夸了她一句。她也百忙中干脆利落回我一句那就好，然后继续招呼下一个。 中国的文化里崇尚嘴甜的人有好命，然而多数人把嘴甜的定义给理解歪了，认为那是一种任何事情都能强行夸到对方喜笑颜开的本事。 这有点像商业界推崇的所谓顶级销售能力，能把洗… |
-| 2026-12-18 | [用 AI 服务客户，最打动人的卖点是什么](https://wenfeixiang.com/2026/12/the-most-touching-selling-point-of-serving-customers-with-ai/) | 做 AI 服务，最值钱的卖点真不是“效率高”⚠️ 做乙方的都懂这种时刻👇 周五下午五点半，方案定稿前30分钟。 […] |
-| 2026-12-18 | [](https://versun.me/tweet-2133851915360567305) | 总算在自己的邮件客户端里实现了“隐私报告”功能 原文： X |
-| 2026-12-18 | [并发 Agent 时代，我用 Backlog 治好了自己的注意力焦虑](https://koukyo.site/posts/ai-workflow-backlog-attention/) | 并发跑agent，虽然手上没啥事，脑子却被占满了。聊一下agent时代怎么保护自己的注意力。 |
-| 2026-12-18 | [2026 年终总结 与 回忆录](https://blog.mfwt.top/index.php/archives/1814/) | 又到了一年一度写总结的时候了。其实今年本来不是很想动的，但考试周安排比较稀疏，接下来会有一段相对轻松的时间，于是不用白不用，还是先写吧。今年还是和去年一样，用Immich来回顾过去发生了什么吧。 |
-| 2026-12-18 | [关于提前预判和亲自感受](https://blog.solazy.me/202612/) | 今天和一个老友重新建联，他的话让我又有了点思考 |
-| 2026-12-18 | [登味反鸡汤「让自己快乐」](https://blog.est.im/2026/stderr-38) | X上 看到一个推 再次提醒大家，人生最大的意义就是让自己快乐。成绩不重要，找份体面的工作不重要，结婚生子这些东西也不重要。不要给自己施加太大的压力，更不要为不值得的人和事消耗自己。去看你想看的风景，去吃你想吃的美食，去见你想见的人，去做你想做的事。余生很短，想方设法让自己快乐，才是人生的头等大事。… |
-| 2026-12-18 | [Memos: 日常用 Astra 6.3 Low 实现代码很不错](https://blog.yasking.org/a/1797316212) | Sol 6.2 Medium 智能水平纸面上更高，而 Astra 6.3 Low 速度更快，且实际任务成本略低。 我有一个比较明确的架构优化重构需求，设计 … |
-| 2026-12-18 | [终于找到莫比乌斯使用 AI 写文章的证据啦！](https://mobius.blog/26883.html) | 年底太适合“水”文章了，随便写点总结就可以交差，甚至可以交给 AI 帮我总结，但总觉得差点什么。所以今天继续来 […] |
-| 2026-12-18 | [大叉车理论](https://www.hecaitou.com/2026/12/the-great-forklift-theory.html) | 我个人不大喜欢极化思维。比如说要么是全力学 AI，相信不学就会被「淘汰」。AI 不是纳粹，人类也不是奥斯维辛的犹太人；不然就是宣称「大睡理论」，AI 超越人类和接管社会只是个时间问题，不如现在喝大水，睡大觉，把身体养得「棒棒哒」，敞开大门准备迎接 AI 进城。 不做清一色就诈和，不 All in 就… |
-| 2026-12-18 | [2026.12.17](https://www.justzht.com/2026-12-17/) | 两周前买了辆卡宴，于是在短暂的时间里，我在 DMV 名下注册的车辆有四辆了：一辆 718 Cayman，一辆 Expedition EL XLT，一辆 525i，一 |
-| 2026-12-18 | [工作好几年了，还是不知道自己想干什么](https://www.linggandianbo.com/newsletter-144/) | 30 岁的迷茫、闲散的野心、AI 的本事与局限，以及提问的艺术｜灵感电波 #144 |
-| 2026-12-18 | [科技爱好者周刊（第 424 期）：Awesome 仓库不再 awesome](http://www.ruanyifeng.com/blog/2026/12/weekly-issue-424.html) | 这里记录每周值得分享的科技内容，周五发布。 本杂志 开源 ，欢迎 投稿 。另有 《谁在招人》 服务，发布程序员招聘信息。合作请 邮件联系 （yifeng.ruan@gmail.com）。 封面图 广州琶洲艺术馆的原址是水处理厂，留下了7个大型的混凝土水箱。艺术馆保留了工厂遗址，将入口抬高了8米。这样… |
-| 2026-12-18 | [Memos #2026-12-17](https://blog.itaober.com/memos/memo_20261217115230_u43q2w) | 19:52 珍惜现在还能一起打游戏的朋友。 |
-| 2026-12-18 | [年终总结（2026）](https://blog.chen-di.com/archive/year-end-summary-2026/) | 2026 年的年终总结：从消费、运动、学习、播客和常用软件几个方面，回顾这一年的生活与状态。 |
-| 2026-12-18 | [2026年第50、51周](https://blog.sakoamc.com/posts/265051/) | 题记：二零二六年第五十、五十一周，匆匆逛了雨中的西湖，下周休假出发成都，又到了年底的欢乐时光。 |
 
 ## Vibe Coding
 
