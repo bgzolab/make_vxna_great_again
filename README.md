@@ -27,6 +27,10 @@ Blocked domains are skipped during fetch and excluded from README and status out
 
 | Date | Title | Summary |
 | --- | --- | --- |
+| 2026-12-26 | [某 AI 生图网站（R18）无限薅羊毛研究失败](https://www.liesauer.net/blog/post/1075.html) | 整个流程走下来发现不可行那就长话短说了。 首先这个网站是支持一键创建账号的，连注册账号时的验证码都不用破了，虽然也是最基础的数字验证码。 ![PixPin2026-12-2014-17-... |
+| 2026-12-26 | [Heroes of Might and Magic II updated](https://macsourceports.com/game/homm2) | The build of fheroes2 for Heroes of Might and Magic II has been updated to version 1.1.19 of the project |
+| 2026-12-26 | [GogoZune：为 Zune一代 30G 开发的 MacOS 原生管理软件](https://luweiqing.com/gossip/GogoZune-Zune-30G-MacOS.html) | Zune一代，微软出品的古老的音乐播放器，最近几年被人认识是因为漫威电影，星爵的随身听https://github.com/sluke/gogozune/简介基于 Go 1.27+ 与 egoi... |
+| 2026-12-26 | [](https://versun.me/tweet-2136801020248539645) | 上海今天都这么冻了，竟然还不下雪！ 老天你是冻着玩我们呢 原文： X |
 | 2026-12-26 | [Total Annihilation updated](https://macsourceports.com/game/totalannihilation) | The build of Open Annihilation for Total Annihilation has been updated to version v0.9.12 of the project |
 | 2026-12-26 | [Dune II updated](https://macsourceports.com/game/dune2) | The build of Dune Legacy for Dune II has been updated to version 1.0.899 of the project |
 | 2026-12-26 | [Call to Power II updated](https://macsourceports.com/game/ctp2) | The build of Apolyton Call to Power II Source Code Project for Call to Power II has been updated to the latest code of the project |
@@ -49,6 +53,7 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-25 | [AI 说测试通过了，然后呢？](https://www.tortorse.com/archives/ai-says-tests-passed-now-what/) | 屏幕上一片绿色通过，桌前的人却还在盯着看 |
 | 2026-12-25 | [Descent updated](https://macsourceports.com/game/descent) | The build of DXX-Rebirth (D1X-Rebirth) for Descent has been updated to the latest code of the project |
 | 2026-12-25 | [Descent II updated](https://macsourceports.com/game/descent2) | The build of DXX-Rebirth (D2X-Rebirth) for Descent II has been updated to the latest code of the project |
+| 2026-12-25 | [AI 早报 2026-12-26：苏州星钥光子8英寸硅光产线通线，一期规划年产6万片晶圆](https://www.jtxyh.com/daily/2026-12-26/) | 2026-12-26 AI 早报，共 8 条动态。12月26日，星钥光子在苏州高新区举行8英寸硅光产线通线仪式，并展示首片晶圆。央视新闻12月26日援引中国电子信息产业发展研究院（赛迪研究院）的数据称，中国人形机器人今年出货量占全球九成以上。美国东部时间 12 月 25 日，马斯克在 X 上进一步披… |
 | 2026-12-25 | [VCMI updated](https://macsourceports.com/sourceport/vcmi) | The build of VCMI for the Heroes of Might and Magic III series of games has been updated to version 1.8.0 of the project\n\nhttps://macsourceports.com… |
 | 2026-12-25 | [Ultimate Lemmings updated](https://macsourceports.com/sourceport/ultimatelemmings) | The build of Ultimate Lemmings for the Lemmings series of games has been updated to version v3.5 of the project\n\nhttps://macsourceports.com/sourcepo… |
 | 2026-12-25 | [BattleTech: The Crescent Hawks' Revenge updated](https://macsourceports.com/game/crescenthawksrevenge) | The build of Revenge Rebuild for BattleTech: The Crescent Hawks' Revenge has been updated to version 1.3.1 of the project |

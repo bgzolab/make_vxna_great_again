@@ -1,5 +1,33 @@
 [
   {
+    "title": "某 AI 生图网站（R18）无限薅羊毛研究失败",
+    "url": "https://www.liesauer.net/blog/post/1075.html",
+    "date": "2026-12-26T16:56:25Z",
+    "description": "整个流程走下来发现不可行那就长话短说了。 首先这个网站是支持一键创建账号的，连注册账号时的验证码都不用破了，虽然也是最基础的数字验证码。 ![PixPin2026-12-2014-17-...",
+    "source_root_domain": "liesauer.net"
+  },
+  {
+    "title": "Heroes of Might and Magic II updated",
+    "url": "https://macsourceports.com/game/homm2",
+    "date": "2026-12-26T14:48:24Z",
+    "description": "The build of fheroes2 for Heroes of Might and Magic II has been updated to version 1.1.19 of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "GogoZune：为 Zune一代 30G 开发的 MacOS 原生管理软件",
+    "url": "https://luweiqing.com/gossip/GogoZune-Zune-30G-MacOS.html",
+    "date": "2026-12-26T14:04:00Z",
+    "description": "Zune一代，微软出品的古老的音乐播放器，最近几年被人认识是因为漫威电影，星爵的随身听https://github.com/sluke/gogozune/简介基于 Go 1.27+ 与 egoi...",
+    "source_root_domain": "luweiqing.com"
+  },
+  {
+    "title": "",
+    "url": "https://versun.me/tweet-2136801020248539645",
+    "date": "2026-12-26T12:27:17Z",
+    "description": "上海今天都这么冻了，竟然还不下雪！ 老天你是冻着玩我们呢 原文： X",
+    "source_root_domain": "versun.me"
+  },
+  {
     "title": "Total Annihilation updated",
     "url": "https://macsourceports.com/game/totalannihilation",
     "date": "2026-12-26T12:00:43Z",
@@ -152,6 +180,13 @@
     "date": "2026-12-25T16:03:37Z",
     "description": "The build of DXX-Rebirth (D2X-Rebirth) for Descent II has been updated to the latest code of the project",
     "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "AI 早报 2026-12-26：苏州星钥光子8英寸硅光产线通线，一期规划年产6万片晶圆",
+    "url": "https://www.jtxyh.com/daily/2026-12-26/",
+    "date": "2026-12-25T16:00:00Z",
+    "description": "2026-12-26 AI 早报，共 8 条动态。12月26日，星钥光子在苏州高新区举行8英寸硅光产线通线仪式，并展示首片晶圆。央视新闻12月26日援引中国电子信息产业发展研究院（赛迪研究院）的数据称，中国人形机器人今年出货量占全球九成以上。美国东部时间 12 月 25 日，马斯克在 X 上进一步披露，SpaceX…",
+    "source_root_domain": "jtxyh.com"
   },
   {
     "title": "VCMI updated",
