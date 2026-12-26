@@ -61,6 +61,7 @@
             <outline title="[#612] V2EX › OuttaScope" text="[#612] V2EX › OuttaScope" xmlUrl="https://outtascope.com/zh/feed.xml" htmlUrl="https://www.v2ex.com/xna/s/612" />
             <outline title="[#614] V2EX › V2EX Blog" text="[#614] V2EX › V2EX Blog" xmlUrl="https://blog.v2ex.com/rss.xml" htmlUrl="https://www.v2ex.com/xna/s/614" />
             <outline title="[#615] V2EX › Faust" text="[#615] V2EX › Faust" xmlUrl="https://fft.im/rss.xml" htmlUrl="https://www.v2ex.com/xna/s/615" />
+            <outline title="[#617] V2EX › 莫比乌斯" text="[#617] V2EX › 莫比乌斯" xmlUrl="https://mobius-rss.pages.dev/feed.xml" htmlUrl="https://www.v2ex.com/xna/s/617" />
         </outline>
         <outline title="VXNA" text="VXNA">
             <outline title="[#1] V2EX › olivida.eth" text="[#1] V2EX › olivida.eth" xmlUrl="https://olivida.eth.sucks/planet.json" htmlUrl="https://www.v2ex.com/xna/s/1" />

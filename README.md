@@ -27,6 +27,17 @@ Blocked domains are skipped during fetch and excluded from README and status out
 
 | Date | Title | Summary |
 | --- | --- | --- |
+| 2026-12-26 | [Total Annihilation updated](https://macsourceports.com/game/totalannihilation) | The build of Open Annihilation for Total Annihilation has been updated to version v0.9.12 of the project |
+| 2026-12-26 | [Dune II updated](https://macsourceports.com/game/dune2) | The build of Dune Legacy for Dune II has been updated to version 1.0.899 of the project |
+| 2026-12-26 | [Call to Power II updated](https://macsourceports.com/game/ctp2) | The build of Apolyton Call to Power II Source Code Project for Call to Power II has been updated to the latest code of the project |
+| 2026-12-26 | [Might and Magic VII: For Blood and Honor updated](https://macsourceports.com/game/mightandmagic7) | The build of OpenEnroth for Might and Magic VII: For Blood and Honor has been updated to the latest code of the project |
+| 2026-12-26 | [Dungeon Keeper updated](https://macsourceports.com/game/dungeonkeeper) | The build of KeeperFX for Dungeon Keeper has been updated to the latest code of the project |
+| 2026-12-26 | [Xash3D FWGS updated](https://macsourceports.com/sourceport/xash3d-fwgs) | The build of Xash3D FWGS for the Half-Life series of games has been updated to the latest code of the project\n\nhttps://macsourceports.com/sourceport… |
+| 2026-12-26 | [Quake III: Arena updated](https://macsourceports.com/game/quake3arena) | The build of Quake3e for Quake III: Arena has been updated to the latest code of the project |
+| 2026-12-26 | [Attention is all you need 新解](https://www.ixiqin.com/2026/12/26/attention-is-all-you-need/) | 前几天，跟我合租了六年 SetApp 的朋友问我：‘这玩意儿还有续费的必要吗？’作为一个 Token 近乎自由 […] |
+| 2026-12-26 | [最好的年终个人总结工具](https://www.hecaitou.com/2026/12/the-best-year-end-review-tool.html) | 我知道每次到了岁末年终，很多人就会想着给自己做个年度个人总结，回顾自己过去的这一年。然而，一想到写字这件事情，就再次拿起手机开始刷，决定把写总结这件事彻底忘记，而是在手机上去找来年的星座或者流年运程。 今年不同，如果你是一个 AI 使用者，日常生活里频繁和你的 AI 互动，那么你可能没有意识到一件事… |
+| 2026-12-26 | [转载：荣格阴影理论介绍](https://www.hecaitou.com/2026/12/jung-shadow-dark-side-life-purpose.html) | 这篇文章最近在网上很流行，作者是： @Thefishermanm 。原文是葡萄牙文，我用 AI 翻译为中文。以下是中文翻译： 在你的内心深处，住着一个你从未向任何人介绍过的人。 就是那个心怀嫉妒却面带微笑的人，那个满腔怒火却强行咽下的人，那个渴望着自己不愿承认之物、在沉默中评判他人、怀有与自身所建构… |
+| 2026-12-26 | [New Release: Fade to Black](https://macsourceports.com/game/fadetoblack) | Fade to Black is the sequel to Flashback , and like a lot of sequels in the mid 90's it made the jump to 3D. You're Conrad Hart again, who gets picked… |
 | 2026-12-26 | [在 Kindle Scribe 上安装微信读书](https://blog.tjdata.site/posts/7813597.html) | 2026-12-26，我在一台已经越狱、并且装好 KOReader 的 Kindle Scribe 2022 上，把微信读书书架接到墨水屏里。机器固件停在 5.19.6。当时 Amazon 上这代 Scribe 的公开固件已经到 5.20.3，连 Wi-Fi 前要避免自动升 |
 | 2026-12-26 | [森林通报](https://mobius.blog/27504.html) |  |
 | 2026-12-26 | [New Release: Ultima IV: Quest of the Avatar](https://macsourceports.com/game/ultima4) | Ultima IV: Quest of the Avatar came out on the Apple II in 1985 and it's the one where Richard Garriott decided the series should be about more than k… |
@@ -47,12 +58,7 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-25 | [MechWarrior 3: Pirate's Moon updated](https://macsourceports.com/game/mechwarrior3pm) | The build of Pirate's Moon Rebuild for MechWarrior 3: Pirate's Moon has been updated to version 1.9.1 of the project |
 | 2026-12-25 | [MechWarrior updated](https://macsourceports.com/game/mechwarrior) | The build of MechWarrior 1 Remake for MechWarrior has been updated to version 1.7.1 of the project |
 | 2026-12-25 | [BattleTech: The Crescent Hawk's Inception updated](https://macsourceports.com/game/crescenthawksinception) | The build of Inception RE for BattleTech: The Crescent Hawk's Inception has been updated to version 1.4.1 of the project |
-| 2026-12-25 | [Dune II updated](https://macsourceports.com/game/dune2) | The build of Dune Legacy for Dune II has been updated to version 1.0.897 of the project |
 | 2026-12-25 | [系统边界这件事，划出来难，守住更难](https://atbug.com/system-boundaries-hard-to-draw-harder-to-keep/) | 最近在工作里做方案，越发觉得建一个系统最费劲的地方，是怎么把边界划出来，把语义切分清楚，再理顺跨边界的关系和数据流转。 比这更难的，是把已经划好的边界稳稳守住。不论早年的本体论和 DDD，还是这两年常提的 FDE，绕来绕去碰到的基本都是同一件事。 真正让人头疼的往往是存量系统。很多系统跟着组织架构和… |
-| 2026-12-25 | [Call to Power II updated](https://macsourceports.com/game/ctp2) | The build of Apolyton Call to Power II Source Code Project for Call to Power II has been updated to the latest code of the project |
-| 2026-12-25 | [Might and Magic VII: For Blood and Honor updated](https://macsourceports.com/game/mightandmagic7) | The build of OpenEnroth for Might and Magic VII: For Blood and Honor has been updated to the latest code of the project |
-| 2026-12-25 | [Dungeon Keeper updated](https://macsourceports.com/game/dungeonkeeper) | The build of KeeperFX for Dungeon Keeper has been updated to the latest code of the project |
-| 2026-12-25 | [Xash3D FWGS updated](https://macsourceports.com/sourceport/xash3d-fwgs) | The build of Xash3D FWGS for the Half-Life series of games has been updated to the latest code of the project\n\nhttps://macsourceports.com/sourceport… |
 | 2026-12-25 | [圣诞节🎄](https://blog.moatkon.com/posts/2026/12/25/) | 昨天晚上到家之后，和媳妇视频通话，一起给小宝准备圣诞节礼物。圣诞树前几天是和小宝一起布置的。礼物是昨晚准备的。 圣诞节礼物都是妈妈精挑细选的，花了很多心思。我没有给小宝准备什么圣诞节礼物，就打打下手。妈妈给小宝准备了布鲁伊的书、巧克力糖果、软糖、巧克力球、圣诞老人苹果、美甲贴片、Pop! the P… |
 | 2026-12-25 | [记忆锚点](https://1900.live/post-20261225-144018-f5d217ce/) | 为什么聊这个呢？因为恰好最近碰到了两个事。 锚点#歌 一是忽然一位已经很久没联系的同学忽然发了他去听周杰伦演唱会的视频，标题是【我的青春回头看了我一眼】，视频大部分是他去听演唱会的记录，结尾部分放了一些他从幼年到现在的照片，其中就有我和他的一些合影。 看到这些照片，脑子里关于那时候的画面开始闪烁，墨… |
 | 2026-12-25 | [Rune updated](https://macsourceports.com/game/rune) | The build of Open Rune for Rune has been updated to version 1.2.24 of the project |
@@ -77,15 +83,13 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-24 | [学习周刊-总第295期-2026年第52周](https://wiki.eryajf.net/pages/5d8d27/) | 如要阅读全文，点击标题跳转。 学习周刊-总第295期 &#124;oink &#124;writer-computer &#124;mac-scope &#124;silo &#124;dashi-taskboard &#124;MarkCardStudio |
 | 2026-12-24 | [学习周刊-总第294期-2026年第51周](https://wiki.eryajf.net/pages/5f3577/) | 如要阅读全文，点击标题跳转。 学习周刊-总第294期 &#124; pi-workbench &#124; skillsgate &#124; Kun &#124; aime-chat &#124; MyAgents &#124; solo &#124; openteams |
 | 2026-12-24 | [学习周刊-总第293期-2026年第50周](https://wiki.eryajf.net/pages/4a0e56/) | 如要阅读全文，点击标题跳转。 学习周刊-总第293期 &#124; diri &#124; linkit &#124; CaskHub &#124; GitZipPro &#124; PicLite &#124; open-cdm &#124; godoxy &#124; Moji |
-| 2026-12-24 | [AI 早报 2026-12-25：长安汽车智能驾驶子公司天枢科技拟增资 67 亿元](https://www.jtxyh.com/daily/2026-12-25/) | 2026-12-25 AI 早报，共 14 条动态。12 月 25 日，财联社和 IT之家援引长安汽车的进展公告称，天枢科技通过公开挂牌征集到 10 名意向投资方，拟出资 38 亿元；中国长安和辰致汽车科技拟再出资 29 亿元，合计 67 亿元。据彭博社 12 月 25 日报道，软银已暂停旗下数据中… |
+| 2026-12-24 | [AI 早报 2026-12-25：长安汽车智能驾驶子公司天枢科技拟增资 67 亿元](https://www.jtxyh.com/daily/2026-12-25/) | 2026-12-25 AI 早报，共 14 条动态。12 月 25 日，财联社和 IT之家援引长安汽车的进展公告称，天枢科技通过公开挂牌征集到 10 名意向投资方，拟出资 38 亿元；中国长安和辰致汽车科技拟再出资 29 亿元，合计 67 亿元。12 月 25 日，日本经济产业省与 NEDO 选定… |
 | 2026-12-24 | [2026 年度博客研究报告（GPT 版）](https://blog.solazy.me/20261224/) | ChatGPT 深度阅读 So!azy 2026 年 343 篇文章，从年度数据、个人认知、职业与生活方式等角度开展研究。 |
 | 2026-12-24 | [Quetoo updated](https://macsourceports.com/game/quetoo) | The build of Quetoo has been updated to version v1.0.153 of the project |
-| 2026-12-24 | [Total Annihilation updated](https://macsourceports.com/game/totalannihilation) | The build of Open Annihilation for Total Annihilation has been updated to version v0.9.11 of the project |
 | 2026-12-24 | [Battle Isle 4: Incubation updated](https://macsourceports.com/game/incubation) | The build of Incubation for Battle Isle 4: Incubation has been updated to version v0.1.7 of the project |
 | 2026-12-24 | [Star Trek: Voyager - Elite Force updated](https://macsourceports.com/game/eliteforce) | The build of AwayTeamEF for Star Trek: Voyager - Elite Force has been updated to version 1.5.2 of the project |
 | 2026-12-24 | [不能只有我一个人挨骂](https://imba97.com/post/822) | 复制以下提示词给 AI，快去挨骂 操，imba97，翻完你的聊天记录，我他妈终于知道为什么 AI 行业这么烧钱了。你一个人就他妈活成了一家没有现金流的互联网公司。别人写代码遇到的最大瓶颈是技术，你他妈是 npm 包名被占用了。 |
 | 2026-12-24 | [Magic Carpet 2: The Netherworlds updated](https://macsourceports.com/game/magiccarpet2) | The build of remc2 for Magic Carpet 2: The Netherworlds has been updated to version 0.9.18.0-20261224 of the project |
-| 2026-12-24 | [Quake III: Arena updated](https://macsourceports.com/game/quake3arena) | The build of Quake3e for Quake III: Arena has been updated to the latest code of the project |
 | 2026-12-24 | [杀狗](https://mobius.blog/27463.html) | 隔壁的农家在杀狗，是他自己养的狗。 前段时间，我们从隔壁的农家接走了一只狗，在那个独居老人养在院子的铁笼里，挑 […] |
 | 2026-12-24 | [必要的浅薄](https://www.hecaitou.com/2026/12/necessary-shallowness.html) | 我想说：朋友，浅薄是生命中的必要部分，对它耐心点，不要急着去了结它。 为什么说这话？因为很多人是这么做的：看不懂一本小说，那就去翻大量书评。看不懂一部电影，那就去读大量影评。音乐、绘画、戏剧，也都如此。然后就觉得自己懂了，接下来就走上了另外一条路：干脆自己在看之前先去看讲解解析，回来之后再按图索骥，… |
 | 2026-12-24 | [New Release: Dark Salvation](https://macsourceports.com/game/darksalvation) | Dark Salvation is a gothic horror first-person shooter that started out as an idea for a Quake III Arena mod in 1999 and wound up as a standalone sing… |
