@@ -27,6 +27,8 @@ Blocked domains are skipped during fetch and excluded from README and status out
 
 | Date | Title | Summary |
 | --- | --- | --- |
+| 2026-12-26 | [Prehistorik 2 updated](https://macsourceports.com/game/prehistorik2) | The build of Prehistorik 2 Reboot for Prehistorik 2 has been updated to version 0.4.2 of the project |
+| 2026-12-26 | [2027 会变好的](https://re.karlbaey.top/articles/rocky-road/am-i-better-in-2026/) | 2026 年终总结，但都是很久以前的事。 |
 | 2026-12-26 | [某 AI 生图网站（R18）无限薅羊毛研究失败](https://www.liesauer.net/blog/post/1075.html) | 整个流程走下来发现不可行那就长话短说了。 首先这个网站是支持一键创建账号的，连注册账号时的验证码都不用破了，虽然也是最基础的数字验证码。 ![PixPin2026-12-2014-17-... |
 | 2026-12-26 | [Heroes of Might and Magic II updated](https://macsourceports.com/game/homm2) | The build of fheroes2 for Heroes of Might and Magic II has been updated to version 1.1.19 of the project |
 | 2026-12-26 | [GogoZune：为 Zune一代 30G 开发的 MacOS 原生管理软件](https://luweiqing.com/gossip/GogoZune-Zune-30G-MacOS.html) | Zune一代，微软出品的古老的音乐播放器，最近几年被人认识是因为漫威电影，星爵的随身听https://github.com/sluke/gogozune/简介基于 Go 1.27+ 与 egoi... |
@@ -46,6 +48,7 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-26 | [森林通报](https://mobius.blog/27504.html) |  |
 | 2026-12-26 | [New Release: Ultima IV: Quest of the Avatar](https://macsourceports.com/game/ultima4) | Ultima IV: Quest of the Avatar came out on the Apple II in 1985 and it's the one where Richard Garriott decided the series should be about more than k… |
 | 2026-12-26 | [](https://versun.me/tweet-2136630640170954843) | 我们已经开源 Bunny ，欢迎大家直接到@MiniMax_Code 体验！ https://github.com/MiniMax-AI/minimax-code — XingZhu-星筑 Mininax code 开源了！ 感谢！最近还想着要怎么复现Bunny呢，现在开源了就方便好多了！ 原文：… |
+| 2026-12-26 | [SideInstaller 续签踩坑全记录：从小火箭回环被删，到 anisette 刷 36 次才登录](https://zhcn.xyz/article/sideinstaller-renewal-pitfalls-guide) | 真机实录：LocalDevVPN + a-Shell mini 跑新版 siboot，全程手机升 SideInstaller 2.7.1；-20970、DNS 接管、anisette 刷 36 次，坑逐个拆。 |
 | 2026-12-25 | [Command & Conquer: Generals updated](https://macsourceports.com/game/cncgenerals) | The build of GeneralsX (for Command & Conquer: Generals) for Command & Conquer: Generals has been updated to version 1.5.2 of the project |
 | 2026-12-25 | [Command & Conquer: Generals - Zero Hour updated](https://macsourceports.com/game/cncgeneralszh) | The build of GeneralsX (for Command & Conquer: Generals - Zero Hour) for Command & Conquer: Generals - Zero Hour has been updated to version 1.5.2 of… |
 | 2026-12-25 | [科技资讯中文早报｜2026-12-26](https://versun.me/tech-news-daily-2026-12-26) | 值得关注 定时任务工具 Anacron 被植入后门，潜伏一年无人察觉 Matthew Garrett 披露 Linux 定时任务工具 Anacron 被植入后门约一年才被发现，已进入 Debian Testing、Ubuntu 26.10 及多个衍生发行版，最终由 Google 方面察觉。后门隐藏方… |
@@ -111,7 +114,6 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-23 | [Star Wars: Dark Forces updated](https://macsourceports.com/game/swdf) | The build of The Force Engine for Star Wars: Dark Forces has been updated to version v.1.30.100 of the project |
 | 2026-12-23 | [Quake II updated](https://macsourceports.com/game/quake2) | The build of Yamagi Quake II for Quake II has been updated to version 8.81 of the project |
 | 2026-12-23 | [New Release: Prehistorik](https://macsourceports.com/game/prehistorik) | Prehistorik is a platformer from French developer Titus where you play a caveman with a club, looking for food. The food is mostly dinosaurs and other… |
-| 2026-12-23 | [New Release: Prehistorik 2](https://macsourceports.com/game/prehistorik2) | Prehistorik 2 is more caveman, more club and more food. This time you don't have to eat enough to finish a level, you just need to find a lighter, and… |
 | 2026-12-23 | [AI 早报 2026-12-24：据报字节跳动前 AI 负责人吴永辉将离职，CEO 梁汝波两周前刚接管 Seed](https://www.jtxyh.com/daily/2026-12-24/) | 2026-12-24 AI 早报，共 20 条动态。《The Information》12 月 24 日援引三位知情人士报道，吴永辉已告知员工将离开字节跳动，理由是个人原因。新加坡国立健保集团 NHG Health 与医疗科技机构 Synapxe 12 月 24 日通报，客户关系管理系统在今年 8… |
 | 2026-12-23 | [2026游戏短评](https://elmagnifico.tech/2026/12/24/Game-Comment7/) | Foreword 又到了一年一度短评环节，今年玩了很多挂机游戏、还有一些搜打撤类型的游戏 Steam 自建的 2026 年游戏回顾： https://store.steampowered.com/replay/76561198094167163/2026 和去年比差不少。今年 Replay 记到 1… |
 | 2026-12-23 | [为什么用了 AI，事情反而更乱了？](https://www.tortorse.com/archives/why-ai-makes-things-messier/) | 书桌前越堆越高的未归类文档 |

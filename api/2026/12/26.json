@@ -1,5 +1,19 @@
 [
   {
+    "title": "Prehistorik 2 updated",
+    "url": "https://macsourceports.com/game/prehistorik2",
+    "date": "2026-12-26T20:46:46Z",
+    "description": "The build of Prehistorik 2 Reboot for Prehistorik 2 has been updated to version 0.4.2 of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "2027 会变好的",
+    "url": "https://re.karlbaey.top/articles/rocky-road/am-i-better-in-2026/",
+    "date": "2026-12-26T18:47:26Z",
+    "description": "2026 年终总结，但都是很久以前的事。",
+    "source_root_domain": "karlbaey.top"
+  },
+  {
     "title": "某 AI 生图网站（R18）无限薅羊毛研究失败",
     "url": "https://www.liesauer.net/blog/post/1075.html",
     "date": "2026-12-26T16:56:25Z",
@@ -131,6 +145,13 @@
     "date": "2026-12-26T01:10:15Z",
     "description": "我们已经开源 Bunny ，欢迎大家直接到@MiniMax_Code 体验！ https://github.com/MiniMax-AI/minimax-code — XingZhu-星筑 Mininax code 开源了！ 感谢！最近还想着要怎么复现Bunny呢，现在开源了就方便好多了！ 原文： X",
     "source_root_domain": "versun.me"
+  },
+  {
+    "title": "SideInstaller 续签踩坑全记录：从小火箭回环被删，到 anisette 刷 36 次才登录",
+    "url": "https://zhcn.xyz/article/sideinstaller-renewal-pitfalls-guide",
+    "date": "2026-12-26T00:00:00Z",
+    "description": "真机实录：LocalDevVPN + a-Shell mini 跑新版 siboot，全程手机升 SideInstaller 2.7.1；-20970、DNS 接管、anisette 刷 36 次，坑逐个拆。",
+    "source_root_domain": "zhcn.xyz"
   },
   {
     "title": "Command & Conquer: Generals updated",
