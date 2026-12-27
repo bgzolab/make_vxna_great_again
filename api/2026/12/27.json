@@ -1,0 +1,443 @@
+[
+  {
+    "title": "≡ 026｜该不该对 AI 抱以悲观？",
+    "url": "https://mobius.blog/27511.html",
+    "date": "2026-12-27T01:30:00Z",
+    "description": "这周发了一篇非常非常短的文章——《写一封信的技巧是什么？》，起因是很多人被一封由 AI 写的信感动到——说实话 […]",
+    "source_root_domain": "mobius.blog"
+  },
+  {
+    "title": "装完 ego lite 只是开始：在 Mac 上重度跑 2 个月多 Agent 自动化后，我踩出的 4 个深坑与 L0–L5 分层架构",
+    "url": "https://blog.7caifei.com/2026/12/f81274e05afe",
+    "date": "2026-12-27T01:30:00Z",
+    "description": "从「装好 ego lite + 贴 5 条规则」的蜜月期往后走两个月：记录在一台 Mac 上同时运行 4 套 AI 宿主并独立开发 Aion、OneJot 时踩到的 4 次真实翻车（窗口消失、isTrusted 风控反转、26 KB 规则截断、定时任务与后台内存冲突），以及最后稳定下来的 L0–L5 自动化架构与 6 个自用 MIT 开源工具。",
+    "source_root_domain": "7caifei.com"
+  },
+  {
+    "title": "科技资讯中文早报｜2026-12-27",
+    "url": "https://versun.me/tech-news-daily-2026-12-27",
+    "date": "2026-12-26T23:19:56Z",
+    "description": "值得关注 Proxmox VE 控制台漏洞：容器用户可在宿主机上以 root 执行命令 StepSecurity 复现并披露了 CVE-2026-157312（CVSS 9.9）：Proxmox VE 的 spiceterm 终端模拟器以 root 运行，拥有单个容器控制台权限的用户可发送超大屏幕尺寸触发整数溢出与内存破坏，进而在宿主机上执行 root 命令。spiceterm 3.4.3 已修复（仅限 Proxmox VE 9）；已于 8 月停止支持的 VE 8 尚无修复包。截至 12 月 25 日未见野外利用报告。 观点 : 容器即多租户边界的托管场景里这是致命级漏洞，攻击门槛只需一个普通容器控制台权限。",
+    "source_root_domain": "versun.me"
+  },
+  {
+    "title": "Prehistorik 2 updated",
+    "url": "https://macsourceports.com/game/prehistorik2",
+    "date": "2026-12-26T20:46:46Z",
+    "description": "The build of Prehistorik 2 Reboot for Prehistorik 2 has been updated to version 0.4.2 of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "2027 会变好的",
+    "url": "https://re.karlbaey.top/articles/rocky-road/am-i-better-in-2026/",
+    "date": "2026-12-26T18:47:26Z",
+    "description": "2026 年终总结，但都是很久以前的事。",
+    "source_root_domain": "karlbaey.top"
+  },
+  {
+    "title": "某 AI 生图网站（R18）无限薅羊毛研究失败",
+    "url": "https://www.liesauer.net/blog/post/1075.html",
+    "date": "2026-12-26T16:56:25Z",
+    "description": "整个流程走下来发现不可行那就长话短说了。 首先这个网站是支持一键创建账号的，连注册账号时的验证码都不用破了，虽然也是最基础的数字验证码。 ![PixPin2026-12-2014-17-...",
+    "source_root_domain": "liesauer.net"
+  },
+  {
+    "title": "Heroes of Might and Magic II updated",
+    "url": "https://macsourceports.com/game/homm2",
+    "date": "2026-12-26T14:48:24Z",
+    "description": "The build of fheroes2 for Heroes of Might and Magic II has been updated to version 1.1.19 of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "\"Mac is not that similar to Linux, prof\"",
+    "url": "https://www.geedea.pro/en/article/mac-unix/",
+    "date": "2026-12-26T14:17:42Z",
+    "description": "Back in my freshman year, my C programming professor told us that one of the benefits developing on macOS is that it’s very similar to Linux. He argues that many programs written for Linux run smoothly on mac with little modification. Now I’m in my senior year and I would like to tell my professor: “Well, that’s not entirely correct.” Mac is indeed Unix-like but certainly not Linux-like. In fact, Mac and many Apple operating systems share a kernel named Darwin , which is part of the BSD family. ",
+    "source_root_domain": "geedea.pro"
+  },
+  {
+    "title": "GogoZune：为 Zune一代 30G 开发的 MacOS 原生管理软件",
+    "url": "https://luweiqing.com/gossip/GogoZune-Zune-30G-MacOS.html",
+    "date": "2026-12-26T14:04:00Z",
+    "description": "Zune一代，微软出品的古老的音乐播放器，最近几年被人认识是因为漫威电影，星爵的随身听https://github.com/sluke/gogozune/简介基于 Go 1.27+ 与 egoi...",
+    "source_root_domain": "luweiqing.com"
+  },
+  {
+    "title": "",
+    "url": "https://versun.me/tweet-2136801020248539645",
+    "date": "2026-12-26T12:27:17Z",
+    "description": "上海今天都这么冻了，竟然还不下雪！ 老天你是冻着玩我们呢 原文： X",
+    "source_root_domain": "versun.me"
+  },
+  {
+    "title": "Total Annihilation updated",
+    "url": "https://macsourceports.com/game/totalannihilation",
+    "date": "2026-12-26T12:00:43Z",
+    "description": "The build of Open Annihilation for Total Annihilation has been updated to version v0.9.12 of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "Dune II updated",
+    "url": "https://macsourceports.com/game/dune2",
+    "date": "2026-12-26T12:00:42Z",
+    "description": "The build of Dune Legacy for Dune II has been updated to version 1.0.899 of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "Call to Power II updated",
+    "url": "https://macsourceports.com/game/ctp2",
+    "date": "2026-12-26T09:15:41Z",
+    "description": "The build of Apolyton Call to Power II Source Code Project for Call to Power II has been updated to the latest code of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "Might and Magic VII: For Blood and Honor updated",
+    "url": "https://macsourceports.com/game/mightandmagic7",
+    "date": "2026-12-26T09:13:59Z",
+    "description": "The build of OpenEnroth for Might and Magic VII: For Blood and Honor has been updated to the latest code of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "Dungeon Keeper updated",
+    "url": "https://macsourceports.com/game/dungeonkeeper",
+    "date": "2026-12-26T09:12:40Z",
+    "description": "The build of KeeperFX for Dungeon Keeper has been updated to the latest code of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "Xash3D FWGS updated",
+    "url": "https://macsourceports.com/sourceport/xash3d-fwgs",
+    "date": "2026-12-26T09:04:54Z",
+    "description": "The build of Xash3D FWGS for the Half-Life series of games has been updated to the latest code of the project\\n\\nhttps://macsourceports.com/sourceport/xash3d-fwgs\\n\\n#macgaming #retrogaming #macOS #xash3d-fwgs #gaming #apple #m1 #m2 #m3 #applesilicon\\n\\n",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "Quake III: Arena updated",
+    "url": "https://macsourceports.com/game/quake3arena",
+    "date": "2026-12-26T09:01:52Z",
+    "description": "The build of Quake3e for Quake III: Arena has been updated to the latest code of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "Attention is all you need 新解",
+    "url": "https://www.ixiqin.com/2026/12/26/attention-is-all-you-need/",
+    "date": "2026-12-26T08:00:53Z",
+    "description": "前几天，跟我合租了六年 SetApp 的朋友问我：‘这玩意儿还有续费的必要吗？’作为一个 Token 近乎自由 […]",
+    "source_root_domain": "ixiqin.com"
+  },
+  {
+    "title": "最好的年终个人总结工具",
+    "url": "https://www.hecaitou.com/2026/12/the-best-year-end-review-tool.html",
+    "date": "2026-12-26T05:43:14Z",
+    "description": "我知道每次到了岁末年终，很多人就会想着给自己做个年度个人总结，回顾自己过去的这一年。然而，一想到写字这件事情，就再次拿起手机开始刷，决定把写总结这件事彻底忘记，而是在手机上去找来年的星座或者流年运程。 今年不同，如果你是一个 AI 使用者，日常生活里频繁和你的 AI 互动，那么你可能没有意识到一件事：最好的年终个人总结工具出现了，它就是你的AI。 在这一年里，还有谁比 AI 陪伴你的时间更长？还有谁比 AI 对你的问题了解得更多？还有谁比 AI 更耐心更全面地倾听了你的各种心事？还有谁比 AI 更贴近更具体更无遮掩地了解你的真实想法？ 所以事情就是这样，你只需要一行简单的话，就可以让 AI 为你生成专属于你个人的年终总结。类似： 根据过去这一年我们之间的对话，根据你对我的了解，请你帮我总结回顾一下，我在过去这一年有什么收获，个人有什么变化，生活中发生了什么重要的事，有什么难忘的瞬间，什么人什么事对我的帮助最大？展望来年，你觉得我应该注意哪些问题，我如何才能成为一个更好/更有钱/更有名/更健康/更自信......的人？最后，如果只能用一句话作为你对我的嘱托，你会说什么？ 你可以随便去构造",
+    "source_root_domain": "hecaitou.com"
+  },
+  {
+    "title": "转载：荣格阴影理论介绍",
+    "url": "https://www.hecaitou.com/2026/12/jung-shadow-dark-side-life-purpose.html",
+    "date": "2026-12-26T04:46:53Z",
+    "description": "这篇文章最近在网上很流行，作者是： @Thefishermanm 。原文是葡萄牙文，我用 AI 翻译为中文。以下是中文翻译： 在你的内心深处，住着一个你从未向任何人介绍过的人。 就是那个心怀嫉妒却面带微笑的人，那个满腔怒火却强行咽下的人，那个渴望着自己不愿承认之物、在沉默中评判他人、怀有与自身所建构的形象格格不入的念头的人。ta不会出现在照片里，不会出现在简历中，也不会出现在电梯里的寒暄中。但ta会出现在别的地方：出现在无缘无故的疲惫里，出现在对某个并没有犯下什么大错的人所发泄的过激怒火中，出现在事情刚刚开始步入正轨时偏偏发生的自我破坏里。 瑞士精神病学家卡尔·古斯塔夫·荣格（Carl Gustav Jung）给这个人起了一个名字： 阴影（a sombra） 。 这个概念说起来简单，接受起来却令人不适。所有你为了被接纳而学会隐藏、否认或压抑的东西，并不会凭空消失。它们只是被关进了心灵的地下室，依然活着，依然在起作用。荣格在1951年的著作《伊雍》（Aion）中写下一句话，精辟地概括了其中的风险：“当一种内在处境没有被意识化时，它就会在外部作为命运发生。”换句话说：你在自己身上看不见的东",
+    "source_root_domain": "hecaitou.com"
+  },
+  {
+    "title": "New Release: Fade to Black",
+    "url": "https://macsourceports.com/game/fadetoblack",
+    "date": "2026-12-26T04:46:22Z",
+    "description": "Fade to Black is the sequel to Flashback , and like a lot of sequels in the mid 90's it made the jump to 3D. You're Conrad Hart again, who gets picked up by the Morphs after…",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "在 Kindle Scribe 上安装微信读书",
+    "url": "https://blog.tjdata.site/posts/7813597.html",
+    "date": "2026-12-26T04:14:35Z",
+    "description": "2026-12-26，我在一台已经越狱、并且装好 KOReader 的 Kindle Scribe 2022 上，把微信读书书架接到墨水屏里。机器固件停在 5.19.6。当时 Amazon 上这代 Scribe 的公开固件已经到 5.20.3，连 Wi-Fi 前要避免自动升",
+    "source_root_domain": "tjdata.site"
+  },
+  {
+    "title": "森林通报",
+    "url": "https://mobius.blog/27504.html",
+    "date": "2026-12-26T02:08:15Z",
+    "description": "",
+    "source_root_domain": "mobius.blog"
+  },
+  {
+    "title": "New Release: Ultima IV: Quest of the Avatar",
+    "url": "https://macsourceports.com/game/ultima4",
+    "date": "2026-12-26T01:23:12Z",
+    "description": "Ultima IV: Quest of the Avatar came out on the Apple II in 1985 and it's the one where Richard Garriott decided the series should be about more than killing the bad guy. There isn't one…",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "",
+    "url": "https://versun.me/tweet-2136630640170954843",
+    "date": "2026-12-26T01:10:15Z",
+    "description": "我们已经开源 Bunny ，欢迎大家直接到@MiniMax_Code 体验！ https://github.com/MiniMax-AI/minimax-code — XingZhu-星筑 Mininax code 开源了！ 感谢！最近还想着要怎么复现Bunny呢，现在开源了就方便好多了！ 原文： X",
+    "source_root_domain": "versun.me"
+  },
+  {
+    "title": "SideInstaller 续签踩坑全记录：从小火箭回环被删，到 anisette 刷 36 次才登录",
+    "url": "https://zhcn.xyz/article/sideinstaller-renewal-pitfalls-guide",
+    "date": "2026-12-26T00:00:00Z",
+    "description": "真机实录：LocalDevVPN + a-Shell mini 跑新版 siboot，全程手机升 SideInstaller 2.7.1；-20970、DNS 接管、anisette 刷 36 次，坑逐个拆。",
+    "source_root_domain": "zhcn.xyz"
+  },
+  {
+    "title": "Command & Conquer: Generals updated",
+    "url": "https://macsourceports.com/game/cncgenerals",
+    "date": "2026-12-25T23:42:30Z",
+    "description": "The build of GeneralsX (for Command & Conquer: Generals) for Command & Conquer: Generals has been updated to version 1.5.2 of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "Command & Conquer: Generals - Zero Hour updated",
+    "url": "https://macsourceports.com/game/cncgeneralszh",
+    "date": "2026-12-25T23:42:29Z",
+    "description": "The build of GeneralsX (for Command & Conquer: Generals - Zero Hour) for Command & Conquer: Generals - Zero Hour has been updated to version 1.5.2 of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "科技资讯中文早报｜2026-12-26",
+    "url": "https://versun.me/tech-news-daily-2026-12-26",
+    "date": "2026-12-25T23:20:10Z",
+    "description": "值得关注 定时任务工具 Anacron 被植入后门，潜伏一年无人察觉 Matthew Garrett 披露 Linux 定时任务工具 Anacron 被植入后门约一年才被发现，已进入 Debian Testing、Ubuntu 26.10 及多个衍生发行版，最终由 Google 方面察觉。后门隐藏方式怪异，能躲过维护者 review，且为本地提权而非远程攻击。Garrett 实测中等档 LLM 一眼将补丁标记为可疑，最低档模型甚至仅靠二进制就找出了后门。 观点 : xz 之后业界设想的\"加强 review、提高信任门槛\"防线在此案中全部失效，LLM 审计可能是当下性价比最高的兜底手段。",
+    "source_root_domain": "versun.me"
+  },
+  {
+    "title": "2026，把杂活交给 AI，把日子放慢一点",
+    "url": "https://www.wangwangit.com/2026-%E6%8A%8A%E6%9D%82%E6%B4%BB%E4%BA%A4%E7%BB%99-AI-%E6%8A%8A%E6%97%A5%E5%AD%90%E6%94%BE%E6%85%A2%E4%B8%80%E7%82%B9/",
+    "date": "2026-12-25T23:18:22Z",
+    "description": "2026 年终自述：把服务器、网站和自动化全交给 AI 维护后，人力省了下来，人却在风口焦虑与“清高”质疑里停了下来。聊聊套利与做工具的分歧、世界这个草台班子、我对情商的看法，以及 2027 年安安静静做有趣实用小工具的小念头。",
+    "source_root_domain": "wangwangit.com"
+  },
+  {
+    "title": "AI 说测试通过了，然后呢？",
+    "url": "https://www.tortorse.com/archives/ai-says-tests-passed-now-what/",
+    "date": "2026-12-25T23:08:57Z",
+    "description": "屏幕上一片绿色通过，桌前的人却还在盯着看",
+    "source_root_domain": "tortorse.com"
+  },
+  {
+    "title": "Descent updated",
+    "url": "https://macsourceports.com/game/descent",
+    "date": "2026-12-25T16:03:38Z",
+    "description": "The build of DXX-Rebirth (D1X-Rebirth) for Descent has been updated to the latest code of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "Descent II updated",
+    "url": "https://macsourceports.com/game/descent2",
+    "date": "2026-12-25T16:03:37Z",
+    "description": "The build of DXX-Rebirth (D2X-Rebirth) for Descent II has been updated to the latest code of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "AI 早报 2026-12-26：苏州星钥光子8英寸硅光产线通线，一期规划年产6万片晶圆",
+    "url": "https://www.jtxyh.com/daily/2026-12-26/",
+    "date": "2026-12-25T16:00:00Z",
+    "description": "2026-12-26 AI 早报，共 8 条动态。12月26日，星钥光子在苏州高新区举行8英寸硅光产线通线仪式，并展示首片晶圆。央视新闻12月26日援引中国电子信息产业发展研究院（赛迪研究院）的数据称，中国人形机器人今年出货量占全球九成以上。美国东部时间 12 月 25 日，马斯克在 X 上进一步披露，SpaceX…",
+    "source_root_domain": "jtxyh.com"
+  },
+  {
+    "title": "VCMI updated",
+    "url": "https://macsourceports.com/sourceport/vcmi",
+    "date": "2026-12-25T12:00:37Z",
+    "description": "The build of VCMI for the Heroes of Might and Magic III series of games has been updated to version 1.8.0 of the project\\n\\nhttps://macsourceports.com/sourceport/vcmi\\n\\n#macgaming #retrogaming #macOS #vcmi #gaming #apple #m1 #m2 #m3 #applesilicon\\n\\n",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "Ultimate Lemmings updated",
+    "url": "https://macsourceports.com/sourceport/ultimatelemmings",
+    "date": "2026-12-25T12:00:36Z",
+    "description": "The build of Ultimate Lemmings for the Lemmings series of games has been updated to version v3.5 of the project\\n\\nhttps://macsourceports.com/sourceport/ultimatelemmings\\n\\n#macgaming #retrogaming #macOS #ultimatelemmings #gaming #apple #m1 #m2 #m3 #applesilicon\\n\\n",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "BattleTech: The Crescent Hawks' Revenge updated",
+    "url": "https://macsourceports.com/game/crescenthawksrevenge",
+    "date": "2026-12-25T12:00:35Z",
+    "description": "The build of Revenge Rebuild for BattleTech: The Crescent Hawks' Revenge has been updated to version 1.3.1 of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "Star Wars: X-Wing Alliance updated",
+    "url": "https://macsourceports.com/game/swxwa",
+    "date": "2026-12-25T12:00:34Z",
+    "description": "The build of OpenXWA for Star Wars: X-Wing Alliance has been updated to version v0.1.0 of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "The Elder Scrolls III: Morrowind updated",
+    "url": "https://macsourceports.com/game/morrowind",
+    "date": "2026-12-25T12:00:33Z",
+    "description": "The build of OpenMW for The Elder Scrolls III: Morrowind has been updated to version openmw-0.52.0 of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "MechWarrior 3 updated",
+    "url": "https://macsourceports.com/game/mechwarrior3",
+    "date": "2026-12-25T12:00:32Z",
+    "description": "The build of MechWarrior 3 Rebuild for MechWarrior 3 has been updated to version 1.14.0 of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "MechWarrior 3: Pirate's Moon updated",
+    "url": "https://macsourceports.com/game/mechwarrior3pm",
+    "date": "2026-12-25T12:00:31Z",
+    "description": "The build of Pirate's Moon Rebuild for MechWarrior 3: Pirate's Moon has been updated to version 1.9.1 of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "MechWarrior updated",
+    "url": "https://macsourceports.com/game/mechwarrior",
+    "date": "2026-12-25T12:00:30Z",
+    "description": "The build of MechWarrior 1 Remake for MechWarrior has been updated to version 1.7.1 of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "BattleTech: The Crescent Hawk's Inception updated",
+    "url": "https://macsourceports.com/game/crescenthawksinception",
+    "date": "2026-12-25T12:00:28Z",
+    "description": "The build of Inception RE for BattleTech: The Crescent Hawk's Inception has been updated to version 1.4.1 of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "系统边界这件事，划出来难，守住更难",
+    "url": "https://atbug.com/system-boundaries-hard-to-draw-harder-to-keep/",
+    "date": "2026-12-25T09:58:00Z",
+    "description": "最近在工作里做方案，越发觉得建一个系统最费劲的地方，是怎么把边界划出来，把语义切分清楚，再理顺跨边界的关系和数据流转。 比这更难的，是把已经划好的边界稳稳守住。不论早年的本体论和 DDD，还是这两年常提的 FDE，绕来绕去碰到的基本都是同一件事。 真正让人头疼的往往是存量系统。很多系统跟着组织架构和人员一轮轮调整，早就不知道过了多少手。 理想里的模型总是干净的，落到现实里却到处是历史包袱。 这时候你去找人确认某个边界到底怎么算，很少能拿到一句准话，听得最多的都是“大概率不会”“应该是这样”“理论上没问题”。 大家也未必是故意含糊，很多人手里本来就只剩一点模糊印象。可做方案偏偏需要一个确定的边界才能往下落。拿不到准话，方案就很难写。 往稳妥里做，处处都要防着“万一”，束手束脚，只能在理想和现实之间反复妥协。干脆按“大概率”往前推，看起来干净，迟早又会在某个不起眼的角落踩穿边界，跑出意料之外的结果。 到了那时候，拍大腿无非两种心情，要么叹口气放弃坚持，要么猛然醒悟原来真有这种例外。 就算一开始边界划得够清楚，跨界之后的数据流转也免不了有损耗，上下游对同一件事的口径很难完全对齐。 更常见的情",
+    "source_root_domain": "atbug.com"
+  },
+  {
+    "title": "圣诞节🎄",
+    "url": "https://blog.moatkon.com/posts/2026/12/25/",
+    "date": "2026-12-25T07:51:00Z",
+    "description": "昨天晚上到家之后，和媳妇视频通话，一起给小宝准备圣诞节礼物。圣诞树前几天是和小宝一起布置的。礼物是昨晚准备的。 圣诞节礼物都是妈妈精挑细选的，花了很多心思。我没有给小宝准备什么圣诞节礼物，就打打下手。妈妈给小宝准备了布鲁伊的书、巧克力糖果、软糖、巧克力球、圣诞老人苹果、美甲贴片、Pop! the Pig、Don't make dad!、Counting Mountain。准备了很多，堆成了一座小山。然后在圣诞树周围洒满了面粉，模拟下雪了，在雪上又踩了几个脚印，证明圣诞老师是来过的。总之，这一切，妈妈花了很多心思。 礼物都是小宝平时想要的，妈妈默默的记录了下来并给小宝实现了 今天早上一起来，按照约定，把小宝喊起来，告诉小宝圣诞老人来了，送了很多礼物。小宝一听就立马爬起来，外套也没有穿，就跑到客厅来看礼物。选了圣诞老人苹果，开心的跑到卧室，给奶奶看。然后就开始穿衣服。 穿完衣服，来到客厅一件一件的把礼物拆开。首先是拆了2个糖果，然后把糖果分享了一点给奶奶和我。再接着就开始拆包装好的礼物。小宝很开心，哈哈。 期间，老妈和我说，她昨天晚上和小宝吃平安夜苹果时，她觉得苹果不甜，小宝听到了之后，说",
+    "source_root_domain": "moatkon.com"
+  },
+  {
+    "title": "记忆锚点",
+    "url": "https://1900.live/post-20261225-144018-f5d217ce/",
+    "date": "2026-12-25T06:40:18Z",
+    "description": "为什么聊这个呢？因为恰好最近碰到了两个事。 锚点#歌 一是忽然一位已经很久没联系的同学忽然发了他去听周杰伦演唱会的视频，标题是【我的青春回头看了我一眼】，视频大部分是他去听演唱会的记录，结尾部分放了一些他从幼年到现在的照片，其中就有我和他的一些合影。 看到这些照片，脑子里关于那时候的画面开始闪烁，墨水绘制了一张张略微模糊的照片，也激活了我的记忆。 那时候刚高中毕业，从四川去往柳州，父母给我报了编程学校，在学校里重新认识了很多同学，也交了很多好朋友，上文提到的这位就是其中之一。 为什么说音乐是我这段记忆的锚点呢？ 那时候刚毕业的我因为在四川一直寄宿在亲戚家里，因为环境问题也没从来没有和朋友去过 KTV，性格也很怯懦腼腆，换现在的话说就是典型的 I 人。好在同学里有不少 E 人，有些年长我不上的更是像老大哥老大姐一样，时不时就周末约着大家去聚餐、KTV，刚开始不敢开口，唱的也五音不全的，在 KTV 几乎都是听别人唱，跟着喝彩鼓掌。 后来和这位同学偶然在一家游戏厅里发现了一台投币式的点歌机，类似现在的那种电影院、商场内的唱吧一样，不过环境就没那么好了，没有独立的房间，话筒、音响也都很差，好在",
+    "source_root_domain": "1900.live"
+  },
+  {
+    "title": "Rune updated",
+    "url": "https://macsourceports.com/game/rune",
+    "date": "2026-12-25T06:01:10Z",
+    "description": "The build of Open Rune for Rune has been updated to version 1.2.24 of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "垂直写作",
+    "url": "https://www.hecaitou.com/2026/12/on-niche-writing.html",
+    "date": "2026-12-25T05:55:28Z",
+    "description": "我是在写了很多年之后才知道，还有「垂直写作」一说。意思是专注于一个领域持续写作，好处是能够快速形成个人品牌，能够更容易形成专业领域影响力，能够精准做出读者群体画像便于商业化。 而我自己的做法则恰恰相反，一点都不垂直，昨天和今天的话题完全没关联，想到哪里写到哪里，也许可以称之为「摊煎饼式写作」，或者「脚踩西瓜皮式写作」，一点都没有专业性。 两种写作方式都有自己的拥趸，关于「垂直写作」的争论这些年里也一直没有停过。现在我想，随着一些垂直类账号近期纷纷宣布停更，这个争论也许可以告一段落了。 回想之前我看过的一些美国的商业写作教材，教人如何写某一种特定类型的文字，然后文字变现，比如说类型小说，比如说类型剧本。那时候我意识到，原来也存在专业写作，而这个专业和我之前理解的专业作家不同，而是把写作当做是一个行当，在这个行当里自己对号入座，选择一种特定的类型进行创作。而不是成为一个注册作家，持证写作。 现在我再来看这件事情，美国商业写作教材教的其实就是我们这边说的垂直写作，而他们那边有那么多的细分，可以倒推社会分工已经极为细密。要成为专业写作者，要成为垂直写作者，意味着现实社会里的确有那么多行当，这些",
+    "source_root_domain": "hecaitou.com"
+  },
+  {
+    "title": "Tomb Raider updated",
+    "url": "https://macsourceports.com/game/tombraider1",
+    "date": "2026-12-25T04:55:16Z",
+    "description": "The build of TRX for Tomb Raider has been updated to version 1.13 of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "Tomb Raider II updated",
+    "url": "https://macsourceports.com/game/tombraider2",
+    "date": "2026-12-25T04:55:16Z",
+    "description": "The build of TRX for Tomb Raider II has been updated to version 1.13 of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "Tomb Raider III updated",
+    "url": "https://macsourceports.com/game/tombraider3",
+    "date": "2026-12-25T04:55:16Z",
+    "description": "The build of TRX for Tomb Raider III has been updated to version 1.13 of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "Cannon Fodder updated",
+    "url": "https://macsourceports.com/game/cannonfodder",
+    "date": "2026-12-25T04:03:55Z",
+    "description": "The build of OpenFodder for Cannon Fodder has been updated to version 2.0.0-20261224 of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "Cannon Fodder 2 updated",
+    "url": "https://macsourceports.com/game/cannonfodder2",
+    "date": "2026-12-25T04:03:55Z",
+    "description": "The build of OpenFodder for Cannon Fodder 2 has been updated to version 2.0.0-20261224 of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "",
+    "url": "https://versun.me/tweet-2136293695326679362",
+    "date": "2026-12-25T02:51:22Z",
+    "description": "总算申请到了谷歌的 Loops，马上绑定 Github 用起来 提了十几个 PR，质量都很不错，非常方便 原文： X",
+    "source_root_domain": "versun.me"
+  },
+  {
+    "title": "New Release: Fallout: New Vegas",
+    "url": "https://macsourceports.com/game/falloutnv",
+    "date": "2026-12-25T02:35:18Z",
+    "description": "So the first two Fallout games were done by Black Isle Studios. I've read mixed reports as to if Black Isle was considered a separate company or if it was just the name given to one of…",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "Marry Christmas！",
+    "url": "https://mobius.blog/27479.html",
+    "date": "2026-12-25T02:07:57Z",
+    "description": "标题不是写错了，是个直钩，想看看有没有“翻译专家”前来纠正。 前几年，会有“网络纠察队”，到处截图他人的社交媒 […]",
+    "source_root_domain": "mobius.blog"
+  },
+  {
+    "title": "",
+    "url": "https://versun.me/tweet-2136268060613034154",
+    "date": "2026-12-25T01:09:30Z",
+    "description": "孩他妈：“这么冷的天，应该没啥小孩出去吧，舟舟没有玩具抢，会无聊到哭吧” 我：那这些小孩是不是还得感谢这天气😇😇 原文： X",
+    "source_root_domain": "versun.me"
+  },
+  {
+    "title": "",
+    "url": "https://versun.me/tweet-2136266079693652344",
+    "date": "2026-12-25T01:01:37Z",
+    "description": "今天才发现 Paseo 还有一个 Hub 功能，可以部署在公网的服务器上，运行在 daemons 上层，可以与团队共享 Agents，可接收公共 Webhook、处理团队访问权限并运行多租户环境，本地不受影响，实现非常优雅 https://paseo.sh/hub 原文： X",
+    "source_root_domain": "versun.me"
+  },
+  {
+    "title": "「我先下了，明天聊」",
+    "url": "https://www.linggandianbo.com/newsletter-145/",
+    "date": "2026-12-25T01:00:00Z",
+    "description": "同样是晚睡一个小时，哪一晚你愿意再过一遍？｜灵感电波 #145",
+    "source_root_domain": "linggandianbo.com"
+  },
+  {
+    "title": "Quake 4 updated",
+    "url": "https://macsourceports.com/game/quake4",
+    "date": "2026-12-25T00:44:33Z",
+    "description": "The build of openQ4 for Quake 4 has been updated to version v0.16.0 of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "科技爱好者周刊（第 425 期）：数学末日",
+    "url": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-425.html",
+    "date": "2026-12-25T00:21:46Z",
+    "description": "这里记录每周值得分享的科技内容，周五发布。 本杂志 开源 ，欢迎 投稿 。另有 《谁在招人》 服务，发布程序员招聘信息。合作请 邮件联系 （yifeng.ruan@gmail.com）。 封面图 成都新建成的一个社区公园，取名为\"墙墙猫公园\"，原因是以前这块空地上，经常有小朋友玩躲猫猫游戏。（ via ） 数学末日 上周，网上出现了一个叫做\" 数学末日 \"的网站。 它很简单，页面展示了一个 10 x 10 的方格图。 这些方格代表了2026年年初人类没有解决的最难的100道数学难题。现在是年底，一年过去了，多少道题已经解决了？ 网页上写得很清楚， 46道 ！ 你能相信吗，2026年一年人类未解的数学难题少了近50%。 这些都是历史上最难的数学题，否则不会留到现在。如果能够解决它们，那么其他题目就更不在话下了。 原因自然就是 AI。在图中，咖啡色方块代表是 AI 证明的，蓝色方块是 AI + 人共同证明的，咖啡色 + 蓝色方块代表有多篇证明论文，既有 AI 提交的，又有 AI + 人共同署名提交的。黑色方块代表是人类证明的，剩下的浅色方块代表还未解决。 仔细看，图里只有一个黑色方块！ 4",
+    "source_root_domain": "feedburner.com"
+  },
+  {
+    "title": "2026年年终总结",
+    "url": "https://7gugu.com/index.php/2026/12/25/2026%e5%b9%b4%e5%b9%b4%e7%bb%88%e6%80%bb%e7%bb%93/",
+    "date": "2026-12-25T00:14:00Z",
+    "description": "今年什么做得好？ 定居深圳了！ 去年年底拍的板，然后年初装修，年中入伙，算是常驻深圳了。而且朋友们也陆续的往深 … 继续阅读 “2026年年终总结”",
+    "source_root_domain": "7gugu.com"
+  },
+  {
+    "title": "Memos #2026-12-24",
+    "url": "https://blog.itaober.com/memos/memo_20261224151723_7fqpt1",
+    "date": "2026-12-25T00:00:00Z",
+    "description": "23:19 平时额度不够用会焦虑，这周额度用不完也焦虑... 双倍用量把我的 token 阈值都拉高了...",
+    "source_root_domain": "itaober.com"
+  }
+]

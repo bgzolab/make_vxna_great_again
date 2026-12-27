@@ -27,10 +27,14 @@ Blocked domains are skipped during fetch and excluded from README and status out
 
 | Date | Title | Summary |
 | --- | --- | --- |
+| 2026-12-27 | [≡ 026｜该不该对 AI 抱以悲观？](https://mobius.blog/27511.html) | 这周发了一篇非常非常短的文章——《写一封信的技巧是什么？》，起因是很多人被一封由 AI 写的信感动到——说实话 […] |
+| 2026-12-27 | [装完 ego lite 只是开始：在 Mac 上重度跑 2 个月多 Agent 自动化后，我踩出的 4 个深坑与 L0–L5 分层架构](https://blog.7caifei.com/2026/12/f81274e05afe) | 从「装好 ego lite + 贴 5 条规则」的蜜月期往后走两个月：记录在一台 Mac 上同时运行 4 套 AI 宿主并独立开发 Aion、OneJot 时踩到的 4 次真实翻车（窗口消失、isTrusted 风控反转、26 KB 规则截断、定时任务与后台内存冲突），以及最后稳定下来的 L0–L5… |
+| 2026-12-26 | [科技资讯中文早报｜2026-12-27](https://versun.me/tech-news-daily-2026-12-27) | 值得关注 Proxmox VE 控制台漏洞：容器用户可在宿主机上以 root 执行命令 StepSecurity 复现并披露了 CVE-2026-157312（CVSS 9.9）：Proxmox VE 的 spiceterm 终端模拟器以 root 运行，拥有单个容器控制台权限的用户可发送超大屏幕尺… |
 | 2026-12-26 | [Prehistorik 2 updated](https://macsourceports.com/game/prehistorik2) | The build of Prehistorik 2 Reboot for Prehistorik 2 has been updated to version 0.4.2 of the project |
 | 2026-12-26 | [2027 会变好的](https://re.karlbaey.top/articles/rocky-road/am-i-better-in-2026/) | 2026 年终总结，但都是很久以前的事。 |
 | 2026-12-26 | [某 AI 生图网站（R18）无限薅羊毛研究失败](https://www.liesauer.net/blog/post/1075.html) | 整个流程走下来发现不可行那就长话短说了。 首先这个网站是支持一键创建账号的，连注册账号时的验证码都不用破了，虽然也是最基础的数字验证码。 ![PixPin2026-12-2014-17-... |
 | 2026-12-26 | [Heroes of Might and Magic II updated](https://macsourceports.com/game/homm2) | The build of fheroes2 for Heroes of Might and Magic II has been updated to version 1.1.19 of the project |
+| 2026-12-26 | ["Mac is not that similar to Linux, prof"](https://www.geedea.pro/en/article/mac-unix/) | Back in my freshman year, my C programming professor told us that one of the benefits developing on macOS is that it’s very similar to Linux. He argue… |
 | 2026-12-26 | [GogoZune：为 Zune一代 30G 开发的 MacOS 原生管理软件](https://luweiqing.com/gossip/GogoZune-Zune-30G-MacOS.html) | Zune一代，微软出品的古老的音乐播放器，最近几年被人认识是因为漫威电影，星爵的随身听https://github.com/sluke/gogozune/简介基于 Go 1.27+ 与 egoi... |
 | 2026-12-26 | [](https://versun.me/tweet-2136801020248539645) | 上海今天都这么冻了，竟然还不下雪！ 老天你是冻着玩我们呢 原文： X |
 | 2026-12-26 | [Total Annihilation updated](https://macsourceports.com/game/totalannihilation) | The build of Open Annihilation for Total Annihilation has been updated to version v0.9.12 of the project |
@@ -227,21 +231,6 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-20 | [Memos #2026-12-19](https://blog.itaober.com/memos/memo_20261219094117_crxj4o) | 17:42 降温后来上这么一份肠粉加牛腩面，再喝上这么一杯免费的热豆浆（假装有图），享受。 22:36 好笑！ #我叫刘振东 |
 | 2026-12-20 | [Weekly Issue-《消逝的韩光》](https://zdyxry.github.io/2026/12/20/Weekly-Issue-TBD/) | 文章 技术 Some weird things about chips: part 1 and decompress it, you’ll see the following deviceProperties : Python docstring for detect_arch (): uses t… |
 | 2026-12-20 | [我的交易系统 v9B](https://www.bmpi.dev/self/my-trading-system-v9b/) | 11 月 2 日，我刚买了一笔半导体 ETF。第二天开盘前，自己写的程序通知我清仓。从一张 Excel 仓位表到今天的交易系统 v9B，花了十年，有些问题还是等真金白银投进去才碰到。 |
-| 2026-12-19 | [科技资讯中文早报｜2026-12-20](https://versun.me/tech-news-daily-2026-12-20) | 值得关注 Anthropic 预告下一代 Opus 封锁预训练研究并设内部豁免，开发者以“去 Claude 许可”和退订运动回应 |
-| 2026-12-19 | [苏苏2027践行清单（2026.12.19）](https://blog.brmys.cn/practice-2027) | 关联主题:: 同级:: 2026-12-19_星期六 下一级:: 1、不要视图通过学习回避问题的解决 问自己，我的学习是在解决问题，还是在回避问题的解决？ 如果是解决问题，那么问题是什么？以及交付物事是什么？ 如果回答不上来，就是在回避。 2、不要沉迷于二阶工作 二阶工作，就是为真正工作做准备的工作… |
-| 2026-12-19 | [AI 早报 2026-12-20：《金融时报》：OpenAI 潜在贷款方要求缩短芯片抵押贷款期限，最短至 3 年](https://www.jtxyh.com/daily/2026-12-20/) | 2026-12-20 AI 早报，共 6 条动态。英国《金融时报》12 月 20 日援引知情人士报道，随着贷款方对 OpenAI 信用状况的担忧加剧，有意提供更多贷款的机构在近期谈判中提出，将芯片抵押融资期限从通常的 5 年缩至最短 3 年。美国得克萨斯州州长办公室当地时间 12 月 18… |
-| 2026-12-19 | [完美邮箱宣布停止运营](https://www.mailer.su/article/perfect-world-mail-sunset/) | 完美世界旗下的个人电子邮件服务「完美邮箱」宣布将于 2027 年 1 月 18 日停止运营, 数据请求受理期限最后截止为 2027 年 3 月 18 日. |
-| 2026-12-19 | [周末流水账 1219](https://blog.solazy.me/20261219/) | 周末愉快 |
-| 2026-12-19 | [esp32 cyd LoRa模块通信 DX-LR22-433T22D](https://dsx2016.com/esp32-cyd-rola-module-communication-dx-lr22-433t22d/) | cyd LoRa 使用2个cyd 2.8寸来做屏幕显示的消息发送和接收 使用DX-LR22-433T22D L... esp32 cyd LoRa模块通信 DX-LR22-433T22D 最先出现在 大师兄2016 。 |
-| 2026-12-19 | [12月读书](https://1900.live/12yue-du-shu/) | Photo by Gülfer ERGİN / Unsplash Amber琥珀，是一个依然做的一个全新社区式结构的博客聚合站点，入驻的博主可以将博客的文章、Notes一键同步至琥珀，站点配色优雅，功能齐全，最近还增加了许多有意思的小玩意儿，比如集邮和月度同题共创。 这个月的共创主题是你读过的书，这… |
-| 2026-12-19 | [οὐροβόρος:0](https://mobius.blog/26960.html) | “我找到了！找到密码了！我终于能救你出来了！”声音，是从他面前的那扇沉闷的铁门穿透而来的，他在这里已经被困 3 […] |
-| 2026-12-19 | [一起震惊瘫坐](https://www.hecaitou.com/2026/12/slumping-in-shock-together.html) | 朋友们，昨天晚上我对着麦克风打了一个饱嗝，GPT-6.3 Astra就立即判断出前天晚上我是在哪一家餐厅吃的饭--- 这是我编的段子，单纯是因为这几天在网上看到太多「震惊瘫坐」体小作文之后的自然反应。什么「请 GPT- 6.3 Astra 帮我整理了一下论文，看到结果时我整个人都震惊了，瘫坐在椅子里… |
-| 2026-12-19 | [AI是所有人的许愿神灯吗？](https://1900.live/aishi-suo-you-ren-de-xu-yuan-shen-deng-ma/) | Photo by Fethi Benattallah / Unsplash 我一直想把我的个人博客打造成我的个人分享的汇总站，但是以前苦于技术不过关而没法实现。 不过得益于AI的急速迭代，从以前的Chat到现在的agent编排工具搭配各种harness，程序的迭代、开发已经逐渐向许愿机靠拢，即便你对… |
-| 2026-12-19 | [New Release: Syndicate](https://macsourceports.com/game/syndicate) | In Syndicate , corporations have replaced governments and you're running one of them, which tells you right away that you're not the good guy. Bullfro… |
-| 2026-12-19 | [职场上的霸凌式提问](https://blog.est.im/2026/stderr-39) | 几起破事 一个是甲跑来问：”这个能导出A么“，一顿排查之后，”用B工具”，给出方法。然后继续问“那C也能扫出来么？”，然后又一顿操作，又成功给了步骤；继续追问“那A+B+C，配合D关键词+AI是不是就能做了”，是啊，就能跑通了。 然后高潮来了：“你帮我做了吧” 我：？？？？？？ 怎么说呢，这件事需要… |
-| 2026-12-19 | [](https://versun.me/tweet-2134088541357678609) | 🚨 OPEN MODEL ALERT 🚨 1/ muse glimmer 1.5 is here as our next open model! same 30b architecture as glimmer 1.0, but with a massive leap in performance.… |
-| 2026-12-19 | [你的博客值多少钱？Blog Worth](https://liudon.com/posts/blog-worth/) | 借助 AI 做了个开源的博客估价工具 Blog Worth：输入博客网址，基于公开写作数据估算身价，支持双人对战与排行榜。 |
-| 2026-12-19 | [如何从苹果官网购买美区礼品卡](https://razeen.me/posts/how-to-buy-us-apple-gift-card/) | 分享在支付宝 Pockyt 长期处于补货中的情况下，如何直接通过苹果官网使用信用卡或 Apple Pay 购买美区苹果礼品卡的步骤，包括邮箱填写、游客结算、遇到 404 页面排查及免税地址填写等实操说明。 |
 
 ## Vibe Coding
 
