@@ -27,11 +27,15 @@ Blocked domains are skipped during fetch and excluded from README and status out
 
 | Date | Title | Summary |
 | --- | --- | --- |
+| 2026-12-27 | [逆向、破解和AI安全模型](https://elmagnifico.tech/2026/12/28/DeepSeek-Security-Daybreak/) | Foreword 新的模型写代码确实越来越好用了，但是逆向、破解这方面越来越难用，经常不响应。 上次 逆向UU远程 ，我只是想知道帧率、码率这两个数是从哪里来的，前前后后用了好几个Agent。特别是GPT 6.3，刚看了一眼代码，直接给我弹了个Daybreak出来。我当时还怀疑是客户端给我拦了，毕竟… |
+| 2026-12-27 | [#97 NGH 更新：一种新的游戏评分形式](https://fenx.work/game-journey-score/) | 横看成岭侧成峰，甘苦尽在折线中 |
+| 2026-12-27 | [](https://versun.me/tweet-2137179546189500760) | 我的小鹏 P7+ 的智驾最近升级到了 VLA2.0 蒸馏版，开了一段时间，感觉提升非常大 第一次觉得智驾开得比我好，跟车和变道还有刹车都非常丝滑， 特别是并道汇入和插队的时机把握得比我还准，在之前我都要手动并道汇入的，因为怕被骂，现在交给智驾，也怕被骂，每次都觉得"这也行，牛批" 原文： X |
 | 2026-12-27 | [不邀功的洗车店](https://blog.solazy.me/20261227/) | 今天简单分享一下昨天的洗车经历 |
 | 2026-12-27 | [Quetoo updated](https://macsourceports.com/game/quetoo) | The build of Quetoo has been updated to version v1.0.155 of the project |
 | 2026-12-27 | [Total Annihilation updated](https://macsourceports.com/game/totalannihilation) | The build of Open Annihilation for Total Annihilation has been updated to version v0.9.13 of the project |
 | 2026-12-27 | [Battle Isle 4: Incubation updated](https://macsourceports.com/game/incubation) | The build of Incubation for Battle Isle 4: Incubation has been updated to version v0.1.10 of the project |
 | 2026-12-27 | [Dune II updated](https://macsourceports.com/game/dune2) | The build of Dune Legacy for Dune II has been updated to version 1.0.901 of the project |
+| 2026-12-27 | [解决 AI 协作下的前端工程治理：代码结构、中文排版以及多语言 JSON 检查](https://chengpeiquan.com/article/frontend-engineering-governance-with-ai) | 先说大前提，就是最近大半年，在 AI 写代码普及之后，团队里的分工变化太太太大了…… 合作方式的演变 像我以前本来就参与过产品设计和全栈开发，现在的日常是除了做前端，也兼顾了几个项目的后端和产品工作，当然我手里也分了一些工作出去，像原本需要我做的 UI 视觉效果，现在也交给了合作的设计师。 现在 A… |
 | 2026-12-27 | [Might and Magic VII: For Blood and Honor updated](https://macsourceports.com/game/mightandmagic7) | The build of OpenEnroth for Might and Magic VII: For Blood and Honor has been updated to the latest code of the project |
 | 2026-12-27 | [Dungeon Keeper updated](https://macsourceports.com/game/dungeonkeeper) | The build of KeeperFX for Dungeon Keeper has been updated to the latest code of the project |
 | 2026-12-27 | [Quake III: Arena updated](https://macsourceports.com/game/quake3arena) | The build of ioquake3 for Quake III: Arena has been updated to the latest code of the project |
@@ -48,6 +52,7 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-26 | [Prehistorik 2 updated](https://macsourceports.com/game/prehistorik2) | The build of Prehistorik 2 Reboot for Prehistorik 2 has been updated to version 0.4.2 of the project |
 | 2026-12-26 | [2027 会变好的](https://re.karlbaey.top/articles/rocky-road/am-i-better-in-2026/) | 2026 年终总结，但都是很久以前的事。 |
 | 2026-12-26 | [某 AI 生图网站（R18）无限薅羊毛研究失败](https://www.liesauer.net/blog/post/1075.html) | 整个流程走下来发现不可行那就长话短说了。 首先这个网站是支持一键创建账号的，连注册账号时的验证码都不用破了，虽然也是最基础的数字验证码。 ![PixPin2026-12-2014-17-... |
+| 2026-12-26 | [AI 早报 2026-12-27：谷歌给 Gemini 加密码分析防护：禁止用模型破解广泛使用的加密体系](https://www.jtxyh.com/daily/2026-12-27/) | 2026-12-27 AI 早报，共 13 条动态。12月27日，Google DeepMind 宣布在最新 Gemini 模型 Carbon 和 Neon 上开始上线专门的密码分析防护，拦截三类请求：破解广泛使用的加密方案、削弱密码学依赖的困难性假设，以及用缩小计算复杂度类别差距的方式影响密码安全… |
 | 2026-12-26 | [Typora主题自定义](https://elmagnifico.tech/2026/12/27/Typora-Blog-Theme/) | Foreword 当年从Atom换到 Typora ，有一个原因就是Atom写个Markdown，还得分半个屏幕出来预览，Typora直接就能看到效果了。 之前还用过一些别人的主题，试了一下发现，审美严重有点问题，那主题看着花里胡哨，用起来哪哪细节都不达标，很是难受，最后一直用的Github的主题… |
 | 2026-12-26 | [精益验证跑了好几次都没结果，我才发现归因很重要](https://koukyo.site/posts/lean-validation-attribution/) | 用 Kutt + Tally.so 做了几次精益验证，文章有几百阅读，表单却一个订阅都没有。我分不清是需求不行还是数据不对，于是把表单换成自建的，接上了 Umami。 |
 | 2026-12-26 | [忙忙碌碌的年底](https://blog.solazy.me/20261226/) | 忙碌过后的空虚，就只想躺尸 |
@@ -74,6 +79,7 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-25 | [Descent updated](https://macsourceports.com/game/descent) | The build of DXX-Rebirth (D1X-Rebirth) for Descent has been updated to the latest code of the project |
 | 2026-12-25 | [Descent II updated](https://macsourceports.com/game/descent2) | The build of DXX-Rebirth (D2X-Rebirth) for Descent II has been updated to the latest code of the project |
 | 2026-12-25 | [AI 早报 2026-12-26：苏州星钥光子8英寸硅光产线通线，一期规划年产6万片晶圆](https://www.jtxyh.com/daily/2026-12-26/) | 2026-12-26 AI 早报，共 8 条动态。12月26日，星钥光子在苏州高新区举行8英寸硅光产线通线仪式，并展示首片晶圆。央视新闻12月26日援引中国电子信息产业发展研究院（赛迪研究院）的数据称，中国人形机器人今年出货量占全球九成以上。新紫光集团12月26日宣布，旗下智遨通的「天胜一号」已于1… |
+| 2026-12-25 | [圣诞快乐](https://blog.solazy.me/20261225/) | Merry Christmas |
 | 2026-12-25 | [VCMI updated](https://macsourceports.com/sourceport/vcmi) | The build of VCMI for the Heroes of Might and Magic III series of games has been updated to version 1.8.0 of the project\n\nhttps://macsourceports.com… |
 | 2026-12-25 | [Ultimate Lemmings updated](https://macsourceports.com/sourceport/ultimatelemmings) | The build of Ultimate Lemmings for the Lemmings series of games has been updated to version v3.5 of the project\n\nhttps://macsourceports.com/sourcepo… |
 | 2026-12-25 | [BattleTech: The Crescent Hawks' Revenge updated](https://macsourceports.com/game/crescenthawksrevenge) | The build of Revenge Rebuild for BattleTech: The Crescent Hawks' Revenge has been updated to version 1.3.1 of the project |
