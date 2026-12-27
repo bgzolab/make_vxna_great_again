@@ -1,5 +1,12 @@
 [
   {
+    "title": "科技资讯中文早报｜2026-12-28",
+    "url": "https://versun.me/tech-news-daily-2026-12-28",
+    "date": "2026-12-27T23:19:24Z",
+    "description": "值得关注 Google DeepMind 为 Gemini 部署密码分析专项防护 Google DeepMind 宣布在最新 Gemini 模型（Carbon、Neon）上线专用防护，禁止用模型破解广泛使用的加密方案或削弱其硬度假设，并更新生成式 AI 禁用政策。背景是 NSA、CISA 等本月敦促加速迁移到后量子加密，AI 正在加速密码分析风险。官方称已尽量收窄误伤，防御性安全工作、后量子迁移和教学研究不受影响。 观点 : 前沿实验室把密码分析列为与 CBRN 同级的管控能力，等于承认 AI 破解现实加密的威胁已进入工程时间表。",
+    "source_root_domain": "versun.me"
+  },
+  {
     "title": "逆向、破解和AI安全模型",
     "url": "https://elmagnifico.tech/2026/12/28/DeepSeek-Security-Daybreak/",
     "date": "2026-12-27T16:00:00Z",
