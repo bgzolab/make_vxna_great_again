@@ -1,0 +1,387 @@
+[
+  {
+    "title": "Vectoroids updated",
+    "url": "https://macsourceports.com/game/vectoroids",
+    "date": "2026-12-28T04:32:33Z",
+    "description": "The build of Vectoroids has been updated to the latest code of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "Prehistorik 2 updated",
+    "url": "https://macsourceports.com/game/prehistorik2",
+    "date": "2026-12-28T03:53:39Z",
+    "description": "The build of Prehistorik 2 Reboot for Prehistorik 2 has been updated to version 0.5.0 of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "GemRB updated",
+    "url": "https://macsourceports.com/sourceport/gemrb",
+    "date": "2026-12-28T03:51:55Z",
+    "description": "The build of GemRB for the Infinity Engine series of games has been updated to version v0.9.6 of the project\\n\\nhttps://macsourceports.com/sourceport/gemrb\\n\\n#macgaming #retrogaming #macOS #gemrb #gaming #apple #m1 #m2 #m3 #applesilicon\\n\\n",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "嘴毒的人，往往心最善",
+    "url": "https://blog.solazy.me/20261228/",
+    "date": "2026-12-28T03:00:00Z",
+    "description": "今天想要聊聊关于别人说我很刻薄这件事儿",
+    "source_root_domain": "solazy.me"
+  },
+  {
+    "title": "真好笑，现在的喜剧不让人笑了",
+    "url": "https://mobius.blog/27533.html",
+    "date": "2026-12-28T01:30:00Z",
+    "description": "不知道从什么时候开始，喜剧得让人“流眼泪”，已经成了一种“高级”的评判机制。喜剧不仅仅得用来看懂，现在还得有一 […]",
+    "source_root_domain": "mobius.blog"
+  },
+  {
+    "title": "Prehistorik updated",
+    "url": "https://macsourceports.com/game/prehistorik",
+    "date": "2026-12-28T01:17:24Z",
+    "description": "The build of Olduvai for Prehistorik has been updated to version 0.9.13 of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "大脑充血 Vol.107：Everything is or will be broken",
+    "url": "https://www.geedea.pro/weekly/107/",
+    "date": "2026-12-28T01:15:22Z",
+    "description": "在隆冬，我意识到下一个夏天只会变得更糟。 我说了「不」 ℹ️ The Year I Said No People that have bought into the AI hype (especially the critical-hypist), will concoct the most asine reasons for why AI is “so powerful”. It’s so incredibly exhausting. But, the worst part is that AI users cannot respect a no, cannot respect boundaies, and cannot. stop. fucking. lying. to. you. 那些完全相信了 AI 炒作的人（尤其是最关键的炒作者）会编造最愚蠢的理由解释 AI 为什么“那么强大”。真是太累人了。但是，最坏的部分是 AI 用户不懂得尊重“不”字，不懂得尊重边界，而且不懂得，停止，对你，撒谎。 对某种事物的极度狂热会让人忘记最基本的礼仪。不就是不，我不想用大语言模型，我有自己的原因",
+    "source_root_domain": "geedea.pro"
+  },
+  {
+    "title": "Memos #2026-12-27",
+    "url": "https://blog.itaober.com/memos/memo_20261227154227_khirm8",
+    "date": "2026-12-28T00:00:00Z",
+    "description": "23:43 澳门一日游",
+    "source_root_domain": "itaober.com"
+  },
+  {
+    "title": "软件开发进入黑暗森林时代",
+    "url": "https://gaoyu.me/blog/37-app-mode-is-dead",
+    "date": "2026-12-28T00:00:00Z",
+    "description": "人人都隐忍着不发demo，像猎人一样等待着别人暴露。",
+    "source_root_domain": "gaoyu.me"
+  },
+  {
+    "title": "科技资讯中文早报｜2026-12-28",
+    "url": "https://versun.me/tech-news-daily-2026-12-28",
+    "date": "2026-12-27T23:19:24Z",
+    "description": "值得关注 Google DeepMind 为 Gemini 部署密码分析专项防护 Google DeepMind 宣布在最新 Gemini 模型（Carbon、Neon）上线专用防护，禁止用模型破解广泛使用的加密方案或削弱其硬度假设，并更新生成式 AI 禁用政策。背景是 NSA、CISA 等本月敦促加速迁移到后量子加密，AI 正在加速密码分析风险。官方称已尽量收窄误伤，防御性安全工作、后量子迁移和教学研究不受影响。 观点 : 前沿实验室把密码分析列为与 CBRN 同级的管控能力，等于承认 AI 破解现实加密的威胁已进入工程时间表。",
+    "source_root_domain": "versun.me"
+  },
+  {
+    "title": "逆向、破解和AI安全模型",
+    "url": "https://elmagnifico.tech/2026/12/28/DeepSeek-Security-Daybreak/",
+    "date": "2026-12-27T16:00:00Z",
+    "description": "Foreword 新的模型写代码确实越来越好用了，但是逆向、破解这方面越来越难用，经常不响应。 上次 逆向UU远程 ，我只是想知道帧率、码率这两个数是从哪里来的，前前后后用了好几个Agent。特别是GPT 6.3，刚看了一眼代码，直接给我弹了个Daybreak出来。我当时还怀疑是客户端给我拦了，毕竟思考过程都闪出来了，我已经看到他准备干活了。 后来翻了一下 GPT-6.3 Astra的System Card ，里面有一节 2.2.4.2 Misuse Monitoring 。除了模型本身会拒答，OpenAI还有一套独立的 安全检查 。 GPT还在生成回答的时候，分类器就能根据模型内部的激活值判断接下来的内容有没有风险，必要时会暂停输出，交给另一个模型审核。审核通过了就接着输出，否则直接中断。 Daybreak 前几天给 Redmi K20 Pro修FIDO扫码 ，就是为了申请Daybreak。 当时在电脑上登记通行密钥，拿手机一扫二维码，小米密码管理就闪退。好不容易把这个问题解决了，后面还有生物识别。我这里需要国外的身份证或者驾驶证，还得现场拍照，暂时搞不定。 Codex里也有个 Da",
+    "source_root_domain": "elmagnifico.tech"
+  },
+  {
+    "title": "#97 NGH 更新：一种新的游戏评分形式",
+    "url": "https://fenx.work/game-journey-score/",
+    "date": "2026-12-27T13:47:01Z",
+    "description": "横看成岭侧成峰，甘苦尽在折线中",
+    "source_root_domain": "fenx.work"
+  },
+  {
+    "title": "",
+    "url": "https://versun.me/tweet-2137179546189500760",
+    "date": "2026-12-27T13:31:25Z",
+    "description": "我的小鹏 P7+ 的智驾最近升级到了 VLA2.0 蒸馏版，开了一段时间，感觉提升非常大 第一次觉得智驾开得比我好，跟车和变道还有刹车都非常丝滑， 特别是并道汇入和插队的时机把握得比我还准，在之前我都要手动并道汇入的，因为怕被骂，现在交给智驾，也怕被骂，每次都觉得\"这也行，牛批\" 原文： X",
+    "source_root_domain": "versun.me"
+  },
+  {
+    "title": "不邀功的洗车店",
+    "url": "https://blog.solazy.me/20261227/",
+    "date": "2026-12-27T12:40:00Z",
+    "description": "今天简单分享一下昨天的洗车经历",
+    "source_root_domain": "solazy.me"
+  },
+  {
+    "title": "Quetoo updated",
+    "url": "https://macsourceports.com/game/quetoo",
+    "date": "2026-12-27T12:00:36Z",
+    "description": "The build of Quetoo has been updated to version v1.0.155 of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "Total Annihilation updated",
+    "url": "https://macsourceports.com/game/totalannihilation",
+    "date": "2026-12-27T12:00:35Z",
+    "description": "The build of Open Annihilation for Total Annihilation has been updated to version v0.9.13 of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "Battle Isle 4: Incubation updated",
+    "url": "https://macsourceports.com/game/incubation",
+    "date": "2026-12-27T12:00:34Z",
+    "description": "The build of Incubation for Battle Isle 4: Incubation has been updated to version v0.1.10 of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "Dune II updated",
+    "url": "https://macsourceports.com/game/dune2",
+    "date": "2026-12-27T12:00:33Z",
+    "description": "The build of Dune Legacy for Dune II has been updated to version 1.0.901 of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "解决 AI 协作下的前端工程治理：代码结构、中文排版以及多语言 JSON 检查",
+    "url": "https://chengpeiquan.com/article/frontend-engineering-governance-with-ai",
+    "date": "2026-12-27T10:10:00Z",
+    "description": "先说大前提，就是最近大半年，在 AI 写代码普及之后，团队里的分工变化太太太大了…… 合作方式的演变 像我以前本来就参与过产品设计和全栈开发，现在的日常是除了做前端，也兼顾了几个项目的后端和产品工作，当然我手里也分了一些工作出去，像原本需要我做的 UI 视觉效果，现在也交给了合作的设计师。 现在 AI 确实牛逼，但做 UI 这块一直不太行，当然这肯定不是说那种很几把炫酷的开源项目的 UI，那种按作者的意思，差不多到位了就可以算合格，根本没有问题，像我自己的开源项目我也觉得很满意，反正自我感觉良好，而且也没有人卡我的验收。 但现在遇到的问题是公司的商业项目，这种有设计师介入的情况下，输出 Figma 设计稿给 Web、App 开发去让 AI 输出界面，虽然看着还行，但走查起来很多细节总是对不齐，最后还是得花不少时间反复去调。特别是有时候穿插了一点点小改版，设计师又没特别标注的话，作为开发拿到手根本不知道这里改过，成了“只有当事人自己清楚”的改版。 所以呢，反正设计师本身有审美，也最清楚自己想要什么效果、改了哪些细节，所以现在就演变成了由他们自己拉仓库代码，先 Vibe Coding 把视",
+    "source_root_domain": "chengpeiquan.com"
+  },
+  {
+    "title": "Might and Magic VII: For Blood and Honor updated",
+    "url": "https://macsourceports.com/game/mightandmagic7",
+    "date": "2026-12-27T09:08:32Z",
+    "description": "The build of OpenEnroth for Might and Magic VII: For Blood and Honor has been updated to the latest code of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "Dungeon Keeper updated",
+    "url": "https://macsourceports.com/game/dungeonkeeper",
+    "date": "2026-12-27T09:07:50Z",
+    "description": "The build of KeeperFX for Dungeon Keeper has been updated to the latest code of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "Quake III: Arena updated",
+    "url": "https://macsourceports.com/game/quake3arena",
+    "date": "2026-12-27T09:02:23Z",
+    "description": "The build of ioquake3 for Quake III: Arena has been updated to the latest code of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "Tomb Raider updated",
+    "url": "https://macsourceports.com/game/tombraider1",
+    "date": "2026-12-27T09:02:05Z",
+    "description": "The build of OpenLara for Tomb Raider has been updated to the latest code of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "",
+    "url": "https://versun.me/tweet-2137106152945311860",
+    "date": "2026-12-27T08:39:47Z",
+    "description": "用AI做游戏不知道选什么风格？来看看顶级游戏美学（四） 这期更是心旷神怡！！完整版合集：https://gamedesignmap.com/ — 诺鸭船长3 这个网站不错，游戏设计美学合集 原文： X",
+    "source_root_domain": "versun.me"
+  },
+  {
+    "title": "她该不该买车：我的思路",
+    "url": "https://www.hecaitou.com/2026/12/should-she-buy-a-car-my-thought-process.html",
+    "date": "2026-12-27T06:10:22Z",
+    "description": "在网上看到一个毕业不久的妹子，正兴高采烈地向大家汇报自己刚拿到的「大结果」：毕业三年半，攒了 14 万。然后她说自己想用这笔钱去买一辆电车，准备办无息分期，此外家里人说也打算支持她 2 万块。 问：现在买好，还是等明年买新款？ 我随手回答了一句：不要买车！不要买车！不要买车！ 很快就有网友来批评我，人家要买车，你非说别买，别人买不买车关你毛事。也有网友来问我，为什么会那么说，想知道我的理由。于是我就回复了一段话： 「 毕业三年半的这 14 万，不是 14 万人民币，而是她可能实现的未来所需的基础。这 14 万一旦变成一辆车子，那就每天在贬值，只是一堆塑料和钢铁。与此同时，她却没有了放手一搏的底气，还要还贷。这怎么都不是一笔划算的交易。 换一个角度，简单来说：假设新车是 20 万，她好容易买下来，上车，开了 50 米，下车。这时候这车就是二手车，即便立即卖掉也要打九折。也就是说，2 万块钱没了。但 2 万块钱打车坐地铁，可以花多久？ 别忘了，她有 14 万，去了 2 万还有 12 万。这笔钱够她转行的空档期花销，够她学一门新技能达到一定水平，够她去好几个国家旅行，够她养一门爱好…… 而她",
+    "source_root_domain": "hecaitou.com"
+  },
+  {
+    "title": "UZDoom updated",
+    "url": "https://macsourceports.com/sourceport/uzdoom",
+    "date": "2026-12-27T05:20:00Z",
+    "description": "The build of UZDoom for the DOOM engine series of games has been updated to version 5.0.5 of the project\\n\\nhttps://macsourceports.com/sourceport/uzdoom\\n\\n#macgaming #retrogaming #macOS #uzdoom #gaming #apple #m1 #m2 #m3 #applesilicon\\n\\n",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "推迟七年的死亡",
+    "url": "https://www.geedea.pro/fiction/seven-years-too-late/",
+    "date": "2026-12-27T05:16:56Z",
+    "description": "雨夜，无星，风声喧嚣，雷声渐起。 女人打着一把黑色的伞进入医院，提着已经被水浸湿了一半儿的布袋。她的袜子打湿了，每走一步都会有水从鞋垫里浸出来。值班的护士投来关心的目光，微笑得很克制。 走廊灯光昏暗，散发着药和消毒水的味道。女人走到尽头的一间房，灯是关着的，她摸索着找到了开关，拉开了一张床的帘子，床上的男人静静地躺着。女人放下袋子，拍了拍男人的右手，男人才察觉到她来了。男人抬起两根手指，弯曲关节，重复了两次。那是「你好」的意思。 真是俗套的展开呢。忠贞的女人日复一日地前往医院探望已经被世人遗忘的植物人丈夫，而丈夫还保有意识，仅存的知觉就只有右手上的两根手指，而他们两个人约定好了独属于他们的交流方式。哇哦，我都要感动哭了。 女人其实有一个计划，杀害她丈夫的计划。她当然可以合法地拔掉丈夫的管子，但别人会怎么想？一年又一年，大家一次又一次地感叹他们至死不渝的爱情，赞叹女人的坚强，亲朋好友们也不吝钱财给女人提供支持。每逢过节，家庭团圆，亲人们都会来关心女人的近况，虽然从来不提她丈夫的事，但她当然清楚自己为什么会得到这样的关照。 这已经是她的生活了。她担心自己失去家人朋友的关心照顾吗？或许吧。不",
+    "source_root_domain": "geedea.pro"
+  },
+  {
+    "title": "New Release: Diablo II",
+    "url": "https://macsourceports.com/game/diablo2",
+    "date": "2026-12-27T04:25:27Z",
+    "description": "Diablo II takes everything that worked in the first game and makes it bigger. Instead of one town and the dungeon under it you get four acts with their own towns and wilderness, more…",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "从容器到 Agent Sandbox：AI Agent 执行基础设施的技术演进",
+    "url": "https://shansan.top/2026/12/27/agent-sandbox-evolution/",
+    "date": "2026-12-27T03:25:00Z",
+    "description": "从一次重复上传故障看 Agent Sandbox 如何让多轮命令共用工作区、隔离并行任务，在释放机器后恢复调试现场，以及 Docker、Kubernetes 和微虚拟机各自承担的工作。",
+    "source_root_domain": "shansan.top"
+  },
+  {
+    "title": "≡ 026｜该不该对 AI 抱以悲观？",
+    "url": "https://mobius.blog/27511.html",
+    "date": "2026-12-27T01:30:00Z",
+    "description": "这周发了一篇非常非常短的文章——《写一封信的技巧是什么？》，起因是很多人被一封由 AI 写的信感动到——说实话 […]",
+    "source_root_domain": "mobius.blog"
+  },
+  {
+    "title": "装完 ego lite 只是开始：在 Mac 上重度跑 2 个月多 Agent 自动化后，我踩出的 4 个深坑与 L0–L5 分层架构",
+    "url": "https://blog.7caifei.com/2026/12/f81274e05afe",
+    "date": "2026-12-27T01:30:00Z",
+    "description": "从「装好 ego lite + 贴 5 条规则」的蜜月期往后走两个月：记录在一台 Mac 上同时运行 4 套 AI 宿主并独立开发 Aion、OneJot 时踩到的 4 次真实翻车（窗口消失、isTrusted 风控反转、26 KB 规则截断、定时任务与后台内存冲突），以及最后稳定下来的 L0–L5 自动化架构与 6 个自用 MIT 开源工具。",
+    "source_root_domain": "7caifei.com"
+  },
+  {
+    "title": "Weekly Issue-《局外人》",
+    "url": "https://zdyxry.github.io/2026/12/27/Weekly-Issue-The-Stranger/",
+    "date": "2026-12-27T00:00:00Z",
+    "description": "文章 技术 关于调整 Claude 访问策略、守护创作者内容与数据权益的说明 这也正是声湃难以接受的根本原因：当一家 AI 公司可以无限制地获取中文创作者的音频、文案与平台算力沉淀的结构化数据，用于训练、蒸馏并完善其高度封闭的商业模型，却既因地区限制无法为这些创作者及其核心受众提供发现与流量回馈，又在行业层面大搞「只许自己加速、不许他人研究」的双标封闭时，这种单向的数据流动显然既缺乏合理性，也违背了最起码的商业与生态伦理。 Semantic Versioning is Dead It’s time for you to either invest in your upgrade capabilities or turn your apps off. If you can’t upgrade dependencies quickly, you’re going to be out of business quickly. It doesn’t make sense to use a versioning scheme that enables slow updates. 我不认同这篇文章",
+    "source_root_domain": "zdyxry.github.io"
+  },
+  {
+    "title": "Vol.131 模型越便宜人的时间越贵：等下一代，还是提前动手做 AI 还做不到的事",
+    "url": "https://liduos.com/weekly/the-weekly-gradient-131",
+    "date": "2026-12-27T00:00:00Z",
+    "description": "本期内容聚焦模型降价后的「等与不等」：Claude 5.6、Gemini Helium、Kimi K3.2 Flash 继续压低成本，智能体的权限边界、状态机与检查点续跑、语义层指标治理，以及人的时间为何反而更贵。",
+    "source_root_domain": "liduos.com"
+  },
+  {
+    "title": "科技资讯中文早报｜2026-12-27",
+    "url": "https://versun.me/tech-news-daily-2026-12-27",
+    "date": "2026-12-26T23:19:56Z",
+    "description": "值得关注 Proxmox VE 控制台漏洞：容器用户可在宿主机上以 root 执行命令 StepSecurity 复现并披露了 CVE-2026-157312（CVSS 9.9）：Proxmox VE 的 spiceterm 终端模拟器以 root 运行，拥有单个容器控制台权限的用户可发送超大屏幕尺寸触发整数溢出与内存破坏，进而在宿主机上执行 root 命令。spiceterm 3.4.3 已修复（仅限 Proxmox VE 9）；已于 8 月停止支持的 VE 8 尚无修复包。截至 12 月 25 日未见野外利用报告。 观点 : 容器即多租户边界的托管场景里这是致命级漏洞，攻击门槛只需一个普通容器控制台权限。",
+    "source_root_domain": "versun.me"
+  },
+  {
+    "title": "2027 会变好的",
+    "url": "https://re.karlbaey.top/articles/rocky-road/am-i-better-in-2026/",
+    "date": "2026-12-26T18:47:26Z",
+    "description": "2026 年终总结，但都是很久以前的事。",
+    "source_root_domain": "karlbaey.top"
+  },
+  {
+    "title": "某 AI 生图网站（R18）无限薅羊毛研究失败",
+    "url": "https://www.liesauer.net/blog/post/1075.html",
+    "date": "2026-12-26T16:56:25Z",
+    "description": "整个流程走下来发现不可行那就长话短说了。 首先这个网站是支持一键创建账号的，连注册账号时的验证码都不用破了，虽然也是最基础的数字验证码。 ![PixPin2026-12-2014-17-...",
+    "source_root_domain": "liesauer.net"
+  },
+  {
+    "title": "AI 早报 2026-12-27：谷歌给 Gemini 加密码分析防护：禁止用模型破解广泛使用的加密体系",
+    "url": "https://www.jtxyh.com/daily/2026-12-27/",
+    "date": "2026-12-26T16:00:00Z",
+    "description": "2026-12-27 AI 早报，共 13 条动态。12月27日，Google DeepMind 宣布在最新 Gemini 模型 Carbon 和 Neon 上开始上线专门的密码分析防护，拦截三类请求：破解广泛使用的加密方案、削弱密码学依赖的困难性假设，以及用缩小计算复杂度类别差距的方式影响密码安全。",
+    "source_root_domain": "jtxyh.com"
+  },
+  {
+    "title": "Typora主题自定义",
+    "url": "https://elmagnifico.tech/2026/12/27/Typora-Blog-Theme/",
+    "date": "2026-12-26T16:00:00Z",
+    "description": "Foreword 当年从Atom换到 Typora ，有一个原因就是Atom写个Markdown，还得分半个屏幕出来预览，Typora直接就能看到效果了。 之前还用过一些别人的主题，试了一下发现，审美严重有点问题，那主题看着花里胡哨，用起来哪哪细节都不达标，很是难受，最后一直用的Github的主题 用了这么多年，突然想到一个问题，Typora本身就支持自定义主题，那我直接把我blog的主题拿过来用不就行了，写的时候就能看到我blog的排版了。 Typora主题 我这里用的是Windows，Typora 1.10.8 在 文件 、 偏好设置 、 外观 里找到 打开主题文件夹 ，就能看到自带的几个主题了，一个css就是一个主题。 %APPDATA%\\Typora\\themes 把blog里对应的css扒出来，原来是 .post-container 的地方，换成Typora的 #write ，字体、行距、标题、表格之类的就比较简单了。 本来是想看看Typora的宽度要设置成多少，结果发现我自己的blog有问题。 比如之前写的 AC自主驾驶与AI车手 ，注意看最后一个“的”。 1199px的时",
+    "source_root_domain": "elmagnifico.tech"
+  },
+  {
+    "title": "精益验证跑了好几次都没结果，我才发现归因很重要",
+    "url": "https://koukyo.site/posts/lean-validation-attribution/",
+    "date": "2026-12-26T15:50:00Z",
+    "description": "用 Kutt + Tally.so 做了几次精益验证，文章有几百阅读，表单却一个订阅都没有。我分不清是需求不行还是数据不对，于是把表单换成自建的，接上了 Umami。",
+    "source_root_domain": "koukyo.site"
+  },
+  {
+    "title": "忙忙碌碌的年底",
+    "url": "https://blog.solazy.me/20261226/",
+    "date": "2026-12-26T15:00:00Z",
+    "description": "忙碌过后的空虚，就只想躺尸",
+    "source_root_domain": "solazy.me"
+  },
+  {
+    "title": "Heroes of Might and Magic II updated",
+    "url": "https://macsourceports.com/game/homm2",
+    "date": "2026-12-26T14:48:24Z",
+    "description": "The build of fheroes2 for Heroes of Might and Magic II has been updated to version 1.1.19 of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "\"Mac is not that similar to Linux, prof\"",
+    "url": "https://www.geedea.pro/en/article/mac-unix/",
+    "date": "2026-12-26T14:17:42Z",
+    "description": "Back in my freshman year, my C programming professor told us that one of the benefits developing on macOS is that it’s very similar to Linux. He argues that many programs written for Linux run smoothly on mac with little modification. Now I’m in my senior year and I would like to tell my professor: “Well, that’s not entirely correct.” Mac is indeed Unix-like but certainly not Linux-like. In fact, Mac and many Apple operating systems share a kernel named Darwin , which is part of the BSD family. ",
+    "source_root_domain": "geedea.pro"
+  },
+  {
+    "title": "GogoZune：为 Zune一代 30G 开发的 MacOS 原生管理软件",
+    "url": "https://luweiqing.com/gossip/GogoZune-Zune-30G-MacOS.html",
+    "date": "2026-12-26T14:04:00Z",
+    "description": "Zune一代，微软出品的古老的音乐播放器，最近几年被人认识是因为漫威电影，星爵的随身听https://github.com/sluke/gogozune/简介基于 Go 1.27+ 与 egoi...",
+    "source_root_domain": "luweiqing.com"
+  },
+  {
+    "title": "",
+    "url": "https://versun.me/tweet-2136801020248539645",
+    "date": "2026-12-26T12:27:17Z",
+    "description": "上海今天都这么冻了，竟然还不下雪！ 老天你是冻着玩我们呢 原文： X",
+    "source_root_domain": "versun.me"
+  },
+  {
+    "title": "Call to Power II updated",
+    "url": "https://macsourceports.com/game/ctp2",
+    "date": "2026-12-26T09:15:41Z",
+    "description": "The build of Apolyton Call to Power II Source Code Project for Call to Power II has been updated to the latest code of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "Xash3D FWGS updated",
+    "url": "https://macsourceports.com/sourceport/xash3d-fwgs",
+    "date": "2026-12-26T09:04:54Z",
+    "description": "The build of Xash3D FWGS for the Half-Life series of games has been updated to the latest code of the project\\n\\nhttps://macsourceports.com/sourceport/xash3d-fwgs\\n\\n#macgaming #retrogaming #macOS #xash3d-fwgs #gaming #apple #m1 #m2 #m3 #applesilicon\\n\\n",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "Attention is all you need 新解",
+    "url": "https://www.ixiqin.com/2026/12/26/attention-is-all-you-need/",
+    "date": "2026-12-26T08:00:53Z",
+    "description": "前几天，跟我合租了六年 SetApp 的朋友问我：‘这玩意儿还有续费的必要吗？’作为一个 Token 近乎自由 […]",
+    "source_root_domain": "ixiqin.com"
+  },
+  {
+    "title": "最好的年终个人总结工具",
+    "url": "https://www.hecaitou.com/2026/12/the-best-year-end-review-tool.html",
+    "date": "2026-12-26T05:43:14Z",
+    "description": "我知道每次到了岁末年终，很多人就会想着给自己做个年度个人总结，回顾自己过去的这一年。然而，一想到写字这件事情，就再次拿起手机开始刷，决定把写总结这件事彻底忘记，而是在手机上去找来年的星座或者流年运程。 今年不同，如果你是一个 AI 使用者，日常生活里频繁和你的 AI 互动，那么你可能没有意识到一件事：最好的年终个人总结工具出现了，它就是你的AI。 在这一年里，还有谁比 AI 陪伴你的时间更长？还有谁比 AI 对你的问题了解得更多？还有谁比 AI 更耐心更全面地倾听了你的各种心事？还有谁比 AI 更贴近更具体更无遮掩地了解你的真实想法？ 所以事情就是这样，你只需要一行简单的话，就可以让 AI 为你生成专属于你个人的年终总结。类似： 根据过去这一年我们之间的对话，根据你对我的了解，请你帮我总结回顾一下，我在过去这一年有什么收获，个人有什么变化，生活中发生了什么重要的事，有什么难忘的瞬间，什么人什么事对我的帮助最大？展望来年，你觉得我应该注意哪些问题，我如何才能成为一个更好/更有钱/更有名/更健康/更自信......的人？最后，如果只能用一句话作为你对我的嘱托，你会说什么？ 你可以随便去构造",
+    "source_root_domain": "hecaitou.com"
+  },
+  {
+    "title": "转载：荣格阴影理论介绍",
+    "url": "https://www.hecaitou.com/2026/12/jung-shadow-dark-side-life-purpose.html",
+    "date": "2026-12-26T04:46:53Z",
+    "description": "这篇文章最近在网上很流行，作者是： @Thefishermanm 。原文是葡萄牙文，我用 AI 翻译为中文。以下是中文翻译： 在你的内心深处，住着一个你从未向任何人介绍过的人。 就是那个心怀嫉妒却面带微笑的人，那个满腔怒火却强行咽下的人，那个渴望着自己不愿承认之物、在沉默中评判他人、怀有与自身所建构的形象格格不入的念头的人。ta不会出现在照片里，不会出现在简历中，也不会出现在电梯里的寒暄中。但ta会出现在别的地方：出现在无缘无故的疲惫里，出现在对某个并没有犯下什么大错的人所发泄的过激怒火中，出现在事情刚刚开始步入正轨时偏偏发生的自我破坏里。 瑞士精神病学家卡尔·古斯塔夫·荣格（Carl Gustav Jung）给这个人起了一个名字： 阴影（a sombra） 。 这个概念说起来简单，接受起来却令人不适。所有你为了被接纳而学会隐藏、否认或压抑的东西，并不会凭空消失。它们只是被关进了心灵的地下室，依然活着，依然在起作用。荣格在1951年的著作《伊雍》（Aion）中写下一句话，精辟地概括了其中的风险：“当一种内在处境没有被意识化时，它就会在外部作为命运发生。”换句话说：你在自己身上看不见的东",
+    "source_root_domain": "hecaitou.com"
+  },
+  {
+    "title": "New Release: Fade to Black",
+    "url": "https://macsourceports.com/game/fadetoblack",
+    "date": "2026-12-26T04:46:22Z",
+    "description": "Fade to Black is the sequel to Flashback , and like a lot of sequels in the mid 90's it made the jump to 3D. You're Conrad Hart again, who gets picked up by the Morphs after…",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "在 Kindle Scribe 上安装微信读书",
+    "url": "https://blog.tjdata.site/posts/7813597.html",
+    "date": "2026-12-26T04:14:35Z",
+    "description": "2026-12-26，我在一台已经越狱、并且装好 KOReader 的 Kindle Scribe 2022 上，把微信读书书架接到墨水屏里。机器固件停在 5.19.6。当时 Amazon 上这代 Scribe 的公开固件已经到 5.20.3，连 Wi-Fi 前要避免自动升",
+    "source_root_domain": "tjdata.site"
+  },
+  {
+    "title": "森林通报",
+    "url": "https://mobius.blog/27504.html",
+    "date": "2026-12-26T02:08:15Z",
+    "description": "",
+    "source_root_domain": "mobius.blog"
+  },
+  {
+    "title": "New Release: Ultima IV: Quest of the Avatar",
+    "url": "https://macsourceports.com/game/ultima4",
+    "date": "2026-12-26T01:23:12Z",
+    "description": "Ultima IV: Quest of the Avatar came out on the Apple II in 1985 and it's the one where Richard Garriott decided the series should be about more than killing the bad guy. There isn't one…",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "",
+    "url": "https://versun.me/tweet-2136630640170954843",
+    "date": "2026-12-26T01:10:15Z",
+    "description": "我们已经开源 Bunny ，欢迎大家直接到@MiniMax_Code 体验！ https://github.com/MiniMax-AI/minimax-code — XingZhu-星筑 Mininax code 开源了！ 感谢！最近还想着要怎么复现Bunny呢，现在开源了就方便好多了！ 原文： X",
+    "source_root_domain": "versun.me"
+  },
+  {
+    "title": "SideInstaller 续签踩坑全记录：从小火箭回环被删，到 anisette 刷 36 次才登录",
+    "url": "https://zhcn.xyz/article/sideinstaller-renewal-pitfalls-guide",
+    "date": "2026-12-26T00:00:00Z",
+    "description": "真机实录：LocalDevVPN + a-Shell mini 跑新版 siboot，全程手机升 SideInstaller 2.7.1；-20970、DNS 接管、anisette 刷 36 次，坑逐个拆。",
+    "source_root_domain": "zhcn.xyz"
+  }
+]

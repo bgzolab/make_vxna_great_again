@@ -27,6 +27,15 @@ Blocked domains are skipped during fetch and excluded from README and status out
 
 | Date | Title | Summary |
 | --- | --- | --- |
+| 2026-12-28 | [Vectoroids updated](https://macsourceports.com/game/vectoroids) | The build of Vectoroids has been updated to the latest code of the project |
+| 2026-12-28 | [Prehistorik 2 updated](https://macsourceports.com/game/prehistorik2) | The build of Prehistorik 2 Reboot for Prehistorik 2 has been updated to version 0.5.0 of the project |
+| 2026-12-28 | [GemRB updated](https://macsourceports.com/sourceport/gemrb) | The build of GemRB for the Infinity Engine series of games has been updated to version v0.9.6 of the project\n\nhttps://macsourceports.com/sourceport/… |
+| 2026-12-28 | [嘴毒的人，往往心最善](https://blog.solazy.me/20261228/) | 今天想要聊聊关于别人说我很刻薄这件事儿 |
+| 2026-12-28 | [真好笑，现在的喜剧不让人笑了](https://mobius.blog/27533.html) | 不知道从什么时候开始，喜剧得让人“流眼泪”，已经成了一种“高级”的评判机制。喜剧不仅仅得用来看懂，现在还得有一 […] |
+| 2026-12-28 | [Prehistorik updated](https://macsourceports.com/game/prehistorik) | The build of Olduvai for Prehistorik has been updated to version 0.9.13 of the project |
+| 2026-12-28 | [大脑充血 Vol.107：Everything is or will be broken](https://www.geedea.pro/weekly/107/) | 在隆冬，我意识到下一个夏天只会变得更糟。 我说了「不」 ℹ️ The Year I Said No People that have bought into the AI hype (especially the critical-hypist), will concoct the most asi… |
+| 2026-12-28 | [Memos #2026-12-27](https://blog.itaober.com/memos/memo_20261227154227_khirm8) | 23:43 澳门一日游 |
+| 2026-12-28 | [软件开发进入黑暗森林时代](https://gaoyu.me/blog/37-app-mode-is-dead) | 人人都隐忍着不发demo，像猎人一样等待着别人暴露。 |
 | 2026-12-27 | [科技资讯中文早报｜2026-12-28](https://versun.me/tech-news-daily-2026-12-28) | 值得关注 Google DeepMind 为 Gemini 部署密码分析专项防护 Google DeepMind 宣布在最新 Gemini 模型（Carbon、Neon）上线专用防护，禁止用模型破解广泛使用的加密方案或削弱其硬度假设，并更新生成式 AI 禁用政策。背景是 NSA、CISA 等本月敦促… |
 | 2026-12-27 | [逆向、破解和AI安全模型](https://elmagnifico.tech/2026/12/28/DeepSeek-Security-Daybreak/) | Foreword 新的模型写代码确实越来越好用了，但是逆向、破解这方面越来越难用，经常不响应。 上次 逆向UU远程 ，我只是想知道帧率、码率这两个数是从哪里来的，前前后后用了好几个Agent。特别是GPT 6.3，刚看了一眼代码，直接给我弹了个Daybreak出来。我当时还怀疑是客户端给我拦了，毕竟… |
 | 2026-12-27 | [#97 NGH 更新：一种新的游戏评分形式](https://fenx.work/game-journey-score/) | 横看成岭侧成峰，甘苦尽在折线中 |
@@ -46,11 +55,12 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-27 | [UZDoom updated](https://macsourceports.com/sourceport/uzdoom) | The build of UZDoom for the DOOM engine series of games has been updated to version 5.0.5 of the project\n\nhttps://macsourceports.com/sourceport/uzdo… |
 | 2026-12-27 | [推迟七年的死亡](https://www.geedea.pro/fiction/seven-years-too-late/) | 雨夜，无星，风声喧嚣，雷声渐起。 女人打着一把黑色的伞进入医院，提着已经被水浸湿了一半儿的布袋。她的袜子打湿了，每走一步都会有水从鞋垫里浸出来。值班的护士投来关心的目光，微笑得很克制。 走廊灯光昏暗，散发着药和消毒水的味道。女人走到尽头的一间房，灯是关着的，她摸索着找到了开关，拉开了一张床的帘子，床… |
 | 2026-12-27 | [New Release: Diablo II](https://macsourceports.com/game/diablo2) | Diablo II takes everything that worked in the first game and makes it bigger. Instead of one town and the dungeon under it you get four acts with thei… |
+| 2026-12-27 | [从容器到 Agent Sandbox：AI Agent 执行基础设施的技术演进](https://shansan.top/2026/12/27/agent-sandbox-evolution/) | 从一次重复上传故障看 Agent Sandbox 如何让多轮命令共用工作区、隔离并行任务，在释放机器后恢复调试现场，以及 Docker、Kubernetes 和微虚拟机各自承担的工作。 |
 | 2026-12-27 | [≡ 026｜该不该对 AI 抱以悲观？](https://mobius.blog/27511.html) | 这周发了一篇非常非常短的文章——《写一封信的技巧是什么？》，起因是很多人被一封由 AI 写的信感动到——说实话 […] |
 | 2026-12-27 | [装完 ego lite 只是开始：在 Mac 上重度跑 2 个月多 Agent 自动化后，我踩出的 4 个深坑与 L0–L5 分层架构](https://blog.7caifei.com/2026/12/f81274e05afe) | 从「装好 ego lite + 贴 5 条规则」的蜜月期往后走两个月：记录在一台 Mac 上同时运行 4 套 AI 宿主并独立开发 Aion、OneJot 时踩到的 4 次真实翻车（窗口消失、isTrusted 风控反转、26 KB 规则截断、定时任务与后台内存冲突），以及最后稳定下来的 L0–L5… |
+| 2026-12-27 | [Weekly Issue-《局外人》](https://zdyxry.github.io/2026/12/27/Weekly-Issue-The-Stranger/) | 文章 技术 关于调整 Claude 访问策略、守护创作者内容与数据权益的说明 这也正是声湃难以接受的根本原因：当一家 AI 公司可以无限制地获取中文创作者的音频、文案与平台算力沉淀的结构化数据，用于训练、蒸馏并完善其高度封闭的商业模型，却既因地区限制无法为这些创作者及其核心受众提供发现与流量回馈，又… |
 | 2026-12-27 | [Vol.131 模型越便宜人的时间越贵：等下一代，还是提前动手做 AI 还做不到的事](https://liduos.com/weekly/the-weekly-gradient-131) | 本期内容聚焦模型降价后的「等与不等」：Claude 5.6、Gemini Helium、Kimi K3.2 Flash 继续压低成本，智能体的权限边界、状态机与检查点续跑、语义层指标治理，以及人的时间为何反而更贵。 |
 | 2026-12-26 | [科技资讯中文早报｜2026-12-27](https://versun.me/tech-news-daily-2026-12-27) | 值得关注 Proxmox VE 控制台漏洞：容器用户可在宿主机上以 root 执行命令 StepSecurity 复现并披露了 CVE-2026-157312（CVSS 9.9）：Proxmox VE 的 spiceterm 终端模拟器以 root 运行，拥有单个容器控制台权限的用户可发送超大屏幕尺… |
-| 2026-12-26 | [Prehistorik 2 updated](https://macsourceports.com/game/prehistorik2) | The build of Prehistorik 2 Reboot for Prehistorik 2 has been updated to version 0.4.2 of the project |
 | 2026-12-26 | [2027 会变好的](https://re.karlbaey.top/articles/rocky-road/am-i-better-in-2026/) | 2026 年终总结，但都是很久以前的事。 |
 | 2026-12-26 | [某 AI 生图网站（R18）无限薅羊毛研究失败](https://www.liesauer.net/blog/post/1075.html) | 整个流程走下来发现不可行那就长话短说了。 首先这个网站是支持一键创建账号的，连注册账号时的验证码都不用破了，虽然也是最基础的数字验证码。 ![PixPin2026-12-2014-17-... |
 | 2026-12-26 | [AI 早报 2026-12-27：谷歌给 Gemini 加密码分析防护：禁止用模型破解广泛使用的加密体系](https://www.jtxyh.com/daily/2026-12-27/) | 2026-12-27 AI 早报，共 13 条动态。12月27日，Google DeepMind 宣布在最新 Gemini 模型 Carbon 和 Neon 上开始上线专门的密码分析防护，拦截三类请求：破解广泛使用的加密方案、削弱密码学依赖的困难性假设，以及用缩小计算复杂度类别差距的方式影响密码安全… |
@@ -135,7 +145,6 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-23 | [Touching and Roast Prompts](https://blog.itaober.com/posts/touching-and-roast-prompts) | 年底最让人感动的 Prompt V 站刷到 《 年底最让人感动的 prompt 》 ，让 Claude 试了一下，矫情了。 2026 年快要结束了，请给我写一封信吧。 我们已经认识了很久，这一年里，你也见过许多不同状态下的我。 我想知道，在今年即将结束的时候，你有什么想对我说的话。 可以是你对我的观… |
 | 2026-12-23 | [Star Wars: Dark Forces updated](https://macsourceports.com/game/swdf) | The build of The Force Engine for Star Wars: Dark Forces has been updated to version v.1.30.100 of the project |
 | 2026-12-23 | [Quake II updated](https://macsourceports.com/game/quake2) | The build of Yamagi Quake II for Quake II has been updated to version 8.81 of the project |
-| 2026-12-23 | [New Release: Prehistorik](https://macsourceports.com/game/prehistorik) | Prehistorik is a platformer from French developer Titus where you play a caveman with a club, looking for food. The food is mostly dinosaurs and other… |
 | 2026-12-23 | [AI 早报 2026-12-24：据报字节跳动前 AI 负责人吴永辉将离职，CEO 梁汝波两周前刚接管 Seed](https://www.jtxyh.com/daily/2026-12-24/) | 2026-12-24 AI 早报，共 20 条动态。《The Information》12 月 24 日援引三位知情人士报道，吴永辉已告知员工将离开字节跳动，理由是个人原因。新加坡国立健保集团 NHG Health 与医疗科技机构 Synapxe 12 月 24 日通报，客户关系管理系统在今年 8… |
 | 2026-12-23 | [2026游戏短评](https://elmagnifico.tech/2026/12/24/Game-Comment7/) | Foreword 又到了一年一度短评环节，今年玩了很多挂机游戏、还有一些搜打撤类型的游戏 Steam 自建的 2026 年游戏回顾： https://store.steampowered.com/replay/76561198094167163/2026 和去年比差不少。今年 Replay 记到 1… |
 | 2026-12-23 | [为什么用了 AI，事情反而更乱了？](https://www.tortorse.com/archives/why-ai-makes-things-messier/) | 书桌前越堆越高的未归类文档 |
@@ -222,33 +231,6 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-21 | [](https://versun.me/tweet-2134858503420530774) | 很不幸，家里的路由器中招了上周披露的 MediaTek 驱动的安全问题，不过攻击前提是对方得在 Wi-Fi 信号能覆盖到的位置 还在犹豫要不要刷 ImmortalWrt，主要是真不想折腾。。。太浪费时间了。。。 https://thecybersecguru.com/exploits/mediate… |
 | 2026-12-21 | [](https://versun.me/tweet-2134812209545154942) | 目前所有的 Personal Agent 产品，有一个算一个，可观测性/可见性都非常差， 除非 AI 主动告知或者用户主动创建 panel/dashboard，否则完全不知道 AI 目前的状态 原文： X |
 | 2026-12-21 | [大脑充血 Vol.106：不再自托管 RSS、Anna's Archive 被强制执法](https://www.geedea.pro/weekly/106/) | 过得好快的一周。开头不知道写什么，就写一写下周计划吧。我打算研究一下好的防爬虫方案，然后搭建自己的 gotwebd 服务器，继 Forgejo 和 cgit 服务器双双被爬虫打爆，这次我要谨慎一点了。此外，我还打算建立自己的 gemini:// 胶囊和 gopher:// 服务器，正好 Brenna… |
-| 2026-12-20 | [科技资讯中文早报｜2026-12-21](https://versun.me/tech-news-daily-2026-12-21) | 值得关注 Node.js 26.15.1 修复高危 JSON.parse() 漏洞，Vercel Functions 已全量热修 Node.js 26.15.1 修复高危 JSON.parse() 漏洞 CVE-2026-143945。Vercel 已为全部 19 个区域的 Node.js 26.x… |
-| 2026-12-20 | [移民局系统出错，签证申请批了两次，能退款吗？](https://www.ozexplorers.com/%E6%BE%B3%E6%B4%B2%E7%94%9F%E6%B4%BB/2026/12/20/a-system-glitch-got-my-visa-granted-twice-can-i-get-a-refund.html) | 众所周知，155 签证（Resident Return Visa）在 2026 年 7 月的时候，从 490 刀暴涨到 1475 刀。 我要趁着圣诞和元旦两周假期回国，碰巧我的 155 签证旅行有效期也过了，于是在上周开始着手申请，按理说，应该是机器审核，提交后自动下签的。 然而，意外发生了。 |
-| 2026-12-20 | [2026年十大社会新闻民生事件](https://www.quji.org/archives/9060?pk_campaign=feed&pk_kwd=2026%25e5%25b9%25b4%25e5%258d%2581%25e5%25a4%25a7%25e7%25a4%25be%25e4%25bc%259a%25e6%2596%25b0%25e9%2597%25bb%25e6%25b0%2591%25e7%2594%259f%25e4%25ba%258b%25e4%25bb%25b6) | 每到年底，各类官方榜单总是充斥着宏大叙事与亮眼数据。但如果把视线拉回普通人的日常生活，这一年真正让人焦虑、愤怒、痛心、反复讨论的，往往是那些具体而微的切身之痛。这些新闻都被压在了宏大叙事里，我就是记忆一下我的2026！ |
-| 2026-12-20 | [让 Agent 查生产故障，靠的不是排障 Prompt，是证据链](https://atbug.com/agent-incident-analysis-evidence-chain/) | TL;DR 把日志、CI/CD、代码、Issue/PR 和文档包成 CLI，要求每步交出可复查证据，故障分析才不靠猜。 3R 恢复之后，故障分析最先暴露反馈缺口 故障分析是个伴随整个职业生涯的事。 开发和测试环境的故障还好说，现场随时能重来，大可以慢慢验证。生产环境不一样：业务压力压在头上，现场稍纵… |
-| 2026-12-20 | [AI 早报 2026-12-21：Cleanview 数据：美国约 500 座数据中心预计于 2027 年投运](https://www.jtxyh.com/daily/2026-12-21/) | 2026-12-21 AI 早报，共 9 条动态。《华盛顿邮报》12 月 21 日根据研究机构 Cleanview 截至 12 月 18 日的数据报道，美国预计将有约 500 座数据中心在 2027 年投入运营。据 IT之家报道，中国银联 12 月 21 日宣布，产业伙伴可通过开放平台新设的智能体支… |
-| 2026-12-20 | [HyperOS4 移植包问题排查和修正](https://elmagnifico.tech/2026/12/21/HyperOS4-Fix/) | Foreword 上一篇改纯黑主题的时候，最后遇到两个问题没处理，现在用了一段时间又遇到一些新问题，打算一起处理一下 刷机包 https://1829428507.share.123pan.cn/123pan/FqHcjv-sFIUh 手机上这套系统，是酷安 KameYuki 基于小米 17（pud… |
-| 2026-12-20 | [做了 gap 博主，还算在 gap 吗](https://blog.solazy.me/20261220/) | 最近貌似 gap 博主这个赛道真的卷了起来 |
-| 2026-12-20 | [又见经典：呼兰河旁的孤影](https://blog.mfwt.top/index.php/archives/1831/) | 这抽象的学校要求每学期借书五本，每月至少一本，而且学期末还要交一份1500字的读书笔记，不做的还要影响什么文体分。抽象想法用抽象的办法去落实，抽象到家了。不过，这倒是一个小契机，既然学校整这种活... |
-| 2026-12-20 | [长日将尽](https://hux.ink/posts/the-remains-of-the-day/) | 前不久断断续续读完了石黑一雄的小说《长日将尽》。小说以英国老管家史蒂文斯为期六天的独自驾车旅行为主线，借由旅途中的所见所闻，回顾了他在达林顿府供职三十余年的经历。故事情节不算复杂，甚至有些平淡，大部分篇幅都是史蒂文斯对于过往人事的回忆，以及对于管家这一职业的种种论述。 读这本书的时候，有好几次忍不住… |
-| 2026-12-20 | [](https://versun.me/tweet-2134631673937776871) | 想不到一个 iOS 浏览器还能玩出这么多花样 https://lens.maximos.work/ 原文： X |
-| 2026-12-20 | [Transport Tycoon Deluxe updated](https://macsourceports.com/game/ttd) | The build of OpenTTD for Transport Tycoon Deluxe has been updated to version 16.0 of the project |
-| 2026-12-20 | [esp32 cyd 2.8寸 3.5寸 web 时间 固件 说明文档](https://dsx2016.com/esp32-cyd-2-8-and-3-5-web-based-time-firmware-documentation/) | web时间 esp32 cyd 作为时钟面板 时间的设置联网后自动对接ntp，不依赖其他外设模块 第一次开机会... esp32 cyd 2.8寸 3.5寸 web 时间 固件 说明文档 最先出现在 大师兄2016 。 |
-| 2026-12-20 | [](https://versun.me/tweet-2134596449065415124) | 这个1999年AI，很好地告诉我们预测无效：我问他能否买比特币，他建议我别买。这基本在说，如果我们靠AI安排我们的未来，大概是一塌糊涂。 — Michael Anti 因为 AI 给的都是最平均最可能的80%的情况 所以反着做 ^_^说不定更好？至少要么前20，要么后20，至少不是最稳的中间80 原… |
-| 2026-12-20 | [Warcraft II: Tides of Darkness updated](https://macsourceports.com/game/warcraft2) | The build of Wargus for Warcraft II: Tides of Darkness has been updated to version 3.3.3-20261220 of the project |
-| 2026-12-20 | [Warcraft: Orcs & Humans updated](https://macsourceports.com/game/warcraft) | The build of War1gus for Warcraft: Orcs & Humans has been updated to version 3.3.3-20261220 of the project |
-| 2026-12-20 | [我把认真留给了工作，留给生活的却是「差不多」](https://blog.tjdata.site/posts/ordinary-days.html) | 从处理小事时的两种状态，想到喜欢的富士 X100VI，还有我希望怎样度过接下来的三年。 |
-| 2026-12-20 | [睡好觉；拉好屎](https://kaix.in/2026/1220/) | 不敢想象，我要分享养生经验，我太太知道的话怕是要笑了。不过笑也无妨，人对自己并不擅长的领域也会有些看法；我对所谓养生的看法就是，追求睡好觉，拉好屎。但在具体实践中，我对前人经验还是一概不闻不问的，只求小幅优化，方法也相当朴素。 说是朴素，但也为此专门买了个 Google Fitbit Air 来做效… |
-| 2026-12-20 | [南方御冬神器](https://www.hecaitou.com/2026/12/winter-lifesavers-for-the-south.html) | 这几天南方普降雨雪，让我想起之前曾经讨论过南方御冬神器。当时我记得自己是推荐了石墨烯地垫，刚才又看了一下，价格和当年比已经彻底降到了地板。 它的原理和电热毯差不多，只不过是用在客厅，通常放在沙发和电视柜之间，直接铺在地上，通电之后会持续发热。南方冬天坐在上面，背靠沙发，最好再披一条薄被，就可以看电视… |
-| 2026-12-20 | [](https://versun.me/tweet-2134527212552597931) | 昨晚睡前给 Antigravity 留了句“突破了就帮我提交，名字填 Jingzhou Xu，备注 Max”，说完就去睡了。 醒来发现我的名字已经出现在在达姆施塔特 SVP Challenge 名人堂里。 真是神奇的体验…… 另外 Gemini 是真的很活泼 https://www.latticec… |
-| 2026-12-20 | [New Release: Flashback](https://macsourceports.com/game/flashback) | Flashback (released in the US as Flashback: The Quest for Identity ) is a cinematic platformer from Delphine Software, the same studio that did Anothe… |
-| 2026-12-20 | [esp32 cyd 2.8寸 3.5寸 web radio 固件 说明文档](https://dsx2016.com/esp32-cy-d-2-8-inch-and-3-5-inch-web-radio-firmware-guide/) | speak喇叭 web电台需要cyd接外设speak喇叭 也就是cyd上的2口接线端子speak接口 设置wi... esp32 cyd 2.8寸 3.5寸 web radio 固件 说明文档 最先出现在 大师兄2016 。 |
-| 2026-12-20 | [New Release: Chasm: The Rift](https://macsourceports.com/game/chasmtherift) | I honestly can't tell if I had heard of this game before or if I'm confusing it with another game with a similar name. Part of that era where we had t… |
-| 2026-12-20 | [≡ 025｜赋予意义有何意义？](https://mobius.blog/26948.html) | 这周的博客没啥好聊的，明显就是为了年底休息开的“天窗”。就跟综艺节目提前录制过年节目一样，看上去大家热热闹闹地 […] |
-| 2026-12-20 | [Atlantis Native updated](https://macsourceports.com/sourceport/atlantisnative) | The build of Atlantis Native for the Atlantis series of games has been updated to version 1.0.5 of the project\n\nhttps://macsourceports.com/sourcepor… |
-| 2026-12-20 | [Memos #2026-12-19](https://blog.itaober.com/memos/memo_20261219094117_crxj4o) | 17:42 降温后来上这么一份肠粉加牛腩面，再喝上这么一杯免费的热豆浆（假装有图），享受。 22:36 好笑！ #我叫刘振东 |
-| 2026-12-20 | [Weekly Issue-《消逝的韩光》](https://zdyxry.github.io/2026/12/20/Weekly-Issue-TBD/) | 文章 技术 Some weird things about chips: part 1 and decompress it, you’ll see the following deviceProperties : Python docstring for detect_arch (): uses t… |
-| 2026-12-20 | [我的交易系统 v9B](https://www.bmpi.dev/self/my-trading-system-v9b/) | 11 月 2 日，我刚买了一笔半导体 ETF。第二天开盘前，自己写的程序通知我清仓。从一张 Excel 仓位表到今天的交易系统 v9B，花了十年，有些问题还是等真金白银投进去才碰到。 |
 
 ## Vibe Coding
 
