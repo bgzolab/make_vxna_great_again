@@ -1,5 +1,19 @@
 [
   {
+    "title": "Command & Conquer: Generals updated",
+    "url": "https://macsourceports.com/game/cncgenerals",
+    "date": "2026-12-29T21:17:02Z",
+    "description": "The build of GeneralsX (for Command & Conquer: Generals) for Command & Conquer: Generals has been updated to version 1.5.3 of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "Command & Conquer: Generals - Zero Hour updated",
+    "url": "https://macsourceports.com/game/cncgeneralszh",
+    "date": "2026-12-29T21:17:01Z",
+    "description": "The build of GeneralsX (for Command & Conquer: Generals - Zero Hour) for Command & Conquer: Generals - Zero Hour has been updated to version 1.5.3 of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
     "title": "谭秦东，生命定格在47岁",
     "url": "https://blog.mxdyeah.com/post/tan-qindong-2026",
     "date": "2026-12-29T16:54:57Z",
@@ -12,6 +26,13 @@
     "date": "2026-12-29T16:47:59Z",
     "description": "Apple TV 在国内使用体验和指南",
     "source_root_domain": "baiyun.me"
+  },
+  {
+    "title": "Courier 远程控制AI",
+    "url": "https://elmagnifico.tech/2026/12/30/Courier/",
+    "date": "2026-12-29T16:00:00Z",
+    "description": "Foreword 9月份写 Origin、Grok Bot体验与Gantry（Courier） 的时候，还在吐槽Cursor只能在手机上操作云端的Agent，我电脑上正在干活的那个反而操作不了。 现在 Cursor 倒是可以直接远程控制了， ChatGPT 也可以在手机上连PC端的Codex。按理说Courier到这里就可以不用做了。 结果我手机Root以后，ChatGPT就连不上PC端了。查了半天原因，大概是Root导致的，但是没有明显证据，反正我这台手机上用不了。Cursor倒是还能用，体验也还不错，但是总不能只有一个能用，而且我现在主力用的是ChatGPT，Codex不能远程就很难受了。 QQ/企微智能机器人 之前基于Gantry改的Courier，接了QQ、微信、企业微信，直接给机器人发消息就可以让电脑上的Cursor干活了。 其实单纯发个任务，用QQ还是挺方便的，我对接了机器人自带的菜单，触屏操作也还行 但是都折腾到这里了，干脆自己写个安卓APP算了。 远程控制对比 APP都做出雏形了，才发现已经有不少人做了类似的东西。特别是Orca，连我前面折腾的 微信、QQ 、 企业微信",
+    "source_root_domain": "elmagnifico.tech"
   },
   {
     "title": "Quetoo updated",
@@ -152,6 +173,13 @@
     "date": "2026-12-29T00:44:18Z",
     "description": "Pingus is Lemmings but with penguins. They walk along on their own and you have to get enough of them to the exit by giving them jobs like digging, building bridges or blocking the…",
     "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "我没有人性",
+    "url": "https://www.imhaoliu.com/blog/202612/我没有人性",
+    "date": "2026-12-29T00:00:00Z",
+    "description": "“我们很少会谈论自己的缺点，除非是为了借此赢得别人对我们坦诚的赞美。”",
+    "source_root_domain": "imhaoliu.com"
   },
   {
     "title": "科技资讯中文早报｜2026-12-29",

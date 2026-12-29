@@ -27,8 +27,11 @@ Blocked domains are skipped during fetch and excluded from README and status out
 
 | Date | Title | Summary |
 | --- | --- | --- |
+| 2026-12-29 | [Command & Conquer: Generals updated](https://macsourceports.com/game/cncgenerals) | The build of GeneralsX (for Command & Conquer: Generals) for Command & Conquer: Generals has been updated to version 1.5.3 of the project |
+| 2026-12-29 | [Command & Conquer: Generals - Zero Hour updated](https://macsourceports.com/game/cncgeneralszh) | The build of GeneralsX (for Command & Conquer: Generals - Zero Hour) for Command & Conquer: Generals - Zero Hour has been updated to version 1.5.3 of… |
 | 2026-12-29 | [谭秦东，生命定格在47岁](https://blog.mxdyeah.com/post/tan-qindong-2026) | 2018年，可能有不少人第一次知道谭秦东这个名字。当时，他是一名医生，因为发表了一篇名为《中国神酒“鸿毛药酒”，来自天堂的毒药》的文章，质疑鸿茅药酒的宣传和产品问题，随后被内蒙古凉城警方跨省抓捕... |
 | 2026-12-29 | [Apple TV 在国内使用体验和指南](https://baiyun.me/apple-tv-guide) | Apple TV 在国内使用体验和指南 |
+| 2026-12-29 | [Courier 远程控制AI](https://elmagnifico.tech/2026/12/30/Courier/) | Foreword 9月份写 Origin、Grok Bot体验与Gantry（Courier） 的时候，还在吐槽Cursor只能在手机上操作云端的Agent，我电脑上正在干活的那个反而操作不了。 现在 Cursor 倒是可以直接远程控制了， ChatGPT 也可以在手机上连PC端的Codex。按理说… |
 | 2026-12-29 | [Quetoo updated](https://macsourceports.com/game/quetoo) | The build of Quetoo has been updated to version v1.0.157 of the project |
 | 2026-12-29 | [Dune II updated](https://macsourceports.com/game/dune2) | The build of Dune Legacy for Dune II has been updated to version 1.0.906 of the project |
 | 2026-12-29 | [GemRB updated](https://macsourceports.com/sourceport/gemrb) | The build of GemRB for the Infinity Engine series of games has been updated to version v0.9.6.1 of the project\n\nhttps://macsourceports.com/sourcepor… |
@@ -49,6 +52,7 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-29 | [骂人“人品不行”真的有用吗？](https://mobius.blog/27542.html) | 我不是个爱凑热闹的人，但个站商店彻底关站这件事儿，倒是有些值得我“参与”的细节。 前一次聊到这件事，我显然也没 […] |
 | 2026-12-29 | [Call to Power II updated](https://macsourceports.com/game/ctp2) | The build of Apolyton Call to Power II Source Code Project for Call to Power II has been updated to the latest code of the project |
 | 2026-12-29 | [New Release: Pingus](https://macsourceports.com/game/pingus) | Pingus is Lemmings but with penguins. They walk along on their own and you have to get enough of them to the exit by giving them jobs like digging, bu… |
+| 2026-12-29 | [我没有人性](https://www.imhaoliu.com/blog/202612/我没有人性) | “我们很少会谈论自己的缺点，除非是为了借此赢得别人对我们坦诚的赞美。” |
 | 2026-12-28 | [科技资讯中文早报｜2026-12-29](https://versun.me/tech-news-daily-2026-12-29) | 值得关注 Google 在 Debian 的 anacron 包中发现潜伏一年的后门 Google 在审计 Debian 软件包时发现 anacron 2.3-46 至 2.3-53 版本存在后门：攻击者可以 root 身份运行匹配特定 sha256 哈希的 4KB 载荷。后门由维护者本人在一次“修… |
 | 2026-12-28 | [AI 早报 2026-12-29：美国众议院将举行听证会，五家前沿 AI 公司 CEO 同台作证](https://www.jtxyh.com/daily/2026-12-29/) | 2026-12-29 AI 早报，共 20 条动态。美国众议院能源和商业委员会 12月29日宣布，将于2027年2月9日举行听证会，传唤 Anthropic、Google、Meta、OpenAI 与 SpaceX 的 CEO 分别为 Dario Amodei、Sundar Pichai、Mark… |
 | 2026-12-28 | [BE6500Pro开启SSH的新方式](https://elmagnifico.tech/2026/12/29/MiRouter-BE6500Pro-SSH/) | Foreword 之前写过一篇 BE6500Pro刷机开启SSH ，当时得先找 1.0.46 老固件，用小米路由器修复工具插网线降级，重新初始化完再去后台拿 stok 注入，整个流程挺折腾的。 最近想连家里这台 BE6500Pro，发现 22 端口连不上了，之前的固化失效，固件现在是 1.1.26… |
@@ -138,8 +142,6 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-26 | [New Release: Ultima IV: Quest of the Avatar](https://macsourceports.com/game/ultima4) | Ultima IV: Quest of the Avatar came out on the Apple II in 1985 and it's the one where Richard Garriott decided the series should be about more than k… |
 | 2026-12-26 | [](https://versun.me/tweet-2136630640170954843) | 我们已经开源 Bunny ，欢迎大家直接到@MiniMax_Code 体验！ https://github.com/MiniMax-AI/minimax-code — XingZhu-星筑 Mininax code 开源了！ 感谢！最近还想着要怎么复现Bunny呢，现在开源了就方便好多了！ 原文：… |
 | 2026-12-26 | [SideInstaller 续签踩坑全记录：从小火箭回环被删，到 anisette 刷 36 次才登录](https://zhcn.xyz/article/sideinstaller-renewal-pitfalls-guide) | 真机实录：LocalDevVPN + a-Shell mini 跑新版 siboot，全程手机升 SideInstaller 2.7.1；-20970、DNS 接管、anisette 刷 36 次，坑逐个拆。 |
-| 2026-12-25 | [Command & Conquer: Generals updated](https://macsourceports.com/game/cncgenerals) | The build of GeneralsX (for Command & Conquer: Generals) for Command & Conquer: Generals has been updated to version 1.5.2 of the project |
-| 2026-12-25 | [Command & Conquer: Generals - Zero Hour updated](https://macsourceports.com/game/cncgeneralszh) | The build of GeneralsX (for Command & Conquer: Generals - Zero Hour) for Command & Conquer: Generals - Zero Hour has been updated to version 1.5.2 of… |
 | 2026-12-25 | [科技资讯中文早报｜2026-12-26](https://versun.me/tech-news-daily-2026-12-26) | 值得关注 定时任务工具 Anacron 被植入后门，潜伏一年无人察觉 Matthew Garrett 披露 Linux 定时任务工具 Anacron 被植入后门约一年才被发现，已进入 Debian Testing、Ubuntu 26.10 及多个衍生发行版，最终由 Google 方面察觉。后门隐藏方… |
 | 2026-12-25 | [2026，把杂活交给 AI，把日子放慢一点](https://www.wangwangit.com/2026-%E6%8A%8A%E6%9D%82%E6%B4%BB%E4%BA%A4%E7%BB%99-AI-%E6%8A%8A%E6%97%A5%E5%AD%90%E6%94%BE%E6%85%A2%E4%B8%80%E7%82%B9/) | 2026 年终自述：把服务器、网站和自动化全交给 AI 维护后，人力省了下来，人却在风口焦虑与“清高”质疑里停了下来。聊聊套利与做工具的分歧、世界这个草台班子、我对情商的看法，以及 2027 年安安静静做有趣实用小工具的小念头。 |
 | 2026-12-25 | [AI 说测试通过了，然后呢？](https://www.tortorse.com/archives/ai-says-tests-passed-now-what/) | 屏幕上一片绿色通过，桌前的人却还在盯着看 |
