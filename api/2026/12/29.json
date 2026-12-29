@@ -1,5 +1,96 @@
 [
   {
+    "title": "年终总结 2026：温水里的青蛙",
+    "url": "https://s5s5.me/4301",
+    "date": "2026-12-29T10:30:46Z",
+    "description": "今年就发了一篇博客，年初写改版的那篇。去年还说要多记点东西，结果忙忘了，也懒。再说用 AI 越来越不用动脑，感觉没啥好写的。 要用一句话说今年，就是温水煮青蛙，我就是那只青蛙。 去年 AI 写的代码，我还得认真 review。今年基本不看了，它写得比我还好。以前代码要一行一行地敲，现在开个计划模...",
+    "source_root_domain": "s5s5.me"
+  },
+  {
+    "title": "AI 提效的悖论",
+    "url": "https://hux.ink/posts/paradox-of-ai/",
+    "date": "2026-12-29T08:55:02Z",
+    "description": "公司年初喊出了「All in AI」的口号，临近年底了，让各部门梳理一下日常工作中有哪些可以借助 AI 或数字化工具提效的场景，或是有哪些标准化、重复性的工作环节适合交由 AI 承接。 我一边自己填写，一边收集部门同事交上来的表格，越看越觉得不是滋味，这里面似乎存在着一个悖论。 但凡平日里工作中愿意主动思考、琢磨如何「偷懒」的人，在如今 AI 如此盛行的情况下，大概率早就已经或多或少地在借助 AI「偷懒」了。至少我是如此，凡是碰到一些烦琐且重复性的工作，我的第一反应就是这玩意儿能不能交给 AI 去做。 但问题是，假如我已经借助 AI 实现了部分工作的自动化，原本需要花费一天时间才能完成的工作，如今只需要几个小时，甚至几分钟就能搞定了，我有多大的意愿将这一过程全盘托出呢？这不相当于主动告诉公司，我目前的工作量并不饱和，还可以再给我安排一些工作？再进一步，假如我手头上绝大部分的工作都可以交由 AI 完成，那我这个岗位是不是也可以一并优化掉了？折腾了半天，自己倒成了 AI 提效的牺牲品。 而另外一部分平日里就缺乏这方面主动思考意识的人，任由你 AI 如何日新月异，我自岿然不动。过去怎么干的，",
+    "source_root_domain": "hux.ink"
+  },
+  {
+    "title": "投资自己这件事，我好像做反了",
+    "url": "https://www.tortorse.com/archives/investing-in-myself-backwards/",
+    "date": "2026-12-29T07:49:01Z",
+    "description": "书桌一头堆着新买的课和书，另一头却闲置着自己攒了二十年的笔记与经验",
+    "source_root_domain": "tortorse.com"
+  },
+  {
+    "title": "怎样成为一名二手 CD 垃圾佬",
+    "url": "https://www.hecaitou.com/2026/12/a-guide-to-used-cd-bin-diving.html",
+    "date": "2026-12-29T05:37:41Z",
+    "description": "来吧，分享一下我的网上二手 CD 捡垃圾心得： 我这个垃圾佬在网上整天买二手 CD，就有网友问：不怕买到盗版吗？ 其实还真不用担心。先看图 1： 二手古典音乐 CD 就是这个价，都是正版。因为当年出太多了，全世界人民消化不掉，又加上 MP3 出现，人都跑了，所以大量积压，都是当垃圾卖。如果你不挑首版，什么银圈，什么名碟，也不在乎是二手，不在乎壳裂，大可以随便买。我这张图里，大多都是著名音乐品牌出品，又如何呢？ 图 2： 爵士也类似，当年出多了，更不幸的是，现在它变成了小众。这张图是著名专辑，即便小众，也是可以割一下小众韭菜的著名专辑，所以价格在 50 线，也都是正版。 图 3： 任何一个碟店，你按照价格升序选一下，从这些最便宜的碟里选几张回家试试，一般就是和一家新店打交道的第一步，都是正版，那就继续。不过，一般 10 元碟的确都是正版。 图 4：这种各种著名、知名、流行专辑全有，价格齐刷刷卡在 25 元上的，别问了，肯定不是正版，而且全国就统一几家供应商，你闲鱼找到上游的店，还可以降到 20。不推荐。 图 5：绝对正版，绝对全新，绝对海淘，你自己淘绝对没它便宜。别问了，我试过的，你别挣",
+    "source_root_domain": "hecaitou.com"
+  },
+  {
+    "title": "二十八岁，又是一次重新出发",
+    "url": "https://lynkxu.com/blog/2026-12-28-review.html",
+    "date": "2026-12-29T04:45:48Z",
+    "description": "转眼年底了，又到了写年终的时候。",
+    "source_root_domain": "lynkxu.com"
+  },
+  {
+    "title": "",
+    "url": "https://versun.me/tweet-2137760587673387023",
+    "date": "2026-12-29T04:00:16Z",
+    "description": "给 paseo-email 插件添加了 AI 自动化功能，可以让 AI 进行垃圾邮件过滤，也可以自动回复等等 — Versun 给 paseo-email 加了个邮件翻译功能，接下来就是完善交互细节了 原文： X",
+    "source_root_domain": "versun.me"
+  },
+  {
+    "title": "“Agent + OPC”、人在环路与组织即 Harness：AI 原生时代的组织范式重构",
+    "url": "https://luweiqing.com/gossip/Agent-OPC-Harness-AI.html",
+    "date": "2026-12-29T03:47:00Z",
+    "description": "核心结论截至 2026 年底，产业实证、组织经济学研究与一线工程实践共同指向一个带关键修正的判断：“‘Agent + OPC’催生松散组织网络、‘人在环路（Loop）’长期存在、组织设计即 Ha...",
+    "source_root_domain": "luweiqing.com"
+  },
+  {
+    "title": "New Release: Cortex Command",
+    "url": "https://macsourceports.com/game/cortexcommand",
+    "date": "2026-12-29T03:03:31Z",
+    "description": "In Cortex Command you're a brain. You sit in your bunker digging up gold, spend it on soldiers, robots and weapons that get dropped in from orbit, and take control of them one at a time to…",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "别信什么「睡大觉理论」",
+    "url": "https://blog.solazy.me/20261229/",
+    "date": "2026-12-29T03:00:00Z",
+    "description": "最近总刷到这个什么睡大觉理论",
+    "source_root_domain": "solazy.me"
+  },
+  {
+    "title": "2026 年终总结",
+    "url": "https://ssshooter.com/2026-summary/",
+    "date": "2026-12-29T01:37:41Z",
+    "description": "2026 年终总结：公司欠薪后再次失业，在 AI 时代找工作只剩麻木；买了 Lenny's Product Pass 折腾 AI 服务，回阳江老家帮表姐看咖啡店；微信读书 365 挑战终结、年度歌单与 A 股定投教训，以及明年继续做 Mind Elixir 和独立游戏的展望。",
+    "source_root_domain": "ssshooter.com"
+  },
+  {
+    "title": "骂人“人品不行”真的有用吗？",
+    "url": "https://mobius.blog/27542.html",
+    "date": "2026-12-29T01:30:00Z",
+    "description": "我不是个爱凑热闹的人，但个站商店彻底关站这件事儿，倒是有些值得我“参与”的细节。 前一次聊到这件事，我显然也没 […]",
+    "source_root_domain": "mobius.blog"
+  },
+  {
+    "title": "Call to Power II updated",
+    "url": "https://macsourceports.com/game/ctp2",
+    "date": "2026-12-29T01:29:01Z",
+    "description": "The build of Apolyton Call to Power II Source Code Project for Call to Power II has been updated to the latest code of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "New Release: Pingus",
+    "url": "https://macsourceports.com/game/pingus",
+    "date": "2026-12-29T00:44:18Z",
+    "description": "Pingus is Lemmings but with penguins. They walk along on their own and you have to get enough of them to the exit by giving them jobs like digging, building bridges or blocking the…",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
     "title": "科技资讯中文早报｜2026-12-29",
     "url": "https://versun.me/tech-news-daily-2026-12-29",
     "date": "2026-12-28T23:15:57Z",
@@ -245,6 +336,13 @@
     "source_root_domain": "bg7zag.com"
   },
   {
+    "title": "先秦键政大成——《道德经》一、二章句",
+    "url": "https://blog.est.im/2026/stderr-40",
+    "date": "2026-12-28T07:04:00Z",
+    "description": "我也不知道为啥，突发奇想，根据本人几十年键政经验，翻译下《道德经》，by 键政版est 这辈子还真没有仔细完整读过这货，俗话说，writing is knowing，按自己的理解手打写一遍，记忆才比较深刻。 老子原文按自认为合理的方式摘录，不强行和特定版本对齐。括号是我的吐槽 道可道，非恒道，名可名，非恒名；無名，天地之始，有名，萬物之母。故恒无欲也，以观其眇；恒有欲也，以观其所噭；此兩者，同出而異名，同謂之玄。玄之又玄，眾妙之門。 世间那么多道理，道理能被讲出来，但能否长久？名字喊习惯了，会不会脱离原来的意思？ 天地间那么多稀奇古怪的事儿，起初，都叫不上名字把； 可以说，万事万物都是被起了个名字，才诞生了万事万物。 （最直接的例子，很多颜色在一些语言里就分不出。各语言里的色彩也不是严格对应的） 常常无意中碰见的道理，才得窥见玄妙。你故意去学反而搞不好只认识到一个皮毛； 以上两种情况，其实是从同一个底层世界（道）里生长出来的，只是因为你观察角度不同、起的名字不同罢了。是不是很玄妙？ 这个玄妙的本质，其实打开了去神秘化的大门。 天下皆知美之为美，斯恶已。皆知善之为善，斯不善已。故有无相生",
+    "source_root_domain": "feedburner.com"
+  },
+  {
     "title": "南京的雪",
     "url": "https://blog.thetbw.xyz/archives/nanjing-snow",
     "date": "2026-12-28T05:58:05Z",
@@ -330,7 +428,7 @@
   },
   {
     "title": "Memos #2026-12-27",
-    "url": "https://blog.itaober.com/memos/memo_20261227154227_khirm8",
+    "url": "https://blog.itaober.com/memos/2026-12-27",
     "date": "2026-12-28T00:00:00Z",
     "description": "23:43 澳门一日游",
     "source_root_domain": "itaober.com"
@@ -343,6 +441,13 @@
     "source_root_domain": "gaoyu.me"
   },
   {
+    "title": "Memos #2026-12-27",
+    "url": "https://blog.itaober.com/memos/memo_20261227154227_khirm8",
+    "date": "2026-12-28T00:00:00Z",
+    "description": "23:43 澳门一日游",
+    "source_root_domain": "itaober.com"
+  },
+  {
     "title": "科技资讯中文早报｜2026-12-28",
     "url": "https://versun.me/tech-news-daily-2026-12-28",
     "date": "2026-12-27T23:19:24Z",
@@ -353,7 +458,7 @@
     "title": "AI 早报 2026-12-28：多家中资银行收紧银企直联支付，部分交易增加人工复核",
     "url": "https://www.jtxyh.com/daily/2026-12-28/",
     "date": "2026-12-27T16:00:00Z",
-    "description": "2026-12-28 AI 早报，共 12 条动态。彭博社12月28日援引知情人士报道，近期 AI 辅助网络攻击造成企业资金损失后，多家中国银行和企业正加强银企直联的支付控制。12月28日，韩国个人信息保护委员会发布 AI 智能体个人信息处理指南，并修订 AI 隐私风险管理模型。",
+    "description": "2026-12-28 AI 早报，共 12 条动态。彭博社12月28日援引知情人士报道，近期 AI 辅助网络攻击造成企业资金损失后，多家中国银行和企业正加强银企直联支付控制。12月28日，韩国个人信息保护委员会发布 AI 智能体个人信息处理指南，并修订 AI 隐私风险管理模型。",
     "source_root_domain": "jtxyh.com"
   },
   {

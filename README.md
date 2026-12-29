@@ -27,6 +27,19 @@ Blocked domains are skipped during fetch and excluded from README and status out
 
 | Date | Title | Summary |
 | --- | --- | --- |
+| 2026-12-29 | [年终总结 2026：温水里的青蛙](https://s5s5.me/4301) | 今年就发了一篇博客，年初写改版的那篇。去年还说要多记点东西，结果忙忘了，也懒。再说用 AI 越来越不用动脑，感觉没啥好写的。 要用一句话说今年，就是温水煮青蛙，我就是那只青蛙。 去年 AI 写的代码，我还得认真 review。今年基本不看了，它写得比我还好。以前代码要一行一行地敲，现在开个计划模..… |
+| 2026-12-29 | [AI 提效的悖论](https://hux.ink/posts/paradox-of-ai/) | 公司年初喊出了「All in AI」的口号，临近年底了，让各部门梳理一下日常工作中有哪些可以借助 AI 或数字化工具提效的场景，或是有哪些标准化、重复性的工作环节适合交由 AI 承接。 我一边自己填写，一边收集部门同事交上来的表格，越看越觉得不是滋味，这里面似乎存在着一个悖论。 但凡平日里工作中愿意… |
+| 2026-12-29 | [投资自己这件事，我好像做反了](https://www.tortorse.com/archives/investing-in-myself-backwards/) | 书桌一头堆着新买的课和书，另一头却闲置着自己攒了二十年的笔记与经验 |
+| 2026-12-29 | [怎样成为一名二手 CD 垃圾佬](https://www.hecaitou.com/2026/12/a-guide-to-used-cd-bin-diving.html) | 来吧，分享一下我的网上二手 CD 捡垃圾心得： 我这个垃圾佬在网上整天买二手 CD，就有网友问：不怕买到盗版吗？ 其实还真不用担心。先看图 1： 二手古典音乐 CD 就是这个价，都是正版。因为当年出太多了，全世界人民消化不掉，又加上 MP3 出现，人都跑了，所以大量积压，都是当垃圾卖。如果你不挑首版… |
+| 2026-12-29 | [二十八岁，又是一次重新出发](https://lynkxu.com/blog/2026-12-28-review.html) | 转眼年底了，又到了写年终的时候。 |
+| 2026-12-29 | [](https://versun.me/tweet-2137760587673387023) | 给 paseo-email 插件添加了 AI 自动化功能，可以让 AI 进行垃圾邮件过滤，也可以自动回复等等 — Versun 给 paseo-email 加了个邮件翻译功能，接下来就是完善交互细节了 原文： X |
+| 2026-12-29 | [“Agent + OPC”、人在环路与组织即 Harness：AI 原生时代的组织范式重构](https://luweiqing.com/gossip/Agent-OPC-Harness-AI.html) | 核心结论截至 2026 年底，产业实证、组织经济学研究与一线工程实践共同指向一个带关键修正的判断：“‘Agent + OPC’催生松散组织网络、‘人在环路（Loop）’长期存在、组织设计即 Ha... |
+| 2026-12-29 | [New Release: Cortex Command](https://macsourceports.com/game/cortexcommand) | In Cortex Command you're a brain. You sit in your bunker digging up gold, spend it on soldiers, robots and weapons that get dropped in from orbit, and… |
+| 2026-12-29 | [别信什么「睡大觉理论」](https://blog.solazy.me/20261229/) | 最近总刷到这个什么睡大觉理论 |
+| 2026-12-29 | [2026 年终总结](https://ssshooter.com/2026-summary/) | 2026 年终总结：公司欠薪后再次失业，在 AI 时代找工作只剩麻木；买了 Lenny's Product Pass 折腾 AI 服务，回阳江老家帮表姐看咖啡店；微信读书 365 挑战终结、年度歌单与 A 股定投教训，以及明年继续做 Mind Elixir 和独立游戏的展望。 |
+| 2026-12-29 | [骂人“人品不行”真的有用吗？](https://mobius.blog/27542.html) | 我不是个爱凑热闹的人，但个站商店彻底关站这件事儿，倒是有些值得我“参与”的细节。 前一次聊到这件事，我显然也没 […] |
+| 2026-12-29 | [Call to Power II updated](https://macsourceports.com/game/ctp2) | The build of Apolyton Call to Power II Source Code Project for Call to Power II has been updated to the latest code of the project |
+| 2026-12-29 | [New Release: Pingus](https://macsourceports.com/game/pingus) | Pingus is Lemmings but with penguins. They walk along on their own and you have to get enough of them to the exit by giving them jobs like digging, bu… |
 | 2026-12-28 | [科技资讯中文早报｜2026-12-29](https://versun.me/tech-news-daily-2026-12-29) | 值得关注 Google 在 Debian 的 anacron 包中发现潜伏一年的后门 Google 在审计 Debian 软件包时发现 anacron 2.3-46 至 2.3-53 版本存在后门：攻击者可以 root 身份运行匹配特定 sha256 哈希的 4KB 载荷。后门由维护者本人在一次“修… |
 | 2026-12-28 | [BE6500Pro开启SSH的新方式](https://elmagnifico.tech/2026/12/29/MiRouter-BE6500Pro-SSH/) | Foreword 之前写过一篇 BE6500Pro刷机开启SSH ，当时得先找 1.0.46 老固件，用小米路由器修复工具插网线降级，重新初始化完再去后台拿 stok 注入，整个流程挺折腾的。 最近想连家里这台 BE6500Pro，发现 22 端口连不上了，之前的固化失效，固件现在是 1.1.26… |
 | 2026-12-28 | [R#134 最焦虑的一集](https://blog.sakanano.moe/journals/random_134) | 2026.12.22 ~ 2026.12.28 |
@@ -62,6 +75,7 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-28 | [Xash3D FWGS updated](https://macsourceports.com/sourceport/xash3d-fwgs) | The build of Xash3D FWGS for the Half-Life series of games has been updated to the latest code of the project\n\nhttps://macsourceports.com/sourceport… |
 | 2026-12-28 | [Quake III: Arena updated](https://macsourceports.com/game/quake3arena) | The build of Quake3e for Quake III: Arena has been updated to the latest code of the project |
 | 2026-12-28 | [HamLogPost（日志驿站）](https://blog.bg7zag.com/3062) | HamLogPost（日志驿站） HamLogPost（日志驿站） 是一个面向业余无线电爱好者的本机 UDP […] |
+| 2026-12-28 | [先秦键政大成——《道德经》一、二章句](https://blog.est.im/2026/stderr-40) | 我也不知道为啥，突发奇想，根据本人几十年键政经验，翻译下《道德经》，by 键政版est 这辈子还真没有仔细完整读过这货，俗话说，writing is knowing，按自己的理解手打写一遍，记忆才比较深刻。 老子原文按自认为合理的方式摘录，不强行和特定版本对齐。括号是我的吐槽 道可道，非恒道，名可名… |
 | 2026-12-28 | [南京的雪](https://blog.thetbw.xyz/archives/nanjing-snow) | 前几天南京下了好几天的雪，估计是把今年的雪都下完了。早上一大早就去了明孝陵，南京好几个景点都是7点前免费的，当时已经挺多人了。 两个照片就隔了不到一个月，南京的秋天就是这么短 早上出发的大雪 然后还有一个乌龙，因为雪太大把车牌挡住了，今天停车还没收钱，加上景区也是免费时段进去的。停车是在南京海底世界… |
 | 2026-12-28 | [顺着车多说几句](https://www.hecaitou.com/2026/12/more-thoughts-on-cars.html) | 昨天既然开了个头，今天不妨顺着车的话题我再多说几句。 几乎我所有的朋友都买了电车，他们也不止一次劝说过我换车，但我还是在开那辆开了 16 年行程不到 5 万公里的老别克。为什么？因为我还在青春期的时候，心里就刻下了关于车的坚固成见---有汽油味的，有巨大轰鸣的，发动机带来阵阵震颤的钢铁巨兽。 汽车本… |
 | 2026-12-28 | [](https://versun.me/tweet-2137420664093216965) | Paseo Email 插件已经上线啦， 你现在可以在 Paseo 里收发邮件了😎 这是我做的第 4 个 Paseo 插件 你可以让 AI 直接替你处理所有邮件， 它还附带一个邮件隐私报告，主动拦截各种追踪器和链接https://paseo.sh/zh-CN/plugins/versun/email… |
@@ -74,10 +88,11 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-28 | [真好笑，现在的喜剧不让人笑了](https://mobius.blog/27533.html) | 不知道从什么时候开始，喜剧得让人“流眼泪”，已经成了一种“高级”的评判机制。喜剧不仅仅得用来看懂，现在还得有一 […] |
 | 2026-12-28 | [Prehistorik updated](https://macsourceports.com/game/prehistorik) | The build of Olduvai for Prehistorik has been updated to version 0.9.13 of the project |
 | 2026-12-28 | [大脑充血 Vol.107：Everything is or will be broken](https://www.geedea.pro/weekly/107/) | 在隆冬，我意识到下一个夏天只会变得更糟。 我说了「不」 ℹ️ The Year I Said No People that have bought into the AI hype (especially the critical-hypist), will concoct the most asi… |
-| 2026-12-28 | [Memos #2026-12-27](https://blog.itaober.com/memos/memo_20261227154227_khirm8) | 23:43 澳门一日游 |
+| 2026-12-28 | [Memos #2026-12-27](https://blog.itaober.com/memos/2026-12-27) | 23:43 澳门一日游 |
 | 2026-12-28 | [软件开发进入黑暗森林时代](https://gaoyu.me/blog/37-app-mode-is-dead) | 人人都隐忍着不发demo，像猎人一样等待着别人暴露。 |
+| 2026-12-28 | [Memos #2026-12-27](https://blog.itaober.com/memos/memo_20261227154227_khirm8) | 23:43 澳门一日游 |
 | 2026-12-27 | [科技资讯中文早报｜2026-12-28](https://versun.me/tech-news-daily-2026-12-28) | 值得关注 Google DeepMind 为 Gemini 部署密码分析专项防护 Google DeepMind 宣布在最新 Gemini 模型（Carbon、Neon）上线专用防护，禁止用模型破解广泛使用的加密方案或削弱其硬度假设，并更新生成式 AI 禁用政策。背景是 NSA、CISA 等本月敦促… |
-| 2026-12-27 | [AI 早报 2026-12-28：多家中资银行收紧银企直联支付，部分交易增加人工复核](https://www.jtxyh.com/daily/2026-12-28/) | 2026-12-28 AI 早报，共 12 条动态。彭博社12月28日援引知情人士报道，近期 AI 辅助网络攻击造成企业资金损失后，多家中国银行和企业正加强银企直联的支付控制。12月28日，韩国个人信息保护委员会发布 AI 智能体个人信息处理指南，并修订 AI 隐私风险管理模型。 |
+| 2026-12-27 | [AI 早报 2026-12-28：多家中资银行收紧银企直联支付，部分交易增加人工复核](https://www.jtxyh.com/daily/2026-12-28/) | 2026-12-28 AI 早报，共 12 条动态。彭博社12月28日援引知情人士报道，近期 AI 辅助网络攻击造成企业资金损失后，多家中国银行和企业正加强银企直联支付控制。12月28日，韩国个人信息保护委员会发布 AI 智能体个人信息处理指南，并修订 AI 隐私风险管理模型。 |
 | 2026-12-27 | [逆向、破解和AI安全模型](https://elmagnifico.tech/2026/12/28/DeepSeek-Security-Daybreak/) | Foreword 新的模型写代码确实越来越好用了，但是逆向、破解这方面越来越难用，经常不响应。 上次 逆向UU远程 ，我只是想知道帧率、码率这两个数是从哪里来的，前前后后用了好几个Agent。特别是GPT 6.3，刚看了一眼代码，直接给我弹了个Daybreak出来。我当时还怀疑是客户端给我拦了，毕竟… |
 | 2026-12-27 | [#97 NGH 更新：一种新的游戏评分形式](https://fenx.work/game-journey-score/) | 横看成岭侧成峰，甘苦尽在折线中 |
 | 2026-12-27 | [](https://versun.me/tweet-2137179546189500760) | 我的小鹏 P7+ 的智驾最近升级到了 VLA2.0 蒸馏版，开了一段时间，感觉提升非常大 第一次觉得智驾开得比我好，跟车和变道还有刹车都非常丝滑， 特别是并道汇入和插队的时机把握得比我还准，在之前我都要手动并道汇入的，因为怕被骂，现在交给智驾，也怕被骂，每次都觉得"这也行，牛批" 原文： X |
@@ -107,7 +122,6 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-26 | ["Mac is not that similar to Linux, prof"](https://www.geedea.pro/en/article/mac-unix/) | Back in my freshman year, my C programming professor told us that one of the benefits developing on macOS is that it’s very similar to Linux. He argue… |
 | 2026-12-26 | [GogoZune：为 Zune一代 30G 开发的 MacOS 原生管理软件](https://luweiqing.com/gossip/GogoZune-Zune-30G-MacOS.html) | Zune一代，微软出品的古老的音乐播放器，最近几年被人认识是因为漫威电影，星爵的随身听https://github.com/sluke/gogozune/简介基于 Go 1.27+ 与 egoi... |
 | 2026-12-26 | [](https://versun.me/tweet-2136801020248539645) | 上海今天都这么冻了，竟然还不下雪！ 老天你是冻着玩我们呢 原文： X |
-| 2026-12-26 | [Call to Power II updated](https://macsourceports.com/game/ctp2) | The build of Apolyton Call to Power II Source Code Project for Call to Power II has been updated to the latest code of the project |
 | 2026-12-26 | [Attention is all you need 新解](https://www.ixiqin.com/2026/12/26/attention-is-all-you-need/) | 前几天，跟我合租了六年 SetApp 的朋友问我：‘这玩意儿还有续费的必要吗？’作为一个 Token 近乎自由 […] |
 | 2026-12-26 | [最好的年终个人总结工具](https://www.hecaitou.com/2026/12/the-best-year-end-review-tool.html) | 我知道每次到了岁末年终，很多人就会想着给自己做个年度个人总结，回顾自己过去的这一年。然而，一想到写字这件事情，就再次拿起手机开始刷，决定把写总结这件事彻底忘记，而是在手机上去找来年的星座或者流年运程。 今年不同，如果你是一个 AI 使用者，日常生活里频繁和你的 AI 互动，那么你可能没有意识到一件事… |
 | 2026-12-26 | [转载：荣格阴影理论介绍](https://www.hecaitou.com/2026/12/jung-shadow-dark-side-life-purpose.html) | 这篇文章最近在网上很流行，作者是： @Thefishermanm 。原文是葡萄牙文，我用 AI 翻译为中文。以下是中文翻译： 在你的内心深处，住着一个你从未向任何人介绍过的人。 就是那个心怀嫉妒却面带微笑的人，那个满腔怒火却强行咽下的人，那个渴望着自己不愿承认之物、在沉默中评判他人、怀有与自身所建构… |
