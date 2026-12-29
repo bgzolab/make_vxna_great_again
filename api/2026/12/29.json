@@ -1,0 +1,485 @@
+[
+  {
+    "title": "科技资讯中文早报｜2026-12-29",
+    "url": "https://versun.me/tech-news-daily-2026-12-29",
+    "date": "2026-12-28T23:15:57Z",
+    "description": "值得关注 Google 在 Debian 的 anacron 包中发现潜伏一年的后门 Google 在审计 Debian 软件包时发现 anacron 2.3-46 至 2.3-53 版本存在后门：攻击者可以 root 身份运行匹配特定 sha256 哈希的 4KB 载荷。后门由维护者本人在一次“修复 bug”的提交中植入，从进入到被发现历时约一年。 观点 : 维护者自投后门的模式再次证明仅靠人工审查防不住供应链攻击，AI 自动漏洞挖掘可能成为为数不多的反制手段。 行动建议 : 检查系统和镜像中 anacron 版本是否落在受影响区间，服务器环境建议直接移除该包。",
+    "source_root_domain": "versun.me"
+  },
+  {
+    "title": "BE6500Pro开启SSH的新方式",
+    "url": "https://elmagnifico.tech/2026/12/29/MiRouter-BE6500Pro-SSH/",
+    "date": "2026-12-28T16:00:00Z",
+    "description": "Foreword 之前写过一篇 BE6500Pro刷机开启SSH ，当时得先找 1.0.46 老固件，用小米路由器修复工具插网线降级，重新初始化完再去后台拿 stok 注入，整个流程挺折腾的。 最近想连家里这台 BE6500Pro，发现 22 端口连不上了，之前的固化失效，固件现在是 1.1.26 。重新搜了一下解锁办法，看到一个专门给 AI Agent 准备的仓库 miwifi-ssh-unlock ，不用降级、不用拆机，直接把仓库链接和路由器地址丢给 AI 就能跑完，确实方便很多。 miwifi-ssh-unlock https://github.com/m1racle1217/miwifi-ssh-unlock 这个仓库从一开始就是按“给 AI Agent 调用”来写的。里面自带了一份 AGENTS.md ，把前置检查、解锁、固化、验证、关闭自动升级、安装 ShellCrash 全做成了非交互脚本，每一步都有明确的退出码和输出，Agent 读完就能自己往下走。 用法很简单，直接把下面这段话发给 Cursor、Claude Code 或 Codex 这类能跑命令的 Agent 就行",
+    "source_root_domain": "elmagnifico.tech"
+  },
+  {
+    "title": "R#134 最焦虑的一集",
+    "url": "https://blog.sakanano.moe/journals/random_134",
+    "date": "2026-12-28T15:48:00Z",
+    "description": "2026.12.22 ~ 2026.12.28",
+    "source_root_domain": "sakanano.moe"
+  },
+  {
+    "title": "age 和 Yubikey 常用的命令",
+    "url": "https://blog.vvzero.com/2026/12/28/age-and-yubikey-commands/",
+    "date": "2026-12-28T12:43:42Z",
+    "description": "参见和下载 age age-plugin-yub",
+    "source_root_domain": "vvzero.com"
+  },
+  {
+    "title": "Ultimate Lemmings updated",
+    "url": "https://macsourceports.com/sourceport/ultimatelemmings",
+    "date": "2026-12-28T12:00:45Z",
+    "description": "The build of Ultimate Lemmings for the Lemmings series of games has been updated to version v3.6 of the project\\n\\nhttps://macsourceports.com/sourceport/ultimatelemmings\\n\\n#macgaming #retrogaming #macOS #ultimatelemmings #gaming #apple #m1 #m2 #m3 #applesilicon\\n\\n",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "Quetoo updated",
+    "url": "https://macsourceports.com/game/quetoo",
+    "date": "2026-12-28T12:00:44Z",
+    "description": "The build of Quetoo has been updated to version v1.0.156 of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "Battle Isle 4: Incubation updated",
+    "url": "https://macsourceports.com/game/incubation",
+    "date": "2026-12-28T12:00:43Z",
+    "description": "The build of Incubation for Battle Isle 4: Incubation has been updated to version v0.2.2 of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "Dune II updated",
+    "url": "https://macsourceports.com/game/dune2",
+    "date": "2026-12-28T12:00:42Z",
+    "description": "The build of Dune Legacy for Dune II has been updated to version 1.0.904 of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "《关键时刻行动手册》01 遇到困境怎么办？",
+    "url": "https://blog.brmys.cn/4-Archives/%E8%AF%AD%E9%9B%80%E7%9F%A5%E8%AF%86%E5%BA%93-2025.08.22/%E8%8B%8F%E8%8B%8F%E7%9A%84%E8%BE%93%E5%87%BA%E3%80%90Output%E3%80%91/002-%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0/002-%E5%90%B4%E5%86%9B%E6%9D%A5%E4%BF%A12/%E3%80%8A%E5%85%B3%E9%94%AE%E6%97%B6%E5%88%BB%E8%A1%8C%E5%8A%A8%E6%89%8B%E5%86%8C%E3%80%8B01-%E9%81%87%E5%88%B0%E5%9B%B0%E5%A2%83%E6%80%8E%E4%B9%88%E5%8A%9E%EF%BC%9F",
+    "date": "2026-12-28T09:50:41Z",
+    "description": "01 遇到困境怎么办？.mp3 01 遇到困境怎么办？.pdf 笔记： 遇到困境时的三个错误做法： 1、第⼀种是赌徒⼼理： 当⼀个⼈开始以赌徒⼼理追求⽬标时，也会吸引来那些利⽤他的⼼理压⼒、迎合他的需要，趁机赚便宜的⼈。 2、第⼆种错误的做法是在成败还没有完全确定时，⼀看苗头不对，马上改变策略。 今天有⼀个词，叫做“闪”，这个词本来不是贬义词，却成为了很多⼈做事情不愿意往深⾥做的借口。 这类⼈做什么事情遇到⼀点⿇烦就想着换⼀件事情做，这和前⾯那种⼀条道⾛到⿊的做法恰恰相反。 3、第三种错误的做法： 有的⼈遭遇失败之后既不是⼀条道⾛到⿊，也不是⽴刻换⽅向， ⽽是会变得消沉。 有的⼈会因此开始⾃怜...",
+    "source_root_domain": "brmys.cn"
+  },
+  {
+    "title": "《吴军来信2》学习目录",
+    "url": "https://blog.brmys.cn/4-Archives/%E8%AF%AD%E9%9B%80%E7%9F%A5%E8%AF%86%E5%BA%93-2025.08.22/%E8%8B%8F%E8%8B%8F%E7%9A%84%E8%BE%93%E5%87%BA%E3%80%90Output%E3%80%91/002-%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0/002-%E5%90%B4%E5%86%9B%E6%9D%A5%E4%BF%A12/%E3%80%8A%E5%90%B4%E5%86%9B%E6%9D%A5%E4%BF%A12%E3%80%8B%E5%AD%A6%E4%B9%A0%E7%9B%AE%E5%BD%95",
+    "date": "2026-12-28T09:50:41Z",
+    "description": "发刊词-用一年时间，重建底层逻辑 《关键时刻行动手册》01 遇到困境怎么办？.",
+    "source_root_domain": "brmys.cn"
+  },
+  {
+    "title": "《小狗钱钱》24年重读——原则篇",
+    "url": "https://blog.brmys.cn/4-Archives/%E8%AF%AD%E9%9B%80%E7%9F%A5%E8%AF%86%E5%BA%93-2025.08.22/%E8%8B%8F%E8%8B%8F%E7%9A%84%E8%BE%93%E5%87%BA%E3%80%90Output%E3%80%91/%E4%B9%A6%E7%B1%8D%E9%98%85%E8%AF%BB/002-%E3%80%8A%E5%B0%8F%E7%8B%97%E9%92%B1%E9%92%B1%E3%80%8B/%E3%80%8A%E5%B0%8F%E7%8B%97%E9%92%B1%E9%92%B1%E3%80%8B24%E5%B9%B4%E9%87%8D%E8%AF%BB%E2%80%94%E2%80%94%E5%8E%9F%E5%88%99%E7%AF%87",
+    "date": "2026-12-28T09:50:41Z",
+    "description": "《小狗钱钱》24年重读——原则篇 读书笔记原则篇苏苏笔记 原来是用来实时对标，提醒自己的。 1、当你想要什么的时候，请清晰的说清楚，给宇宙下订单的前提是，说清楚时间、地点、人物、物品名称，不然东西是寄不到的。 2、真正付诸实践要比纯粹的思考有用多了，不需要完全搞懂再行动。 3、没有试试看这一说，只有两个选择——做或者不做。 4、把精力投入到自己喜欢的事情上面。 5、当你想要某个东西的时候，必须设想自己已经拥有了这些东西，这样你的小愿望才会变成一种强烈的渴望。 6、你是否能挣到钱，最关键的并不是你有没有好点子，也不是你有多聪明，而是你的自信程度。 7、不断思考我能为别人解决什么难题？并把注意力放...",
+    "source_root_domain": "brmys.cn"
+  },
+  {
+    "title": "《小狗钱钱》24年重读——行动篇",
+    "url": "https://blog.brmys.cn/4-Archives/%E8%AF%AD%E9%9B%80%E7%9F%A5%E8%AF%86%E5%BA%93-2025.08.22/%E8%8B%8F%E8%8B%8F%E7%9A%84%E8%BE%93%E5%87%BA%E3%80%90Output%E3%80%91/%E4%B9%A6%E7%B1%8D%E9%98%85%E8%AF%BB/002-%E3%80%8A%E5%B0%8F%E7%8B%97%E9%92%B1%E9%92%B1%E3%80%8B/%E3%80%8A%E5%B0%8F%E7%8B%97%E9%92%B1%E9%92%B1%E3%80%8B24%E5%B9%B4%E9%87%8D%E8%AF%BB%E2%80%94%E2%80%94%E8%A1%8C%E5%8A%A8%E7%AF%87",
+    "date": "2026-12-28T09:50:41Z",
+    "description": "《小狗钱钱》24年重读——行动篇 读书笔记行动篇苏苏笔记 1、想出10个你想变得富有的原因。 2、做好3件事，轻易改变自己的想法。 1）用Notion建立梦想清单相册； 收集与自己愿望有关的照片，通过照片来思考梦想。 2）每天看几遍相册，想象梦想实现的画面； 3）“你可以做的第三件事就是准备一个梦想储蓄罐。”为自己的每一个梦想各准备一个储蓄罐。一旦储蓄罐准备好，你就应当把省下的每一分钱放进去。” 3、如何获得自信？写《成功日记》。 001 准备一个专门的本子（和复盘分开），取名《成功日记》； 002 把所有做成功的事情记录进去； 003 每天都做这件事，每次都至少写5条个人成果，任何小事都可以...",
+    "source_root_domain": "brmys.cn"
+  },
+  {
+    "title": "《小狗钱钱》24年重读——认知篇",
+    "url": "https://blog.brmys.cn/4-Archives/%E8%AF%AD%E9%9B%80%E7%9F%A5%E8%AF%86%E5%BA%93-2025.08.22/%E8%8B%8F%E8%8B%8F%E7%9A%84%E8%BE%93%E5%87%BA%E3%80%90Output%E3%80%91/%E4%B9%A6%E7%B1%8D%E9%98%85%E8%AF%BB/002-%E3%80%8A%E5%B0%8F%E7%8B%97%E9%92%B1%E9%92%B1%E3%80%8B/%E3%80%8A%E5%B0%8F%E7%8B%97%E9%92%B1%E9%92%B1%E3%80%8B24%E5%B9%B4%E9%87%8D%E8%AF%BB%E2%80%94%E2%80%94%E8%AE%A4%E7%9F%A5%E7%AF%87",
+    "date": "2026-12-28T09:50:41Z",
+    "description": "《小狗钱钱》24年重读——认知篇 读书笔记认知篇苏苏笔记 1、所有的原则自古有之。 2、财富应该是某种思想观点、某种以富裕为导向的信仰的产品。 3、“并非困难使我们放弃，而是因为我们放弃，才显得如此困难。” 4、钱不是人一生中最重要的东西。可是假如我们缺钱的话，钱就会变得格外重要。 5、“大多数人并不清楚自己想要的是什么，他们只知道，自己想得到更多的东西。你可以把自己的生活想象成一家很大的邮购公司。如果你给一家邮购公司写信说‘请给我寄一些好东西来’，你肯定什么都得不到。我们的愿望也是一样。我们必须确切地知道自己心里渴望的是什么才行。” 6、想象梦想实现的画面。 “人们把这种行为称作‘视觉化’。...",
+    "source_root_domain": "brmys.cn"
+  },
+  {
+    "title": "《资本论》.excalidraw",
+    "url": "https://blog.brmys.cn/1-Article/%E8%AF%BB%E4%B9%A6%E7%AC%94%E8%AE%B0/%E3%80%8A%E8%B5%84%E6%9C%AC%E8%AE%BA%E3%80%8B/%E3%80%8A%E8%B5%84%E6%9C%AC%E8%AE%BA%E3%80%8B.excalidraw",
+    "date": "2026-12-28T09:50:41Z",
+    "description": "⚠ Switch to EXCALIDRAW VIEW in the MORE OPTIONS menu of this document.",
+    "source_root_domain": "brmys.cn"
+  },
+  {
+    "title": "《资本论》概念关系图.excalidraw",
+    "url": "https://blog.brmys.cn/1-Article/%E8%AF%BE%E7%A8%8B%E5%AD%A6%E4%B9%A0/02-%EF%BC%A2%E7%AB%99%E8%A7%86%E9%A2%91/001-%E3%80%90%E5%85%AC%E5%BC%80%E8%AF%BE%E3%80%91-%E5%A4%8D%E6%97%A6%E5%A4%A7%E5%AD%A6%E3%80%8A%E9%87%8D%E8%AF%BB%E8%B5%84%E6%9C%AC%E8%AE%BA%E3%80%8B-%E7%8E%8B%E5%BE%B7%E5%B3%B0/%E3%80%8A%E8%B5%84%E6%9C%AC%E8%AE%BA%E3%80%8B%E6%A6%82%E5%BF%B5%E5%85%B3%E7%B3%BB%E5%9B%BE.excalidraw",
+    "date": "2026-12-28T09:50:41Z",
+    "description": "⚠ Switch to EXCALIDRAW VIEW in the MORE OPTIONS menu of this document.",
+    "source_root_domain": "brmys.cn"
+  },
+  {
+    "title": "【H-001】如何激发员工的行动力？",
+    "url": "https://blog.brmys.cn/4-Archives/%E8%AF%AD%E9%9B%80%E7%9F%A5%E8%AF%86%E5%BA%93-2025.08.22/%E8%8B%8F%E8%8B%8F%E7%9A%84%E8%BE%93%E5%87%BA%E3%80%90Output%E3%80%91/%E6%B4%9E%E5%AF%9F%E4%BA%BA%E6%80%A7/%E3%80%90H-001%E3%80%91%E5%A6%82%E4%BD%95%E6%BF%80%E5%8F%91%E5%91%98%E5%B7%A5%E7%9A%84%E8%A1%8C%E5%8A%A8%E5%8A%9B%EF%BC%9F",
+    "date": "2026-12-28T09:50:41Z",
+    "description": "洞察人性 H-001 （副标题：如何更好的操控对方，让对方心甘情愿的把事做好？） 1、给对方一个可能性A。（画个大饼，让你心动） 比如说，小李下面我准备做一个项目，这个项目很不错，可以全方面提升你的能力，我准备带你做一下。 2、找出真正想让对方做的事情B交代给对方。 A的存在可能是一个锚点，但是A的存在就降低了B的成本。对方就有足够的动力把B做好。 当你渴望A的时候，你就会心甘情愿的做很多B以期望得到这个A。 所以老板很多时候说一些漂亮的话，其实就是在降低员工做B的成本，在这个过程中老板就拥有了主动权。 启发—— 从领导的角度，设置好一个合理的A能够有效的调用员工的积极性，前提是A必须兑现。 ...",
+    "source_root_domain": "brmys.cn"
+  },
+  {
+    "title": "【H-002】如何引导对方做决策？",
+    "url": "https://blog.brmys.cn/4-Archives/%E8%AF%AD%E9%9B%80%E7%9F%A5%E8%AF%86%E5%BA%93-2025.08.22/%E8%8B%8F%E8%8B%8F%E7%9A%84%E8%BE%93%E5%87%BA%E3%80%90Output%E3%80%91/%E6%B4%9E%E5%AF%9F%E4%BA%BA%E6%80%A7/%E3%80%90H-002%E3%80%91%E5%A6%82%E4%BD%95%E5%BC%95%E5%AF%BC%E5%AF%B9%E6%96%B9%E5%81%9A%E5%86%B3%E7%AD%96%EF%BC%9F",
+    "date": "2026-12-28T09:50:41Z",
+    "description": "(副标题：如何让对方按照我们的心意行事？) 1、先预设一个不可能项，作为选项A； 2、把你希望的结果，当作选项B； 3、让对方在两个选项里进行二选一。 举例，妈妈教育小孩时常说：你想挨打还是想写作业？ 当然，还有一种情况。 你不希望对方选择A，但是对方选择A的可能性极大该怎么办？ 1、在选项A之外，预设两个选项B和C； 2、不提及A，让对方直接在B和C里进行二选一。 不要问对方要不要A，而是问对方要B还是要C。 举例，孩子在公园玩的很晚，你问她要不要回家，他大概率说不要。 这时候可以换个问法，是要打游戏还是要看电视？ 要看电视，那我们现在回家。 以上方法叫做策略性诱导。 .",
+    "source_root_domain": "brmys.cn"
+  },
+  {
+    "title": "【H-003】四种人性操控术",
+    "url": "https://blog.brmys.cn/4-Archives/%E8%AF%AD%E9%9B%80%E7%9F%A5%E8%AF%86%E5%BA%93-2025.08.22/%E8%8B%8F%E8%8B%8F%E7%9A%84%E8%BE%93%E5%87%BA%E3%80%90Output%E3%80%91/%E6%B4%9E%E5%AF%9F%E4%BA%BA%E6%80%A7/%E3%80%90H-003%E3%80%91%E5%9B%9B%E7%A7%8D%E4%BA%BA%E6%80%A7%E6%93%8D%E6%8E%A7%E6%9C%AF",
+    "date": "2026-12-28T09:50:41Z",
+    "description": ":::warning 点击右上角「回到知识库」查看更多内容 ::: 洞察人性 H-003 一、标签操控术 你想让别人产生什么行为，就给别人贴一个什么样的标签。 你想让老婆做饭，就夸她做得饭好吃；如果想让她越来越喜欢做饭，那么就逢人夸她会做饭，说她是厨神；每次吃完饭无论好吃不好吃，都使劲去夸。 如果老板想让员工更有动力，就弄几个业务模仿、服务之星，被标榜的人肯定干劲十足。（最好还是公开表扬） 如果你想让孩子学习，就跟身边的亲戚朋友说他爱学习（故意漏出风声让孩子听到） 正向启发—— 如果想正向的引导对方，就给对方贴正向的标签。 多在外人面前夸孩子而不是贬低孩子，中国的家庭教育多是打压式教育。 反向...",
+    "source_root_domain": "brmys.cn"
+  },
+  {
+    "title": "【H-004】心安理得的告诉别人你的付出",
+    "url": "https://blog.brmys.cn/4-Archives/%E8%AF%AD%E9%9B%80%E7%9F%A5%E8%AF%86%E5%BA%93-2025.08.22/%E8%8B%8F%E8%8B%8F%E7%9A%84%E8%BE%93%E5%87%BA%E3%80%90Output%E3%80%91/%E6%B4%9E%E5%AF%9F%E4%BA%BA%E6%80%A7/%E3%80%90H-004%E3%80%91%E5%BF%83%E5%AE%89%E7%90%86%E5%BE%97%E7%9A%84%E5%91%8A%E8%AF%89%E5%88%AB%E4%BA%BA%E4%BD%A0%E7%9A%84%E4%BB%98%E5%87%BA",
+    "date": "2026-12-28T09:50:41Z",
+    "description": "我是一个很利他的人， 所以我做事的第一逻辑是先下意识的替对方着想，我能给对方带来什么？ 如果对方请我帮忙，这个忙值得我帮的话，即使我当下很忙，我也不想增加对方的心理负担。 比方说，对方问我忙不忙，请我帮个忙。 其实我很忙的，但是我不光会放下自己手里的事去帮对方，还会和对方说“我不忙”。 其实类似的情况，生活中很常见： 比如， 你自掏腰包请人吃饭，却告诉别人是公家请的。 你花了很多心血做的礼物，却告诉别人是随随便便做的。 你本来就手头很紧，但是别人向你借钱你借给他还告诉他不着急还。 有人说这是你好面子，打肿脸充胖子。 根本原因是因为： 你习惯性的过度换位思考，把烦恼都留给自己，把舒服都留给别人。...",
+    "source_root_domain": "brmys.cn"
+  },
+  {
+    "title": "【H-005】关于洞察人性的6张卡片分享",
+    "url": "https://blog.brmys.cn/4-Archives/%E8%AF%AD%E9%9B%80%E7%9F%A5%E8%AF%86%E5%BA%93-2025.08.22/%E8%8B%8F%E8%8B%8F%E7%9A%84%E8%BE%93%E5%87%BA%E3%80%90Output%E3%80%91/%E6%B4%9E%E5%AF%9F%E4%BA%BA%E6%80%A7/%E3%80%90H-005%E3%80%91%E5%85%B3%E4%BA%8E%E6%B4%9E%E5%AF%9F%E4%BA%BA%E6%80%A7%E7%9A%846%E5%BC%A0%E5%8D%A1%E7%89%87%E5%88%86%E4%BA%AB",
+    "date": "2026-12-28T09:50:41Z",
+    "description": ".",
+    "source_root_domain": "brmys.cn"
+  },
+  {
+    "title": "【主题】如何扩展人脉？（技巧篇）",
+    "url": "https://blog.brmys.cn/4-Archives/%E5%BE%80%E5%B9%B4%E8%BE%93%E5%87%BA/2022/%E3%80%90%E4%B8%BB%E9%A2%98%E3%80%91%E5%A6%82%E4%BD%95%E6%89%A9%E5%B1%95%E4%BA%BA%E8%84%89%EF%BC%9F%EF%BC%88%E6%8A%80%E5%B7%A7%E7%AF%87%EF%BC%89",
+    "date": "2026-12-28T09:50:41Z",
+    "description": "关联主题:: 人脉管理（2025.08.23） 同级:: 2024-10-17_星期四 下一级:: 【主题】如何扩展人脉？（技巧篇） 【时间】2022年1月27日 【分享人】苏苏 在我过往的沟通案例里，有个场景我印象很深刻，很多小伙伴跟我倾诉说自己没有朋友，问我该如何和他人相处。 你想啊，从小到大，幼儿园、小学、初中、高中、大学、步入社会，你接触了那么多的人，你居然说自己没朋友，所以问题一定不是出在对方身上，而是出在你自己身上。 人脉的本质是平等的价值兑换，重要的不是对方有什么价值，而是你能提供什么价值。 “巨大的事物，总有细小的开头。这其中的每一环，一直能够追溯到最初一个微小的善念，一环扣一...",
+    "source_root_domain": "brmys.cn"
+  },
+  {
+    "title": "【人性】2023.12.21-如何帮助对方做决定？",
+    "url": "https://blog.brmys.cn/4-Archives/%E8%AF%AD%E9%9B%80%E7%9F%A5%E8%AF%86%E5%BA%93-2025.08.22/%E8%8B%8F%E8%8B%8F%E7%9A%84%E8%BE%93%E5%87%BA%E3%80%90Output%E3%80%91/001-1000%E4%BB%BD%E8%BE%93%E5%87%BA/%E3%80%90%E4%BA%BA%E6%80%A7%E3%80%912023.12.21-%E5%A6%82%E4%BD%95%E5%B8%AE%E5%8A%A9%E5%AF%B9%E6%96%B9%E5%81%9A%E5%86%B3%E5%AE%9A%EF%BC%9F",
+    "date": "2026-12-28T09:50:41Z",
+    "description": "🧙🏻‍♂️ 如何帮助对方做决定？(副标题：如何让对方按照我们的心意行事？) 1、先预设一个不可能项，作为选项A； 2、把你希望的结果，当作选项B； 3、让对方在两个选项里进行二选一。 举例，妈妈教育小孩时常说：你想挨打还是想写作业？ 当然，还有一种情况。 你不希望对方选择A，但是对方选择A的可能性极大该怎么办？ 1、在选项A之外，预设两个选项B和C； 2、不提及A，让对方直接在B和C里进行二选一。 不要问对方要不要A，而是问对方要B还是要C。 举例，孩子在公园玩的很晚，你问她要不要回家，他大概率说不要。 这时候可以换个问法，是要打游戏还是要看电视？ 要看电视，那我们现在回家。 以上方法叫做...",
+    "source_root_domain": "brmys.cn"
+  },
+  {
+    "title": "【人性】2023.12.21-如何激发员工的积极性？",
+    "url": "https://blog.brmys.cn/4-Archives/%E8%AF%AD%E9%9B%80%E7%9F%A5%E8%AF%86%E5%BA%93-2025.08.22/%E8%8B%8F%E8%8B%8F%E7%9A%84%E8%BE%93%E5%87%BA%E3%80%90Output%E3%80%91/001-1000%E4%BB%BD%E8%BE%93%E5%87%BA/%E3%80%90%E4%BA%BA%E6%80%A7%E3%80%912023.12.21-%E5%A6%82%E4%BD%95%E6%BF%80%E5%8F%91%E5%91%98%E5%B7%A5%E7%9A%84%E7%A7%AF%E6%9E%81%E6%80%A7%EF%BC%9F",
+    "date": "2026-12-28T09:50:41Z",
+    "description": "副标题：如何更好的操控对方，让对方心甘情愿的把事做好？ 1、给对方一个可能性A。（画个大饼，让你心动） 比如说，小李下面我准备做一个项目，这个项目很不错，可以全方面提升你的能力，我准备带你做一下。 2、找出真正想让对方做的事情B交代给对方。 A的存在可能是一个锚点，但是A的存在就降低了B的成本。对方就有足够的动力把B做好。 当你渴望A的时候，你就会心甘情愿的做很多B以期望得到这个A。 所以老板很多时候说一些漂亮的话，其实就是在降低员工做B的成本，在这个过程中老板就拥有了主动权。 启发—— 从领导的角度，设置好一个合理的A能够有效的调用员工的积极性，前提是A必须兑现。 从员工的角度，要多去思考这...",
+    "source_root_domain": "brmys.cn"
+  },
+  {
+    "title": "【原文】02.阻力：为什么“让天下没有难做的生意”这么难？",
+    "url": "https://blog.brmys.cn/1-Article/%E8%AF%BE%E7%A8%8B%E5%AD%A6%E4%B9%A0/%E5%88%98%E6%B6%A6%C2%B7%E5%95%86%E4%B8%9A%E9%80%9A%E8%AF%8630%E8%AE%B2/%E8%AF%BE%E7%A8%8B%E5%8E%9F%E6%96%87%E6%96%87%E7%A8%BF/%E3%80%90%E5%8E%9F%E6%96%87%E3%80%9102.%E9%98%BB%E5%8A%9B%EF%BC%9A%E4%B8%BA%E4%BB%80%E4%B9%88%E2%80%9C%E8%AE%A9%E5%A4%A9%E4%B8%8B%E6%B2%A1%E6%9C%89%E9%9A%BE%E5%81%9A%E7%9A%84%E7%94%9F%E6%84%8F%E2%80%9D%E8%BF%99%E4%B9%88%E9%9A%BE%EF%BC%9F",
+    "date": "2026-12-28T09:50:41Z",
+    "description": "02｜阻力：为什么“让天下没有难做的生意”这么难？_原文 2025年12月12日 21:02 发言人 00:00 商业从哪里来到哪里去，我们如何顺势而为？欢迎收听刘润商业通识30讲。马云说阿里巴巴的使命，让天下没有难做的生意。那么天下的生意为什么总是那么难做呢？这一讲我们就试着找出答案。还记得上一讲我告诉你的三句话吗？第一，商业不是一门关于生产的学问，商业是一门关于交换的学问。第二，劳动创造财富，交换激励创造。第三，货币切分的买卖，商人连接了交易。 发言人 00:34 我希望你记住一个结论，商业的本质是交易，更先进的商业就是更高效的交易。但是这世间的万物相生相克，有好就有坏，有黑就有白，有上帝...",
+    "source_root_domain": "brmys.cn"
+  },
+  {
+    "title": "【年度社群-新年规划】2024年新年规划资源合集",
+    "url": "https://blog.brmys.cn/4-Archives/%E8%AF%AD%E9%9B%80%E7%9F%A5%E8%AF%86%E5%BA%93-2025.08.22/%E8%8B%8F%E8%8B%8F%E7%9A%84%E8%BE%93%E5%87%BA%E3%80%90Output%E3%80%91/Knowledge%E4%B8%BB%E9%A2%98/%E3%80%90%E5%B9%B4%E5%BA%A6%E7%A4%BE%E7%BE%A4-%E6%96%B0%E5%B9%B4%E8%A7%84%E5%88%92%E3%80%912024%E5%B9%B4%E6%96%B0%E5%B9%B4%E8%A7%84%E5%88%92%E8%B5%84%E6%BA%90%E5%90%88%E9%9B%86",
+    "date": "2026-12-28T09:50:41Z",
+    "description": ":::tips 本文档下所有资源均已打包‼️‼️ 考虑到大家使用阿里云盘 or 百度网盘下载很麻烦，我上传到了123网盘，大家可以通过下方链接，不限速下载。 🧙🏻‍♂️【资源】2023.12.312023年年终复盘苏苏_公众号：白日梦与诗 🔗 www.123pan.com/s/KttPjv-pYw5H.html ::: 1、 我开始布局一年后的自己 知识星球🔗：t.zsxq.com/15iVaxcAS 2、规划2024的九个问题 知识星球🔗：t.zsxq.com/15T0VEbOg 3、规划2024的9个问题 知识星球🔗：t.zsxq.c...",
+    "source_root_domain": "brmys.cn"
+  },
+  {
+    "title": "【必学技能！】使用油猴脚本10倍提升工作效率！！！",
+    "url": "https://blog.brmys.cn/4-Archives/%E8%AF%AD%E9%9B%80%E7%9F%A5%E8%AF%86%E5%BA%93-2025.08.22/%E8%8B%8F%E8%8B%8F%E7%9A%84%E8%BE%93%E5%87%BA%E3%80%90Output%E3%80%91/Knowledge%E4%B8%BB%E9%A2%98/%E3%80%90%E5%BF%85%E5%AD%A6%E6%8A%80%E8%83%BD%EF%BC%81%E3%80%91%E4%BD%BF%E7%94%A8%E6%B2%B9%E7%8C%B4%E8%84%9A%E6%9C%AC10%E5%80%8D%E6%8F%90%E5%8D%87%E5%B7%A5%E4%BD%9C%E6%95%88%E7%8E%87%EF%BC%81%EF%BC%81%EF%BC%81",
+    "date": "2026-12-28T09:50:41Z",
+    "description": "以下教程设备为电脑💻，手机端使用油猴脚本的方法，我后面更新一下—— 往期教程：如何在手机上使用浏览器插件、油猴脚本？ 写在开头：油猴脚本能干啥？ 破解主流观影网站爱奇艺、腾讯视频、优酷等平台的付费或vip视频； 大学生刷网课，超星、学习通等（网上代刷网课都是用的油猴脚本）； 阿里云盘配合油猴脚本使用，可以在网页端免保存突破2分钟播放限制； 倍速播放视频… … … 一、油猴脚本使用教程（往期会议） 【飞书会议🔥🔥🔥】如何使用油猴脚本2倍提升工作效率？-2022-10-12： xzr8jwvyyu.feishu.cn/minutes/obcnx682167e49bh68bhj87b Tam...",
+    "source_root_domain": "brmys.cn"
+  },
+  {
+    "title": "【理解用户-用户】笔记01.心理账户：给父母钱他们舍不得花，给孩子钱他们却乱花，怎么办？",
+    "url": "https://blog.brmys.cn/4-Archives/%E8%AF%AD%E9%9B%80%E7%9F%A5%E8%AF%86%E5%BA%93-2025.08.22/%E8%8B%8F%E8%8B%8F%E7%9A%84%E8%BE%93%E5%87%BA%E3%80%90Output%E3%80%91/002-%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0/006-%E5%BE%97%E5%88%B0%E8%AF%BE%E7%A8%8B/03-5%E5%88%86%E9%92%9F%E5%95%86%E5%AD%A6%E9%99%A2%C2%B7%E5%AE%9E%E6%88%98%E7%AF%87/%E3%80%90%E7%90%86%E8%A7%A3%E7%94%A8%E6%88%B7-%E7%94%A8%E6%88%B7%E3%80%91%E7%AC%94%E8%AE%B001.%E5%BF%83%E7%90%86%E8%B4%A6%E6%88%B7%EF%BC%9A%E7%BB%99%E7%88%B6%E6%AF%8D%E9%92%B1%E4%BB%96%E4%BB%AC%E8%88%8D%E4%B8%8D%E5%BE%97%E8%8A%B1%EF%BC%8C%E7%BB%99%E5%AD%A9%E5%AD%90%E9%92%B1%E4%BB%96%E4%BB%AC%E5%8D%B4%E4%B9%B1%E8%8A%B1%EF%BC%8C%E6%80%8E%E4%B9%88%E5%8A%9E%EF%BC%9F",
+    "date": "2026-12-28T09:50:41Z",
+    "description": "",
+    "source_root_domain": "brmys.cn"
+  },
+  {
+    "title": "【笔记】01.京东CPS赚佣，如何在小红书引流2k人，0门槛带货 GMV 60w+",
+    "url": "https://blog.brmys.cn/4-Archives/%E8%AF%AD%E9%9B%80%E7%9F%A5%E8%AF%86%E5%BA%93-2025.08.22/%E8%8B%8F%E8%8B%8F%E7%9A%84%E8%BE%93%E5%87%BA%E3%80%90Output%E3%80%91/%F0%9F%92%B0%E9%87%91%E9%92%B1%E5%85%B3%E7%B3%BB/%E8%B5%9A%E9%92%B1%E6%A1%88%E4%BE%8B%E5%BA%93/%E3%80%90%E7%AC%94%E8%AE%B0%E3%80%9101.%E4%BA%AC%E4%B8%9CCPS%E8%B5%9A%E4%BD%A3%EF%BC%8C%E5%A6%82%E4%BD%95%E5%9C%A8%E5%B0%8F%E7%BA%A2%E4%B9%A6%E5%BC%95%E6%B5%812k%E4%BA%BA%EF%BC%8C0%E9%97%A8%E6%A7%9B%E5%B8%A6%E8%B4%A7-GMV-60w+",
+    "date": "2026-12-28T09:50:41Z",
+    "description": ".",
+    "source_root_domain": "brmys.cn"
+  },
+  {
+    "title": "Magic Carpet 2: The Netherworlds updated",
+    "url": "https://macsourceports.com/game/magiccarpet2",
+    "date": "2026-12-28T09:19:51Z",
+    "description": "The build of remc2 for Magic Carpet 2: The Netherworlds has been updated to version 0.9.18.0-20261228 of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "Might and Magic VII: For Blood and Honor updated",
+    "url": "https://macsourceports.com/game/mightandmagic7",
+    "date": "2026-12-28T09:17:44Z",
+    "description": "The build of OpenEnroth for Might and Magic VII: For Blood and Honor has been updated to the latest code of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "Descent updated",
+    "url": "https://macsourceports.com/game/descent",
+    "date": "2026-12-28T09:15:52Z",
+    "description": "The build of DXX-Rebirth (D1X-Rebirth) for Descent has been updated to the latest code of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "Descent II updated",
+    "url": "https://macsourceports.com/game/descent2",
+    "date": "2026-12-28T09:15:51Z",
+    "description": "The build of DXX-Rebirth (D2X-Rebirth) for Descent II has been updated to the latest code of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "Xash3D FWGS updated",
+    "url": "https://macsourceports.com/sourceport/xash3d-fwgs",
+    "date": "2026-12-28T09:05:01Z",
+    "description": "The build of Xash3D FWGS for the Half-Life series of games has been updated to the latest code of the project\\n\\nhttps://macsourceports.com/sourceport/xash3d-fwgs\\n\\n#macgaming #retrogaming #macOS #xash3d-fwgs #gaming #apple #m1 #m2 #m3 #applesilicon\\n\\n",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "Quake III: Arena updated",
+    "url": "https://macsourceports.com/game/quake3arena",
+    "date": "2026-12-28T09:01:29Z",
+    "description": "The build of Quake3e for Quake III: Arena has been updated to the latest code of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "HamLogPost（日志驿站）",
+    "url": "https://blog.bg7zag.com/3062",
+    "date": "2026-12-28T07:55:33Z",
+    "description": "HamLogPost（日志驿站） HamLogPost（日志驿站） 是一个面向业余无线电爱好者的本机 UDP […]",
+    "source_root_domain": "bg7zag.com"
+  },
+  {
+    "title": "南京的雪",
+    "url": "https://blog.thetbw.xyz/archives/nanjing-snow",
+    "date": "2026-12-28T05:58:05Z",
+    "description": "前几天南京下了好几天的雪，估计是把今年的雪都下完了。早上一大早就去了明孝陵，南京好几个景点都是7点前免费的，当时已经挺多人了。 两个照片就隔了不到一个月，南京的秋天就是这么短 早上出发的大雪 然后还有一个乌龙，因为雪太大把车牌挡住了，今天停车还没收钱，加上景区也是免费时段进去的。停车是在南京海底世界对面的国际大酒店，非节假日是15/次，南京去中山陵玩的可以留意下，价格还算是可以，我也是才知道；看高德上显示不对外开放，但是实际是对外的，不过那段路需要提前预约，并且节假日就是60/次了，不过也还是比其他停车场便宜些。 也是一段时间没有写东西了，最近心情也是起起落落，不太想表达什么，除了现在看到一些纯SB新闻特别想骂以外，这世界真的太糟糕了，下次再好好骂吧。",
+    "source_root_domain": "thetbw.xyz"
+  },
+  {
+    "title": "顺着车多说几句",
+    "url": "https://www.hecaitou.com/2026/12/more-thoughts-on-cars.html",
+    "date": "2026-12-28T05:39:47Z",
+    "description": "昨天既然开了个头，今天不妨顺着车的话题我再多说几句。 几乎我所有的朋友都买了电车，他们也不止一次劝说过我换车，但我还是在开那辆开了 16 年行程不到 5 万公里的老别克。为什么？因为我还在青春期的时候，心里就刻下了关于车的坚固成见---有汽油味的，有巨大轰鸣的，发动机带来阵阵震颤的钢铁巨兽。 汽车本来是一种代步工具，人人都那么说，都那么承认。但到得头来，每个人也都会在汽车上投射自己内心的一部分。比如说汽车之于我，是某种机械造物崇拜的对象，是某种自由生活方式的具体体现，也是某种步入成人世界后才能获得的勋章，甚至在内心的某个隐秘的角落里，燃油车和黑胶唱机、包豪斯家具一样成为了自身品味的某种象征---这些都和代步毫无关系。但是，人却经常因为这些投射去真的花钱买车。 有道理吗？没什么道理。我的确喜欢机械，但这么多年下来，我的热爱水平也就到全金属磁带随身听，或者是老式相机的水准，我就没有自己打开过引擎盖，我的手上不曾沾染任何油灰； 我的确喜欢自由自在的生活方式，然而关于汽车提升出行半径，扩大生活幸福感的说法完全是一个谎言。因为这句话从来都没有写明一个前提：如果你是一个爱出门，爱热闹，爱玩爱吃爱风",
+    "source_root_domain": "hecaitou.com"
+  },
+  {
+    "title": "",
+    "url": "https://versun.me/tweet-2137420664093216965",
+    "date": "2026-12-28T05:29:32Z",
+    "description": "Paseo Email 插件已经上线啦， 你现在可以在 Paseo 里收发邮件了😎 这是我做的第 4 个 Paseo 插件 你可以让 AI 直接替你处理所有邮件， 它还附带一个邮件隐私报告，主动拦截各种追踪器和链接https://paseo.sh/zh-CN/plugins/versun/email — Versun 给 paseo-email 插件添加了 AI 自动化功能，可以让 AI 进行垃圾邮件过滤，也可以自动回复等等 原文： X",
+    "source_root_domain": "versun.me"
+  },
+  {
+    "title": "Daikatana updated",
+    "url": "https://macsourceports.com/game/daikatana",
+    "date": "2026-12-28T05:16:40Z",
+    "description": "The build of Daikatana 1.3 Project for Daikatana has been updated to version 1.3-20261223 of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "Vectoroids updated",
+    "url": "https://macsourceports.com/game/vectoroids",
+    "date": "2026-12-28T04:32:33Z",
+    "description": "The build of Vectoroids has been updated to the latest code of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "Prehistorik 2 updated",
+    "url": "https://macsourceports.com/game/prehistorik2",
+    "date": "2026-12-28T03:53:39Z",
+    "description": "The build of Prehistorik 2 Reboot for Prehistorik 2 has been updated to version 0.5.0 of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "GemRB updated",
+    "url": "https://macsourceports.com/sourceport/gemrb",
+    "date": "2026-12-28T03:51:55Z",
+    "description": "The build of GemRB for the Infinity Engine series of games has been updated to version v0.9.6 of the project\\n\\nhttps://macsourceports.com/sourceport/gemrb\\n\\n#macgaming #retrogaming #macOS #gemrb #gaming #apple #m1 #m2 #m3 #applesilicon\\n\\n",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "嘴毒的人，往往心最善",
+    "url": "https://blog.solazy.me/20261228/",
+    "date": "2026-12-28T03:00:00Z",
+    "description": "今天想要聊聊关于别人说我很刻薄这件事儿",
+    "source_root_domain": "solazy.me"
+  },
+  {
+    "title": "",
+    "url": "https://versun.me/tweet-2137377674456875420",
+    "date": "2026-12-28T02:38:42Z",
+    "description": "这几天 devin 的 swe 2.1 越来越慢了呀，十几token的速度都出来了🥲 原文： X",
+    "source_root_domain": "versun.me"
+  },
+  {
+    "title": "真好笑，现在的喜剧不让人笑了",
+    "url": "https://mobius.blog/27533.html",
+    "date": "2026-12-28T01:30:00Z",
+    "description": "不知道从什么时候开始，喜剧得让人“流眼泪”，已经成了一种“高级”的评判机制。喜剧不仅仅得用来看懂，现在还得有一 […]",
+    "source_root_domain": "mobius.blog"
+  },
+  {
+    "title": "Prehistorik updated",
+    "url": "https://macsourceports.com/game/prehistorik",
+    "date": "2026-12-28T01:17:24Z",
+    "description": "The build of Olduvai for Prehistorik has been updated to version 0.9.13 of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "大脑充血 Vol.107：Everything is or will be broken",
+    "url": "https://www.geedea.pro/weekly/107/",
+    "date": "2026-12-28T01:15:22Z",
+    "description": "在隆冬，我意识到下一个夏天只会变得更糟。 我说了「不」 ℹ️ The Year I Said No People that have bought into the AI hype (especially the critical-hypist), will concoct the most asine reasons for why AI is “so powerful”. It’s so incredibly exhausting. But, the worst part is that AI users cannot respect a no, cannot respect boundaies, and cannot. stop. fucking. lying. to. you. 那些完全相信了 AI 炒作的人（尤其是最关键的炒作者）会编造最愚蠢的理由解释 AI 为什么“那么强大”。真是太累人了。但是，最坏的部分是 AI 用户不懂得尊重“不”字，不懂得尊重边界，而且不懂得，停止，对你，撒谎。 对某种事物的极度狂热会让人忘记最基本的礼仪。不就是不，我不想用大语言模型，我有自己的原因",
+    "source_root_domain": "geedea.pro"
+  },
+  {
+    "title": "Memos #2026-12-27",
+    "url": "https://blog.itaober.com/memos/memo_20261227154227_khirm8",
+    "date": "2026-12-28T00:00:00Z",
+    "description": "23:43 澳门一日游",
+    "source_root_domain": "itaober.com"
+  },
+  {
+    "title": "软件开发进入黑暗森林时代",
+    "url": "https://gaoyu.me/blog/37-app-mode-is-dead",
+    "date": "2026-12-28T00:00:00Z",
+    "description": "人人都隐忍着不发demo，像猎人一样等待着别人暴露。",
+    "source_root_domain": "gaoyu.me"
+  },
+  {
+    "title": "科技资讯中文早报｜2026-12-28",
+    "url": "https://versun.me/tech-news-daily-2026-12-28",
+    "date": "2026-12-27T23:19:24Z",
+    "description": "值得关注 Google DeepMind 为 Gemini 部署密码分析专项防护 Google DeepMind 宣布在最新 Gemini 模型（Carbon、Neon）上线专用防护，禁止用模型破解广泛使用的加密方案或削弱其硬度假设，并更新生成式 AI 禁用政策。背景是 NSA、CISA 等本月敦促加速迁移到后量子加密，AI 正在加速密码分析风险。官方称已尽量收窄误伤，防御性安全工作、后量子迁移和教学研究不受影响。 观点 : 前沿实验室把密码分析列为与 CBRN 同级的管控能力，等于承认 AI 破解现实加密的威胁已进入工程时间表。",
+    "source_root_domain": "versun.me"
+  },
+  {
+    "title": "AI 早报 2026-12-28：多家中资银行收紧银企直联支付，部分交易增加人工复核",
+    "url": "https://www.jtxyh.com/daily/2026-12-28/",
+    "date": "2026-12-27T16:00:00Z",
+    "description": "2026-12-28 AI 早报，共 12 条动态。彭博社12月28日援引知情人士报道，近期 AI 辅助网络攻击造成企业资金损失后，多家中国银行和企业正加强银企直联的支付控制。12月28日，韩国个人信息保护委员会发布 AI 智能体个人信息处理指南，并修订 AI 隐私风险管理模型。",
+    "source_root_domain": "jtxyh.com"
+  },
+  {
+    "title": "逆向、破解和AI安全模型",
+    "url": "https://elmagnifico.tech/2026/12/28/DeepSeek-Security-Daybreak/",
+    "date": "2026-12-27T16:00:00Z",
+    "description": "Foreword 新的模型写代码确实越来越好用了，但是逆向、破解这方面越来越难用，经常不响应。 上次 逆向UU远程 ，我只是想知道帧率、码率这两个数是从哪里来的，前前后后用了好几个Agent。特别是GPT 6.3，刚看了一眼代码，直接给我弹了个Daybreak出来。我当时还怀疑是客户端给我拦了，毕竟思考过程都闪出来了，我已经看到他准备干活了。 后来翻了一下 GPT-6.3 Astra的System Card ，里面有一节 2.2.4.2 Misuse Monitoring 。除了模型本身会拒答，OpenAI还有一套独立的 安全检查 。 GPT还在生成回答的时候，分类器就能根据模型内部的激活值判断接下来的内容有没有风险，必要时会暂停输出，交给另一个模型审核。审核通过了就接着输出，否则直接中断。 Daybreak 前几天给 Redmi K20 Pro修FIDO扫码 ，就是为了申请Daybreak。 当时在电脑上登记通行密钥，拿手机一扫二维码，小米密码管理就闪退。好不容易把这个问题解决了，后面还有生物识别。我这里需要国外的身份证或者驾驶证，还得现场拍照，暂时搞不定。 Codex里也有个 Da",
+    "source_root_domain": "elmagnifico.tech"
+  },
+  {
+    "title": "#97 NGH 更新：一种新的游戏评分形式",
+    "url": "https://fenx.work/game-journey-score/",
+    "date": "2026-12-27T13:47:01Z",
+    "description": "横看成岭侧成峰，甘苦尽在折线中",
+    "source_root_domain": "fenx.work"
+  },
+  {
+    "title": "",
+    "url": "https://versun.me/tweet-2137179546189500760",
+    "date": "2026-12-27T13:31:25Z",
+    "description": "我的小鹏 P7+ 的智驾最近升级到了 VLA2.0 蒸馏版，开了一段时间，感觉提升非常大 第一次觉得智驾开得比我好，跟车和变道还有刹车都非常丝滑， 特别是并道汇入和插队的时机把握得比我还准，在之前我都要手动并道汇入的，因为怕被骂，现在交给智驾，也怕被骂，每次都觉得\"这也行，牛批\" 原文： X",
+    "source_root_domain": "versun.me"
+  },
+  {
+    "title": "不邀功的洗车店",
+    "url": "https://blog.solazy.me/20261227/",
+    "date": "2026-12-27T12:40:00Z",
+    "description": "今天简单分享一下昨天的洗车经历",
+    "source_root_domain": "solazy.me"
+  },
+  {
+    "title": "Total Annihilation updated",
+    "url": "https://macsourceports.com/game/totalannihilation",
+    "date": "2026-12-27T12:00:35Z",
+    "description": "The build of Open Annihilation for Total Annihilation has been updated to version v0.9.13 of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "解决 AI 协作下的前端工程治理：代码结构、中文排版以及多语言 JSON 检查",
+    "url": "https://chengpeiquan.com/article/frontend-engineering-governance-with-ai",
+    "date": "2026-12-27T10:10:00Z",
+    "description": "先说大前提，就是最近大半年，在 AI 写代码普及之后，团队里的分工变化太太太大了…… 合作方式的演变 像我以前本来就参与过产品设计和全栈开发，现在的日常是除了做前端，也兼顾了几个项目的后端和产品工作，当然我手里也分了一些工作出去，像原本需要我做的 UI 视觉效果，现在也交给了合作的设计师。 现在 AI 确实牛逼，但做 UI 这块一直不太行，当然这肯定不是说那种很几把炫酷的开源项目的 UI，那种按作者的意思，差不多到位了就可以算合格，根本没有问题，像我自己的开源项目我也觉得很满意，反正自我感觉良好，而且也没有人卡我的验收。 但现在遇到的问题是公司的商业项目，这种有设计师介入的情况下，输出 Figma 设计稿给 Web、App 开发去让 AI 输出界面，虽然看着还行，但走查起来很多细节总是对不齐，最后还是得花不少时间反复去调。特别是有时候穿插了一点点小改版，设计师又没特别标注的话，作为开发拿到手根本不知道这里改过，成了“只有当事人自己清楚”的改版。 所以呢，反正设计师本身有审美，也最清楚自己想要什么效果、改了哪些细节，所以现在就演变成了由他们自己拉仓库代码，先 Vibe Coding 把视",
+    "source_root_domain": "chengpeiquan.com"
+  },
+  {
+    "title": "Dungeon Keeper updated",
+    "url": "https://macsourceports.com/game/dungeonkeeper",
+    "date": "2026-12-27T09:07:50Z",
+    "description": "The build of KeeperFX for Dungeon Keeper has been updated to the latest code of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "Tomb Raider updated",
+    "url": "https://macsourceports.com/game/tombraider1",
+    "date": "2026-12-27T09:02:05Z",
+    "description": "The build of OpenLara for Tomb Raider has been updated to the latest code of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "",
+    "url": "https://versun.me/tweet-2137106152945311860",
+    "date": "2026-12-27T08:39:47Z",
+    "description": "用AI做游戏不知道选什么风格？来看看顶级游戏美学（四） 这期更是心旷神怡！！完整版合集：https://gamedesignmap.com/ — 诺鸭船长3 这个网站不错，游戏设计美学合集 原文： X",
+    "source_root_domain": "versun.me"
+  },
+  {
+    "title": "她该不该买车：我的思路",
+    "url": "https://www.hecaitou.com/2026/12/should-she-buy-a-car-my-thought-process.html",
+    "date": "2026-12-27T06:10:22Z",
+    "description": "在网上看到一个毕业不久的妹子，正兴高采烈地向大家汇报自己刚拿到的「大结果」：毕业三年半，攒了 14 万。然后她说自己想用这笔钱去买一辆电车，准备办无息分期，此外家里人说也打算支持她 2 万块。 问：现在买好，还是等明年买新款？ 我随手回答了一句：不要买车！不要买车！不要买车！ 很快就有网友来批评我，人家要买车，你非说别买，别人买不买车关你毛事。也有网友来问我，为什么会那么说，想知道我的理由。于是我就回复了一段话： 「 毕业三年半的这 14 万，不是 14 万人民币，而是她可能实现的未来所需的基础。这 14 万一旦变成一辆车子，那就每天在贬值，只是一堆塑料和钢铁。与此同时，她却没有了放手一搏的底气，还要还贷。这怎么都不是一笔划算的交易。 换一个角度，简单来说：假设新车是 20 万，她好容易买下来，上车，开了 50 米，下车。这时候这车就是二手车，即便立即卖掉也要打九折。也就是说，2 万块钱没了。但 2 万块钱打车坐地铁，可以花多久？ 别忘了，她有 14 万，去了 2 万还有 12 万。这笔钱够她转行的空档期花销，够她学一门新技能达到一定水平，够她去好几个国家旅行，够她养一门爱好…… 而她",
+    "source_root_domain": "hecaitou.com"
+  },
+  {
+    "title": "UZDoom updated",
+    "url": "https://macsourceports.com/sourceport/uzdoom",
+    "date": "2026-12-27T05:20:00Z",
+    "description": "The build of UZDoom for the DOOM engine series of games has been updated to version 5.0.5 of the project\\n\\nhttps://macsourceports.com/sourceport/uzdoom\\n\\n#macgaming #retrogaming #macOS #uzdoom #gaming #apple #m1 #m2 #m3 #applesilicon\\n\\n",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "推迟七年的死亡",
+    "url": "https://www.geedea.pro/fiction/seven-years-too-late/",
+    "date": "2026-12-27T05:16:56Z",
+    "description": "雨夜，无星，风声喧嚣，雷声渐起。 女人打着一把黑色的伞进入医院，提着已经被水浸湿了一半儿的布袋。她的袜子打湿了，每走一步都会有水从鞋垫里浸出来。值班的护士投来关心的目光，微笑得很克制。 走廊灯光昏暗，散发着药和消毒水的味道。女人走到尽头的一间房，灯是关着的，她摸索着找到了开关，拉开了一张床的帘子，床上的男人静静地躺着。女人放下袋子，拍了拍男人的右手，男人才察觉到她来了。男人抬起两根手指，弯曲关节，重复了两次。那是「你好」的意思。 真是俗套的展开呢。忠贞的女人日复一日地前往医院探望已经被世人遗忘的植物人丈夫，而丈夫还保有意识，仅存的知觉就只有右手上的两根手指，而他们两个人约定好了独属于他们的交流方式。哇哦，我都要感动哭了。 女人其实有一个计划，杀害她丈夫的计划。她当然可以合法地拔掉丈夫的管子，但别人会怎么想？一年又一年，大家一次又一次地感叹他们至死不渝的爱情，赞叹女人的坚强，亲朋好友们也不吝钱财给女人提供支持。每逢过节，家庭团圆，亲人们都会来关心女人的近况，虽然从来不提她丈夫的事，但她当然清楚自己为什么会得到这样的关照。 这已经是她的生活了。她担心自己失去家人朋友的关心照顾吗？或许吧。不",
+    "source_root_domain": "geedea.pro"
+  },
+  {
+    "title": "New Release: Diablo II",
+    "url": "https://macsourceports.com/game/diablo2",
+    "date": "2026-12-27T04:25:27Z",
+    "description": "Diablo II takes everything that worked in the first game and makes it bigger. Instead of one town and the dungeon under it you get four acts with their own towns and wilderness, more…",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "从容器到 Agent Sandbox：AI Agent 执行基础设施的技术演进",
+    "url": "https://shansan.top/2026/12/27/agent-sandbox-evolution/",
+    "date": "2026-12-27T03:25:00Z",
+    "description": "从一次重复上传故障看 Agent Sandbox 如何让多轮命令共用工作区、隔离并行任务，在释放机器后恢复调试现场，以及 Docker、Kubernetes 和微虚拟机各自承担的工作。",
+    "source_root_domain": "shansan.top"
+  },
+  {
+    "title": "≡ 026｜该不该对 AI 抱以悲观？",
+    "url": "https://mobius.blog/27511.html",
+    "date": "2026-12-27T01:30:00Z",
+    "description": "这周发了一篇非常非常短的文章——《写一封信的技巧是什么？》，起因是很多人被一封由 AI 写的信感动到——说实话 […]",
+    "source_root_domain": "mobius.blog"
+  },
+  {
+    "title": "装完 ego lite 只是开始：在 Mac 上重度跑 2 个月多 Agent 自动化后，我踩出的 4 个深坑与 L0–L5 分层架构",
+    "url": "https://blog.7caifei.com/2026/12/f81274e05afe",
+    "date": "2026-12-27T01:30:00Z",
+    "description": "从「装好 ego lite + 贴 5 条规则」的蜜月期往后走两个月：记录在一台 Mac 上同时运行 4 套 AI 宿主并独立开发 Aion、OneJot 时踩到的 4 次真实翻车（窗口消失、isTrusted 风控反转、26 KB 规则截断、定时任务与后台内存冲突），以及最后稳定下来的 L0–L5 自动化架构与 6 个自用 MIT 开源工具。",
+    "source_root_domain": "7caifei.com"
+  },
+  {
+    "title": "Weekly Issue-《局外人》",
+    "url": "https://zdyxry.github.io/2026/12/27/Weekly-Issue-The-Stranger/",
+    "date": "2026-12-27T00:00:00Z",
+    "description": "文章 技术 关于调整 Claude 访问策略、守护创作者内容与数据权益的说明 这也正是声湃难以接受的根本原因：当一家 AI 公司可以无限制地获取中文创作者的音频、文案与平台算力沉淀的结构化数据，用于训练、蒸馏并完善其高度封闭的商业模型，却既因地区限制无法为这些创作者及其核心受众提供发现与流量回馈，又在行业层面大搞「只许自己加速、不许他人研究」的双标封闭时，这种单向的数据流动显然既缺乏合理性，也违背了最起码的商业与生态伦理。 Semantic Versioning is Dead It’s time for you to either invest in your upgrade capabilities or turn your apps off. If you can’t upgrade dependencies quickly, you’re going to be out of business quickly. It doesn’t make sense to use a versioning scheme that enables slow updates. 我不认同这篇文章",
+    "source_root_domain": "zdyxry.github.io"
+  },
+  {
+    "title": "Vol.131 模型越便宜人的时间越贵：等下一代，还是提前动手做 AI 还做不到的事",
+    "url": "https://liduos.com/weekly/the-weekly-gradient-131",
+    "date": "2026-12-27T00:00:00Z",
+    "description": "本期内容聚焦模型降价后的「等与不等」：Claude 5.6、Gemini Helium、Kimi K3.2 Flash 继续压低成本，智能体的权限边界、状态机与检查点续跑、语义层指标治理，以及人的时间为何反而更贵。",
+    "source_root_domain": "liduos.com"
+  }
+]

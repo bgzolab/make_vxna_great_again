@@ -27,6 +27,9 @@ Blocked domains are skipped during fetch and excluded from README and status out
 
 | Date | Title | Summary |
 | --- | --- | --- |
+| 2026-12-28 | [科技资讯中文早报｜2026-12-29](https://versun.me/tech-news-daily-2026-12-29) | 值得关注 Google 在 Debian 的 anacron 包中发现潜伏一年的后门 Google 在审计 Debian 软件包时发现 anacron 2.3-46 至 2.3-53 版本存在后门：攻击者可以 root 身份运行匹配特定 sha256 哈希的 4KB 载荷。后门由维护者本人在一次“修… |
+| 2026-12-28 | [BE6500Pro开启SSH的新方式](https://elmagnifico.tech/2026/12/29/MiRouter-BE6500Pro-SSH/) | Foreword 之前写过一篇 BE6500Pro刷机开启SSH ，当时得先找 1.0.46 老固件，用小米路由器修复工具插网线降级，重新初始化完再去后台拿 stok 注入，整个流程挺折腾的。 最近想连家里这台 BE6500Pro，发现 22 端口连不上了，之前的固化失效，固件现在是 1.1.26… |
+| 2026-12-28 | [R#134 最焦虑的一集](https://blog.sakanano.moe/journals/random_134) | 2026.12.22 ~ 2026.12.28 |
 | 2026-12-28 | [age 和 Yubikey 常用的命令](https://blog.vvzero.com/2026/12/28/age-and-yubikey-commands/) | 参见和下载 age age-plugin-yub |
 | 2026-12-28 | [Ultimate Lemmings updated](https://macsourceports.com/sourceport/ultimatelemmings) | The build of Ultimate Lemmings for the Lemmings series of games has been updated to version v3.6 of the project\n\nhttps://macsourceports.com/sourcepo… |
 | 2026-12-28 | [Quetoo updated](https://macsourceports.com/game/quetoo) | The build of Quetoo has been updated to version v1.0.156 of the project |
@@ -74,6 +77,7 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-28 | [Memos #2026-12-27](https://blog.itaober.com/memos/memo_20261227154227_khirm8) | 23:43 澳门一日游 |
 | 2026-12-28 | [软件开发进入黑暗森林时代](https://gaoyu.me/blog/37-app-mode-is-dead) | 人人都隐忍着不发demo，像猎人一样等待着别人暴露。 |
 | 2026-12-27 | [科技资讯中文早报｜2026-12-28](https://versun.me/tech-news-daily-2026-12-28) | 值得关注 Google DeepMind 为 Gemini 部署密码分析专项防护 Google DeepMind 宣布在最新 Gemini 模型（Carbon、Neon）上线专用防护，禁止用模型破解广泛使用的加密方案或削弱其硬度假设，并更新生成式 AI 禁用政策。背景是 NSA、CISA 等本月敦促… |
+| 2026-12-27 | [AI 早报 2026-12-28：多家中资银行收紧银企直联支付，部分交易增加人工复核](https://www.jtxyh.com/daily/2026-12-28/) | 2026-12-28 AI 早报，共 12 条动态。彭博社12月28日援引知情人士报道，近期 AI 辅助网络攻击造成企业资金损失后，多家中国银行和企业正加强银企直联的支付控制。12月28日，韩国个人信息保护委员会发布 AI 智能体个人信息处理指南，并修订 AI 隐私风险管理模型。 |
 | 2026-12-27 | [逆向、破解和AI安全模型](https://elmagnifico.tech/2026/12/28/DeepSeek-Security-Daybreak/) | Foreword 新的模型写代码确实越来越好用了，但是逆向、破解这方面越来越难用，经常不响应。 上次 逆向UU远程 ，我只是想知道帧率、码率这两个数是从哪里来的，前前后后用了好几个Agent。特别是GPT 6.3，刚看了一眼代码，直接给我弹了个Daybreak出来。我当时还怀疑是客户端给我拦了，毕竟… |
 | 2026-12-27 | [#97 NGH 更新：一种新的游戏评分形式](https://fenx.work/game-journey-score/) | 横看成岭侧成峰，甘苦尽在折线中 |
 | 2026-12-27 | [](https://versun.me/tweet-2137179546189500760) | 我的小鹏 P7+ 的智驾最近升级到了 VLA2.0 蒸馏版，开了一段时间，感觉提升非常大 第一次觉得智驾开得比我好，跟车和变道还有刹车都非常丝滑， 特别是并道汇入和插队的时机把握得比我还准，在之前我都要手动并道汇入的，因为怕被骂，现在交给智驾，也怕被骂，每次都觉得"这也行，牛批" 原文： X |
@@ -215,29 +219,6 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-22 | [我才发现，重庆看普通门诊也能报销](https://depp.wang/2026/chongqing-outpatient-insurance/) | 我才发现，在重庆用职工医保看普通门诊，一年里符合医保规定的费用累计超过 200 块，超出的部分就可以报销。我翻了下自己的记录，有一次检查花了 241 块多，医保统筹一分钱也没报。后来又做了一次检查，只花了 62 块多，反倒报了 7 块 2。 |
 | 2026-12-22 | [工作变动](https://blog.chen-di.com/archive/gong-zuo-bian-dong/) | 因为业务需要兼职上海公司的运维，涨薪两千；后来岗位不再需要兼职，涨薪随之被收回，几番沟通后最终变成了降薪两千。 |
 | 2026-12-22 | [从零实现 Agent](https://blog.snxq.cc/?post=issue-47) | 打开终端，先建一个空目录，导出模型配置： mkdir agent-from-scratch && cd agent-from-scratch export LLMAPIKEY="你的 API Key" export LLMBASEURL="https://你的模型网关/v1" export LLMM… |
-| 2026-12-21 | [科技资讯中文早报｜2026-12-22](https://versun.me/tech-news-daily-2026-12-22) | 值得关注 Claude Opus 5.6 与 Sonnet 5.6 发布：同价替代前代，Sonnet 5.6 成免费版默认模型 |
-| 2026-12-21 | [AI 早报 2026-12-22：以色列与 Nebius 签订六年 AI 算力协议，金额约 25.9 亿谢克尔](https://www.jtxyh.com/daily/2026-12-22/) | 2026-12-22 AI 早报，共 21 条动态。以色列总理办公室国家人工智能局与财政部会计总署宣布，已与 Nebius 签署六年协议，金额约 25.9 亿谢克尔（约 7.8 亿美元），为全国提供基于 Nvidia 先进 GPU 的算力服务。中国移动2026至2027年新一代 AI 超节点设备第二… |
-| 2026-12-21 | [Deadline 是第一生产力](https://blog.solazy.me/20261221/) | 刚才把最后一版 Keynote 改完，顺手打好 App 的新安装包，抬头看表才意识到，今天真是硬生生把一天掰成了四天在过。 这周我只有周一这一天待在杭州。明天就要飞深圳，后天是公司组织的闭门沙龙，要当着存量客户的面发布一款新产品，并直接邀请他们进内测。比较要命的是，这个新产品从最早的形态设计、代码开… |
-| 2026-12-21 | [R#133 极端化](https://blog.sakanano.moe/journals/random_133) | 2026.12.15 ~ 2026.12.21 |
-| 2026-12-21 | [23个概念帮助你理解人性、认识自我、分析他人](https://blog.brmys.cn/human-nature-23) | 源于X帖子：x.com/girisimcihisler/status/2134547850847813815 |
-| 2026-12-21 | [Year review 2026 回顾](https://blog.est.im/2026/stdout-45) | 今年是AI发展疯狂的一年，发生了太多的事，也是总结下吧。 一共写了109篇blog（包括这一篇），不知饿到是不是2026年最后一篇 输入26篇，输出45篇，出入39篇（有的没写好就没发） github最扯，因为许愿就能开发了，所以到处挖坑 新建repo 30，有推送的仓库 41，积累了44颗标星 汇… |
-| 2026-12-21 | [有些时间，本来就是用来浪费的](https://www.tortorse.com/archives/some-time-is-meant-to-be-wasted/) | 书桌前的空白速写本与跃跃欲试的小机器人 |
-| 2026-12-21 | [一个不喜欢管理的人，开始研究管理](https://www.tortorse.com/archives/reluctant-manager-starts-studying-management/) | 从杂乱交错的线头到有序运转的结构 |
-| 2026-12-21 | [](https://versun.me/tweet-2135007117082034239) | GPT 的订阅根本就不能用，OpenAI 再吹也不能用 我从 8 月就开始跟踪 OpenAI 的服务质量了，你都不敢想一个订阅能被他们玩出多少花来。降智限速调额度各种操作，甚至每周都在变。 — FeiZ 是的，我从 tipo疯狂重置的时候就发现了然后退订 openai 这种给假酒的，比不给还要恶心… |
-| 2026-12-21 | [Bye Arc](https://ameow.xyz/archives/bye-arc) | 好久不见。 「明天是你访问 Arc 的最后一天。」 虽然 Arc 已经被放弃维护了很久，但是自从它火起来之后我就一直在使用，居然已经使用了三年多了。 于是在这最后一天，我清空了 Arc 中全部没有来得及咀嚼的网页（是的，这也是最近博客一直没有更新的原因，未读的文章越堆越多，却一直提不起兴趣去看），去… |
-| 2026-12-21 | [AI 正在重构人类认识世界的方式](https://haoluobo.com/2026/12/ai-is-reshaping-the-way-humans-understand-the-world/) | 近期 GPT-6.3 Astra 发布，将多模态模型的能力提到了新的高度。AI不但可以阅读、可以看、甚至还可以 […] |
-| 2026-12-21 | [PCDN 刷流量怎么办：让 AI 自动出 IP/ASN 黑名单](https://blog.renfei.net/posts/1626402130325676147) | 被 PCDN 刷流量之后，我把阿里云 ESA 访问日志交给 AI Agent 分析，自动找出恶意 IP 段和 ASN 并生成黑名单。24 小时拦下 96.04 万次访问，误杀率约 0.0227%。文末附完整 IP / ASN 黑名单，可直接复制比对。 |
-| 2026-12-21 | [S.T.A.L.K.E.R.: Call of Pripyat updated](https://macsourceports.com/game/stalkercop) | The build of OpenXRay (S.T.A.L.K.E.R.: Call of Pripyat) for S.T.A.L.K.E.R.: Call of Pripyat has been updated to the latest code of the project |
-| 2026-12-21 | [](https://versun.me/tweet-2134946931147415651) | 为啥都在转发这个人的文章，是新的商单吗😂 原文： X |
-| 2026-12-21 | [耶诞、圣诞，和洋节](https://mobius.blog/27329.html) | 先说耶诞，其实就是圣诞，不过是因为当时蒋介石政府，命令禁止台湾社会过“圣诞节”，最后民间就搞出了个“耶诞”的说 […] |
-| 2026-12-21 | [人类的未来是 Platonic 主宰的吗？](https://blog.est.im/2026/stdin-26) | ChatGPT刚出来那阵，我写了篇《 文字的毒害 》 苏格拉底：一件事一旦被写下来，不论什么内容，到处都会流传的，既会传到能看懂的人的手里，同样也会传到无关的人手里。文字本身并不知道如何与正直的人说话，也不知道如何不与邪恶的人说话。因为文字没有自卫或自救的能力。 最近几个月的主题是 RSI，AI自我… |
-| 2026-12-21 | [esp32 cyd 2.8寸 3.5寸 ld2420 微波毫米雷达 人体检测 固件 说明文档](https://dsx2016.com/esp32-cyd-firmware-documentation-2-8-and-3-5-displays-with-ld2420-mmwave-radar-for/) | ld2420 本固件需要ld2420 毫米波雷达 人体检测 模块 接线方式 2.8寸（ESP32-2432S0... esp32 cyd 2.8寸 3.5寸 ld2420 微波毫米雷达 人体检测 固件 说明文档 最先出现在 大师兄2016 。 |
-| 2026-12-21 | [分享一下个人保暖方法](https://www.hecaitou.com/2026/12/my-personal-guide-to-staying-warm.html) | 今年北京的冬天特别冷，不要和我抬杠说什么数据，再抬我就贴出小区里的积雪，月头下的雪，到现在还有一半没化。我在北京住了那么多年，第一次在家里坐着都能感觉到冷风从门窗缝隙里吹进来，有一种南方冬天探头探脑想进来的感觉。 所以今年我把个人保暖级别提到了最高： 首先，是雷打不动的什么羽毛蛋白德绒保暖内衣，原理… |
-| 2026-12-21 | [最近惦念 20261208](https://z.arlmy.me/posts/TILs/thoughts/20261208_Recently/) | 「你只可以向自然投降。」 |
-| 2026-12-21 | [Toots 449 2026 Dec.6 - Dec.12](https://z.arlmy.me/posts/MastodonArchives/2026/MastodonTootsArchives_20261212/) | 「我们的太阳。」 |
-| 2026-12-21 | [](https://versun.me/tweet-2134858503420530774) | 很不幸，家里的路由器中招了上周披露的 MediaTek 驱动的安全问题，不过攻击前提是对方得在 Wi-Fi 信号能覆盖到的位置 还在犹豫要不要刷 ImmortalWrt，主要是真不想折腾。。。太浪费时间了。。。 https://thecybersecguru.com/exploits/mediate… |
-| 2026-12-21 | [](https://versun.me/tweet-2134812209545154942) | 目前所有的 Personal Agent 产品，有一个算一个，可观测性/可见性都非常差， 除非 AI 主动告知或者用户主动创建 panel/dashboard，否则完全不知道 AI 目前的状态 原文： X |
-| 2026-12-21 | [大脑充血 Vol.106：不再自托管 RSS、Anna's Archive 被强制执法](https://www.geedea.pro/weekly/106/) | 过得好快的一周。开头不知道写什么，就写一写下周计划吧。我打算研究一下好的防爬虫方案，然后搭建自己的 gotwebd 服务器，继 Forgejo 和 cgit 服务器双双被爬虫打爆，这次我要谨慎一点了。此外，我还打算建立自己的 gemini:// 胶囊和 gopher:// 服务器，正好 Brenna… |
 
 ## Vibe Coding
 
