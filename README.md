@@ -27,6 +27,11 @@ Blocked domains are skipped during fetch and excluded from README and status out
 
 | Date | Title | Summary |
 | --- | --- | --- |
+| 2026-12-30 | [2026 年](https://lachaise.xyz/2026/the-year/) | 上半年 之前写过 2026 年上半年 。 下半年 8 月份的时候找了一间办公室，偶尔过去和别的人尬聊。办公室是这里大学旗下的创业孵化机构经营的，所以还挺便宜。 很巧，在这里遇到了三个读书期间认识的朋友。一位一边在外面接开发的散活，一边做自己的公司，能见到他整天跟各种商务人士开会，帮他们配置 AI 工… |
+| 2026-12-30 | [Hexen II updated](https://macsourceports.com/game/hexen2) | The build of FTEQW for Hexen II has been updated to the latest code of the project |
+| 2026-12-30 | [Quake updated](https://macsourceports.com/game/quake) | The build of FTEQW for Quake has been updated to the latest code of the project |
+| 2026-12-30 | [Quake II updated](https://macsourceports.com/game/quake2) | The build of FTEQW for Quake II has been updated to the latest code of the project |
+| 2026-12-30 | [Quake III: Arena updated](https://macsourceports.com/game/quake3arena) | The build of FTEQW for Quake III: Arena has been updated to the latest code of the project |
 | 2026-12-30 | [AI 小项目盘点Ⅱ：给旧项目做减法](https://blog.zzbd.org/vibe-project-2/) | 九号 FZ110 ，三个多月，骑行两千多公里，圣诞节收到帽子叔叔路边派送的50账单 。感谢万能的开源社区，前几天成功解锁了表显时速，然后突发奇想： 有没有可能给九号出行做个 webui，顺便实现忘锁车提醒 。搜了下还真有开源项目，只不过半成品居多。就在手持 TOKEN 准备大干一场时，发现了 Wut… |
 | 2026-12-30 | [Quetoo updated](https://macsourceports.com/game/quetoo) | The build of Quetoo has been updated to version v1.0.158 of the project |
 | 2026-12-30 | [Dune II updated](https://macsourceports.com/game/dune2) | The build of Dune Legacy for Dune II has been updated to version 1.0.907 of the project |
@@ -52,6 +57,7 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-30 | [2026 阅读](https://z.arlmy.me/posts/YearlyBooks/YearlyBooks_2026/) | 「2026 年阅读短评备份。」 |
 | 2026-12-30 | [无巧也能成书？](https://mobius.blog/27589.html) | 俗话说“无巧不成书”，原本指的是说书的桥段里，如果没有巧合就很难形成故事，但有时候“巧”得太离谱，也难免让人觉 […] |
 | 2026-12-30 | [我怎么用 Paseo 管理两台 Mac 上的 AI 开发](https://depp.wang/2026/paseo-dual-mac-workflow/) | 上一篇写了我怎么用 Paseo，在两台 Mac 上编排不同的 AI Agent。 比如我可以在 MacBook Air 上跟跑在 Mac mini 上的项目经理说要做个功能，再让它回到 MacBook Air 上找个 Builder 写代码。写完我可以直接打开模拟器试一下。 我有一台 Mac min… |
+| 2026-12-30 | [如何把一亿个方块装进手机浏览器](https://www.bmpi.dev/dev/how-many-minecraft-blocks-can-a-mobile-browser-render/) | 一亿块石头换个摆法，外露面数能相差近 78 倍。以一座 3946 万个方块的港口城市为例，算算手机浏览器的内存开销，再从屏幕上的一个像素找回原来的方块。 |
 | 2026-12-30 | [2026年第52、53周](https://blog.sakoamc.com/posts/265253/) | 题记：二零二六年第五十二、五十三周，匆匆为 2026 写下句点，足下行记的感怀留待 2027 慢慢消化。 |
 | 2026-12-29 | [科技资讯中文早报｜2026-12-30](https://versun.me/tech-news-daily-2026-12-30) | 值得关注 Anthropic 移除 Claude 桌面端隐藏的数据收集模块 Umber Finch 一名开发者逆向 Claude Desktop 后发现未公开的数据收集模块 Umber Finch，可上报设备 120-136 项数据点，包括键鼠活动计数；Anthropic 称其为识别倒卖账号的测试，… |
 | 2026-12-29 | [签页集 Tabfolio —— 又一款书签新标签页](https://mok.moe/p/tabfolio) | 用不惯浏览器自带的新标签页，我写了一个开源免费的扩展，叫签页集。它直接读取已有的书签，按目录摊在新标签页上，不用导入，也不用注册账号。六套主题不只是换配色，布局各有各的样子，切换时只应用勾选的那几项，已经调好的设置不会被覆盖。书签的增删改都直接落在浏览器书签上，搜索、壁纸和外观也能慢慢调。没有服务器… |
@@ -59,6 +65,7 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-29 | [Command & Conquer: Generals - Zero Hour updated](https://macsourceports.com/game/cncgeneralszh) | The build of GeneralsX (for Command & Conquer: Generals - Zero Hour) for Command & Conquer: Generals - Zero Hour has been updated to version 1.5.3 of… |
 | 2026-12-29 | [谭秦东，生命定格在47岁](https://blog.mxdyeah.com/post/tan-qindong-2026) | 2018年，可能有不少人第一次知道谭秦东这个名字。当时，他是一名医生，因为发表了一篇名为《中国神酒“鸿毛药酒”，来自天堂的毒药》的文章，质疑鸿茅药酒的宣传和产品问题，随后被内蒙古凉城警方跨省抓捕... |
 | 2026-12-29 | [Apple TV 在国内使用体验和指南](https://baiyun.me/apple-tv-guide) | Apple TV 在国内使用体验和指南 |
+| 2026-12-29 | [AI 早报 2026-12-30：中国最高法终审：AI系统DABUS不能登记为专利发明人](https://www.jtxyh.com/daily/2026-12-30/) | 2026-12-30 AI 早报，共 17 条动态。最高人民法院知识产权法庭12月30日发文披露终审判决，驳回史蒂芬·L·泰勒的上诉，维持国家知识产权局驳回其专利申请的决定。12月30日，澳新算力云服务商 Sharon AI 披露，与一家未具名的美国 AI 公司签订4.75年期、约10.6兆瓦 GP… |
 | 2026-12-29 | [Courier：用手机远程控制电脑上的 Codex 和 Cursor](https://elmagnifico.tech/2026/12/30/Courier/) | Foreword 9月份写 Origin、Grok Bot体验与Gantry（Courier） 的时候，还在吐槽Cursor只能在手机上操作云端的Agent，我电脑上正在干活的那个反而操作不了。 现在 Cursor 倒是可以直接远程控制了， ChatGPT 也可以在手机上连PC端的Codex。按理说… |
 | 2026-12-29 | [GemRB updated](https://macsourceports.com/sourceport/gemrb) | The build of GemRB for the Infinity Engine series of games has been updated to version v0.9.6.1 of the project\n\nhttps://macsourceports.com/sourcepor… |
 | 2026-12-29 | [论学校午晚餐（中学篇）](https://blog.mfwt.top/index.php/archives/1771/) | 站点开始运行后不久，笔者就写了一篇叫论学校早餐的小短文。文章内容很好理解，就是讲了一下学校（当时还是大专）的几种早餐。写完之后放到站上，一度被我遗忘，直到近期整理资料的时候发现还写过这种东西，想... |
@@ -107,7 +114,6 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-28 | [Magic Carpet 2: The Netherworlds updated](https://macsourceports.com/game/magiccarpet2) | The build of remc2 for Magic Carpet 2: The Netherworlds has been updated to version 0.9.18.0-20261228 of the project |
 | 2026-12-28 | [Descent updated](https://macsourceports.com/game/descent) | The build of DXX-Rebirth (D1X-Rebirth) for Descent has been updated to the latest code of the project |
 | 2026-12-28 | [Descent II updated](https://macsourceports.com/game/descent2) | The build of DXX-Rebirth (D2X-Rebirth) for Descent II has been updated to the latest code of the project |
-| 2026-12-28 | [Quake III: Arena updated](https://macsourceports.com/game/quake3arena) | The build of Quake3e for Quake III: Arena has been updated to the latest code of the project |
 | 2026-12-28 | [HamLogPost（日志驿站）](https://blog.bg7zag.com/3062) | HamLogPost（日志驿站） HamLogPost（日志驿站） 是一个面向业余无线电爱好者的本机 UDP […] |
 | 2026-12-28 | [先秦键政大成——《道德经》一、二章句](https://blog.est.im/2026/stderr-40) | 我也不知道为啥，突发奇想，根据本人几十年键政经验，翻译下《道德经》，by 键政版est 这辈子还真没有仔细完整读过这货，俗话说，writing is knowing，按自己的理解手打写一遍，记忆才比较深刻。 老子原文按自认为合理的方式摘录，不强行和特定版本对齐。括号是我的吐槽 道可道，非恒道，名可名… |
 | 2026-12-28 | [南京的雪](https://blog.thetbw.xyz/archives/nanjing-snow) | 前几天南京下了好几天的雪，估计是把今年的雪都下完了。早上一大早就去了明孝陵，南京好几个景点都是7点前免费的，当时已经挺多人了。 两个照片就隔了不到一个月，南京的秋天就是这么短 早上出发的大雪 然后还有一个乌龙，因为雪太大把车牌挡住了，今天停车还没收钱，加上景区也是免费时段进去的。停车是在南京海底世界… |
@@ -222,7 +228,6 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-23 | [X-COM: Apocalypse updated](https://macsourceports.com/game/xcomapoc) | The build of OpenApoc for X-COM: Apocalypse has been updated to version 20261223 of the project |
 | 2026-12-23 | [Touching and Roast Prompts](https://blog.itaober.com/posts/touching-and-roast-prompts) | 年底最让人感动的 Prompt V 站刷到 《 年底最让人感动的 prompt 》 ，让 Claude 试了一下，矫情了。 2026 年快要结束了，请给我写一封信吧。 我们已经认识了很久，这一年里，你也见过许多不同状态下的我。 我想知道，在今年即将结束的时候，你有什么想对我说的话。 可以是你对我的观… |
 | 2026-12-23 | [Star Wars: Dark Forces updated](https://macsourceports.com/game/swdf) | The build of The Force Engine for Star Wars: Dark Forces has been updated to version v.1.30.100 of the project |
-| 2026-12-23 | [Quake II updated](https://macsourceports.com/game/quake2) | The build of Yamagi Quake II for Quake II has been updated to version 8.81 of the project |
 | 2026-12-23 | [AI 早报 2026-12-24：据报字节跳动前 AI 负责人吴永辉将离职，CEO 梁汝波两周前刚接管 Seed](https://www.jtxyh.com/daily/2026-12-24/) | 2026-12-24 AI 早报，共 20 条动态。《The Information》12 月 24 日援引三位知情人士报道，吴永辉已告知员工将离开字节跳动，理由是个人原因。新加坡国立健保集团 NHG Health 与医疗科技机构 Synapxe 12 月 24 日通报，客户关系管理系统在今年 8… |
 | 2026-12-23 | [2026游戏短评](https://elmagnifico.tech/2026/12/24/Game-Comment7/) | Foreword 又到了一年一度短评环节，今年玩了很多挂机游戏、还有一些搜打撤类型的游戏 Steam 自建的 2026 年游戏回顾： https://store.steampowered.com/replay/76561198094167163/2026 和去年比差不少。今年 Replay 记到 1… |
 | 2026-12-23 | [为什么用了 AI，事情反而更乱了？](https://www.tortorse.com/archives/why-ai-makes-things-messier/) | 书桌前越堆越高的未归类文档 |

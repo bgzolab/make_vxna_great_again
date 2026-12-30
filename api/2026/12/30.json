@@ -1,5 +1,40 @@
 [
   {
+    "title": "2026 年",
+    "url": "https://lachaise.xyz/2026/the-year/",
+    "date": "2026-12-30T18:00:00Z",
+    "description": "上半年 之前写过 2026 年上半年 。 下半年 8 月份的时候找了一间办公室，偶尔过去和别的人尬聊。办公室是这里大学旗下的创业孵化机构经营的，所以还挺便宜。 很巧，在这里遇到了三个读书期间认识的朋友。一位一边在外面接开发的散活，一边做自己的公司，能见到他整天跟各种商务人士开会，帮他们配置 AI 工作流；一位做了一个检索信息的 startup，据他说已经退出，现在研究 agent orchestration；还有一位在做自己的牛肉干品牌。这段时间也跟这个孵化机构的人聊了一些自己的想法。目前看来，我跟他们聊我的想法，他们无感。这段时间本地的创业孵化器、投资人最感兴趣的领域是国防科技，以及生物、制药方面的创新。 也有很多人会偶尔打个照面点个头，其实也没有深入的交流。还参加了一些 networking 的活动，端着啤酒和别人聊。其实一些人的想法还挺有意思的。比如，一个搞互联网基础设施的本村校友说，波罗的海的水下光缆断掉的时候，媒体众口一词说「俄罗斯使坏」，但他认为，海底光缆是很容易、很经常会断的，没人使坏也会断。再比如一个南亚兄弟在用 AI 搜集网络上的公共意见对各品牌有啥印象。 注册了一家",
+    "source_root_domain": "lachaise.xyz"
+  },
+  {
+    "title": "Hexen II updated",
+    "url": "https://macsourceports.com/game/hexen2",
+    "date": "2026-12-30T17:31:36Z",
+    "description": "The build of FTEQW for Hexen II has been updated to the latest code of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "Quake updated",
+    "url": "https://macsourceports.com/game/quake",
+    "date": "2026-12-30T17:31:36Z",
+    "description": "The build of FTEQW for Quake has been updated to the latest code of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "Quake II updated",
+    "url": "https://macsourceports.com/game/quake2",
+    "date": "2026-12-30T17:31:36Z",
+    "description": "The build of FTEQW for Quake II has been updated to the latest code of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "Quake III: Arena updated",
+    "url": "https://macsourceports.com/game/quake3arena",
+    "date": "2026-12-30T17:31:36Z",
+    "description": "The build of FTEQW for Quake III: Arena has been updated to the latest code of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
     "title": "AI 小项目盘点Ⅱ：给旧项目做减法",
     "url": "https://blog.zzbd.org/vibe-project-2/",
     "date": "2026-12-30T12:40:00Z",
@@ -175,6 +210,13 @@
     "source_root_domain": "depp.wang"
   },
   {
+    "title": "如何把一亿个方块装进手机浏览器",
+    "url": "https://www.bmpi.dev/dev/how-many-minecraft-blocks-can-a-mobile-browser-render/",
+    "date": "2026-12-30T00:00:00Z",
+    "description": "一亿块石头换个摆法，外露面数能相差近 78 倍。以一座 3946 万个方块的港口城市为例，算算手机浏览器的内存开销，再从屏幕上的一个像素找回原来的方块。",
+    "source_root_domain": "bmpi.dev"
+  },
+  {
     "title": "2026年第52、53周",
     "url": "https://blog.sakoamc.com/posts/265253/",
     "date": "2026-12-30T00:00:00Z",
@@ -222,6 +264,13 @@
     "date": "2026-12-29T16:47:59Z",
     "description": "Apple TV 在国内使用体验和指南",
     "source_root_domain": "baiyun.me"
+  },
+  {
+    "title": "AI 早报 2026-12-30：中国最高法终审：AI系统DABUS不能登记为专利发明人",
+    "url": "https://www.jtxyh.com/daily/2026-12-30/",
+    "date": "2026-12-29T16:00:00Z",
+    "description": "2026-12-30 AI 早报，共 17 条动态。最高人民法院知识产权法庭12月30日发文披露终审判决，驳回史蒂芬·L·泰勒的上诉，维持国家知识产权局驳回其专利申请的决定。12月30日，澳新算力云服务商 Sharon AI 披露，与一家未具名的美国 AI 公司签订4.75年期、约10.6兆瓦 GPU…",
+    "source_root_domain": "jtxyh.com"
   },
   {
     "title": "Courier：用手机远程控制电脑上的 Codex 和 Cursor",
@@ -557,13 +606,6 @@
     "url": "https://macsourceports.com/game/descent2",
     "date": "2026-12-28T09:15:51Z",
     "description": "The build of DXX-Rebirth (D2X-Rebirth) for Descent II has been updated to the latest code of the project",
-    "source_root_domain": "macsourceports.com"
-  },
-  {
-    "title": "Quake III: Arena updated",
-    "url": "https://macsourceports.com/game/quake3arena",
-    "date": "2026-12-28T09:01:29Z",
-    "description": "The build of Quake3e for Quake III: Arena has been updated to the latest code of the project",
     "source_root_domain": "macsourceports.com"
   },
   {
