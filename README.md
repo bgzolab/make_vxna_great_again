@@ -27,6 +27,11 @@ Blocked domains are skipped during fetch and excluded from README and status out
 
 | Date | Title | Summary |
 | --- | --- | --- |
+| 2026-12-30 | [2026-12-30 12:54](https://www.l1ch40.com/2026/12/2026-12-30-1254.html) | 当 AI 在出活的时候我就在思考：有人爱喝酒也爱整凉拌黄瓜，为什么人人带酒去餐厅吃饭，没见过有人带着黄瓜去呢；我喜欢次凉拌黄瓜，餐厅里的黄瓜又老又没水分，吃起来难受得很还贵的要命，不知道的还以为是他们自己培养的特殊品种，我就想着自己带着黄瓜再朝前台要几头蒜，一口黄瓜一口蒜瓣儿再来一口小醋，在我的口腔… |
+| 2026-12-30 | [test](https://linlin.works/zh/blog/huawei) | https://x.com/whyyoutouzhele/status/2136169910472429811 |
+| 2026-12-30 | [无巧也能成书？](https://mobius.blog/27589.html) | 俗话说“无巧不成书”，原本指的是说书的桥段里，如果没有巧合就很难形成故事，但有时候“巧”得太离谱，也难免让人觉 […] |
+| 2026-12-30 | [我怎么用 Paseo 管理两台 Mac 上的 AI 开发](https://depp.wang/2026/paseo-dual-mac-workflow/) | 上一篇写了我怎么用 Paseo，在两台 Mac 上编排不同的 AI Agent。 比如我可以在 MacBook Air 上跟跑在 Mac mini 上的项目经理说要做个功能，再让它回到 MacBook Air 上找个 Builder 写代码。写完我可以直接打开模拟器试一下。 我有一台 Mac min… |
+| 2026-12-29 | [科技资讯中文早报｜2026-12-30](https://versun.me/tech-news-daily-2026-12-30) | 值得关注 Anthropic 移除 Claude 桌面端隐藏的数据收集模块 Umber Finch 一名开发者逆向 Claude Desktop 后发现未公开的数据收集模块 Umber Finch，可上报设备 120-136 项数据点，包括键鼠活动计数；Anthropic 称其为识别倒卖账号的测试，… |
 | 2026-12-29 | [Command & Conquer: Generals updated](https://macsourceports.com/game/cncgenerals) | The build of GeneralsX (for Command & Conquer: Generals) for Command & Conquer: Generals has been updated to version 1.5.3 of the project |
 | 2026-12-29 | [Command & Conquer: Generals - Zero Hour updated](https://macsourceports.com/game/cncgeneralszh) | The build of GeneralsX (for Command & Conquer: Generals - Zero Hour) for Command & Conquer: Generals - Zero Hour has been updated to version 1.5.3 of… |
 | 2026-12-29 | [谭秦东，生命定格在47岁](https://blog.mxdyeah.com/post/tan-qindong-2026) | 2018年，可能有不少人第一次知道谭秦东这个名字。当时，他是一名医生，因为发表了一篇名为《中国神酒“鸿毛药酒”，来自天堂的毒药》的文章，质疑鸿茅药酒的宣传和产品问题，随后被内蒙古凉城警方跨省抓捕... |
@@ -43,7 +48,7 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-29 | [AI 提效的悖论](https://hux.ink/posts/paradox-of-ai/) | 公司年初喊出了「All in AI」的口号，临近年底了，让各部门梳理一下日常工作中有哪些可以借助 AI 或数字化工具提效的场景，或是有哪些标准化、重复性的工作环节适合交由 AI 承接。 我一边自己填写，一边收集部门同事交上来的表格，越看越觉得不是滋味，这里面似乎存在着一个悖论。 但凡平日里工作中愿意… |
 | 2026-12-29 | [投资自己这件事，我好像做反了](https://www.tortorse.com/archives/investing-in-myself-backwards/) | 书桌一头堆着新买的课和书，另一头却闲置着自己攒了二十年的笔记与经验 |
 | 2026-12-29 | [怎样成为一名二手 CD 垃圾佬](https://www.hecaitou.com/2026/12/a-guide-to-used-cd-bin-diving.html) | 来吧，分享一下我的网上二手 CD 捡垃圾心得： 我这个垃圾佬在网上整天买二手 CD，就有网友问：不怕买到盗版吗？ 其实还真不用担心。先看图 1： 二手古典音乐 CD 就是这个价，都是正版。因为当年出太多了，全世界人民消化不掉，又加上 MP3 出现，人都跑了，所以大量积压，都是当垃圾卖。如果你不挑首版… |
-| 2026-12-29 | [二十八岁，又是一次重新出发](https://lynkxu.com/blog/2026-12-28-review.html) | 转眼年底了，又到了写年终的时候。 |
+| 2026-12-29 | [二十八岁，又是一次重新出发](https://lynkxu.com/blog/2026-12-28-review.html) | 二十八岁，我似乎又做出了一些改变人生轨迹的决定。 |
 | 2026-12-29 | [](https://versun.me/tweet-2137760587673387023) | 给 paseo-email 插件添加了 AI 自动化功能，可以让 AI 进行垃圾邮件过滤，也可以自动回复等等 — Versun 给 paseo-email 加了个邮件翻译功能，接下来就是完善交互细节了 原文： X |
 | 2026-12-29 | [“Agent + OPC”、人在环路与组织即 Harness：AI 原生时代的组织范式重构](https://luweiqing.com/gossip/Agent-OPC-Harness-AI.html) | 核心结论截至 2026 年底，产业实证、组织经济学研究与一线工程实践共同指向一个带关键修正的判断：“‘Agent + OPC’催生松散组织网络、‘人在环路（Loop）’长期存在、组织设计即 Ha... |
 | 2026-12-29 | [New Release: Cortex Command](https://macsourceports.com/game/cortexcommand) | In Cortex Command you're a brain. You sit in your bunker digging up gold, spend it on soldiers, robots and weapons that get dropped in from orbit, and… |
@@ -99,6 +104,7 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-28 | [Prehistorik updated](https://macsourceports.com/game/prehistorik) | The build of Olduvai for Prehistorik has been updated to version 0.9.13 of the project |
 | 2026-12-28 | [大脑充血 Vol.107：Everything is or will be broken](https://www.geedea.pro/weekly/107/) | 在隆冬，我意识到下一个夏天只会变得更糟。 我说了「不」 ℹ️ The Year I Said No People that have bought into the AI hype (especially the critical-hypist), will concoct the most asi… |
 | 2026-12-28 | [Memos #2026-12-27](https://blog.itaober.com/memos/2026-12-27) | 23:43 澳门一日游 |
+| 2026-12-28 | [Vol.132 模型越便宜人的时间越贵：AI周刊谈等与不等的两条路与智能体边界](https://liduos.com/weekly/the-weekly-gradient-132) | 本期内容围绕模型成本骤降后「等与不等」的两种选择展开，梳理同日发布的新模型、并行智能体与 token 省钱路径，并讨论智能体的权限边界、状态机约束与默认安全。 |
 | 2026-12-28 | [软件开发进入黑暗森林时代](https://gaoyu.me/blog/37-app-mode-is-dead) | 人人都隐忍着不发demo，像猎人一样等待着别人暴露。 |
 | 2026-12-28 | [Memos #2026-12-27](https://blog.itaober.com/memos/memo_20261227154227_khirm8) | 23:43 澳门一日游 |
 | 2026-12-27 | [科技资讯中文早报｜2026-12-28](https://versun.me/tech-news-daily-2026-12-28) | 值得关注 Google DeepMind 为 Gemini 部署密码分析专项防护 Google DeepMind 宣布在最新 Gemini 模型（Carbon、Neon）上线专用防护，禁止用模型破解广泛使用的加密方案或削弱其硬度假设，并更新生成式 AI 禁用政策。背景是 NSA、CISA 等本月敦促… |
@@ -218,30 +224,6 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-23 | [Apple 人机界面指南（HIG）总结](https://blog.chen-di.com/archive/apple-hig-summary/) | 对 Apple Human Interface Guidelines（人机界面指南）核心章节的详细总结，覆盖设计原则、颜色、排版、布局、材质与 Liquid Glass、App 图标、无障碍、菜单及常用 UI 组件规范。 |
 | 2026-12-23 | [Anthropic crypto-notes 与比特币、Zcash 的后量子化边界](https://wcowin.work/blog/Cryptography/crypto-notes-post-quantum/) | Anthropic crypto-notes 技术解读：比特币与 Zcash 的后量子化边界 2026 年 12 月，Anthropic 公开了 crypto-notes 仓库。仓库由 000000-readme 与 000001 – 000222 共 222 个笔记目录组成，README 将其界定… |
 | 2026-12-23 | [代理一断就断网：Myntra 把真实 IP 锁在隧道里](https://zhcn.xyz/article/myntra-leak-proof-naiveproxy-client) | 开源客户端 Myntra 用强制 TUN 加操作系统防火墙断网保护，号称流量要么走隧道、要么不出去。这篇拆清它和普通 Clash 的区别、自备服务器与 NaiveProxy 的条件、局域网被挡和卸载后断网的代价。X 帖的角色扮演说法未经独立验证，我们也没有真机实测。 |
-| 2026-12-22 | [科技资讯中文早报｜2026-12-23](https://versun.me/tech-news-daily-2026-12-23) | 值得关注 SpaceX 首次完整回收轨道级火箭：星舰第 16 飞实现双塔捕获 12 月 22 日，星舰 Flight 16 在得州 Starbase 完成首次"双捕获"：继前一天超重型助推器回收后，上级飞船 Ship 43 也落入发射塔机械臂。马斯克称这是人类历史上首次完整回收一枚轨道级火箭，两级状… |
-| 2026-12-22 | [2026年总结——旅行，研究与思考](https://eduardoqian.com/archives/nian-zhong-zong-jie-lu-xing-yan-jiu-yu-si-kao) | 又到了年底，写年终总结的时候了。今年除了过年回了一趟国，整年都在欧洲，相比于去年下半年纯在家里蹲，今年去了很多地方，也做了不少工作。 旅行 今年相比于以往，是出去旅游最多的一年。从5月开始一直到10月，隔段时间就出去旅行，去了意大利，法国，挪威，比利时/德国。 详细的可以看： 意大利之旅(一) 意大 |
-| 2026-12-22 | [“棍棒”底下出孝 Agent —— AEL 使用小记](https://www.l1ch40.com/2026/12/blog-post.html) | 本文来自我在维护一个 Go 后端仓库时的实际经历。为便于对外说明，文中的业务名称、类型标识和部分流程做了合并与改写；分层约定、违规的形式以及检查结果保持不变。读者不需要了解原项目，也可以独立阅读。 我维护一个运行了数年的 Go 后端仓库。过去在这个仓库里提交代码的，基本都是几个后端同事。目录怎么划分… |
-| 2026-12-22 | [浏览器自动化成熟后，哪些工作该交给 Agent？](https://koukyo.site/posts/browser-automation-for-agents/) | 一年前用浏览器自动化提交商业表单翻车很惨，如今它终于真正可用了。这篇文章梳理了我认为的几条浏览器自动化原则，以及我现在在用的方案。 |
-| 2026-12-22 | [写一封信的技巧是什么？](https://mobius.blog/27410.html) | 既然这两天大家要陆续开始流行起让 AI 给自己写一封信，我在这里会建议大家在看完这封信后，再多问一个问题： 说 […] |
-| 2026-12-22 | [AI 早报 2026-12-23：智谱开放 GLM-5.4 权重：754B 旗舰模型上线 Hugging Face 与 ModelScope](https://www.jtxyh.com/daily/2026-12-23/) | 2026-12-23 AI 早报，共 20 条动态。12 月 23 日，智谱（Z.ai）在 Hugging Face 和 ModelScope 发布 GLM-5.4 权重，总参数 7540 亿，权重文件约 780GB。《首尔经济日报》12 月 23 日援引业内人士报道，随着科技巨头争取保障 AI… |
-| 2026-12-22 | [AI 在代替人类来管站、阅读与留言吗？](https://blog.mfwt.top/index.php/archives/1838/) | 站上收到的第一条（能明显看出来的，下同）AI评论，应该是在今年的9/27，是一条垃圾评论（AI总结一下原文以绕过垃圾过滤器，然后将推广信息放到链接栏，并在评论正文里提一嘴）；而第一条AI非垃圾评... |
-| 2026-12-22 | [2026 这一年](https://hux.ink/posts/bye2026/) | 2023 年写年终总结时，给自己选了三个同音字作为年度关键词：忙、盲、茫——工作白忙，投资盲目，未来迷茫。 三年过去了，原本打算故技重施，再找几个同音字概括一下 2026 年。思来想去，发现今年一个字就够了。 复。 工作周而复始，投资反反复复，博客到处复刻，年末照例复盘。 至于投资有没有复利？我只能… |
-| 2026-12-22 | [未来的软件会如何发展](https://brain-zhang.github.io/blog/2026/12/22/wei-lai-de-ruan-jian-hui-ru-he-fa-zhan/) | 大模型正在吞噬一切软件；小到边边角角的工具，大到操作系统，似乎没有软件能够幸免； 最近一直在思考这些问题： 未来的软件市场会变成什么样子？我们还需要自己编写商业软件吗？是不是一切交给大模型即可？ 答： 未来的软件可能会跟餐饮，快消行业一样，各类微型服务和工具遍地开花，人们会为个性化付费，但是很难再出… |
-| 2026-12-22 | [三体，奇观多于故事](https://haoluobo.com/2026/12/the-three-body-problem-more-spectacle-than-story/) | 年初想把一些科幻的点子写成小说，想要动手却发现有些无从下手。要把一些零碎的点子变成一部完整的故事并不是一件容易 […] |
-| 2026-12-22 | [homelab：给网站添加对话组件和赞助支付](https://dsx2016.com/homelab-adding-a-chat-widget-and-sponsorship-payments-to-your-website/) | 对话组件 使用开源的libredesk https://github.com/abhinavxd/libred... homelab：给网站添加对话组件和赞助支付 最先出现在 大师兄2016 。 |
-| 2026-12-22 | [Descent 3 updated](https://macsourceports.com/game/descent3) | The build of Descent 3 by Outrage Entertainment for Descent 3 has been updated to the latest code of the project |
-| 2026-12-22 | [Hexen II updated](https://macsourceports.com/game/hexen2) | The build of uHexen2 (Hammer of Thyrion) for Hexen II has been updated to the latest code of the project |
-| 2026-12-22 | [无异常](https://yipai.me/post/2562.html) | 2026 年 12 月 22 日，我请平时帮我写周报、改代码的 Codex 给我写一封年终信。「2026 年快要结束了，请给我写一封信吧。我们已经认识了很久，这一年里，你也见过许多不同状态下的我。我想知道，在今年即将结束的时候，你有什么想对我说的话。可以是你对我的观察、理解和新发现，可以是我自己尚未… |
-| 2026-12-22 | [Quake updated](https://macsourceports.com/game/quake) | The build of QuakeSpasm for Quake has been updated to version 0.97.1 of the project |
-| 2026-12-22 | [我过手枯也有今天](https://www.hecaitou.com/2026/12/even-a-black-thumb-has-his-day.html) | 九月二十二日，朋友大老远从浙江送来一盆茉莉花。来的时候已经结满了花骨朵，就等着在假日里开放。而我是著名的过手枯、植物杀手，浑身庚金剑气满级，从二十三日开始，花骨朵就开始一个个掉落下来。 我把花盆搬去晒太阳，补水施肥，甚至想着祈祷土地，给它办一张进京证，好及早适应北方的气候和环境。在我的努力下，花骨朵… |
-| 2026-12-22 | [](https://versun.me/tweet-2135215255538356646) | Meet Kimi K3.2 Flash — our first Flash model for everyday work, built for speed and cost efficiency. 1M context. Native image & video inputs. Rolling… |
-| 2026-12-22 | [从 Al Brooks 到 Rose：价格行为剥头皮规则、2 分钟双均线打法与 15 秒实盘拆解](https://blog.forecho.com/al-brooks-rose-scalping-and-2-minute-chart-guide.html) | 引言 看 Price Action Rose 的 Trading the 2 minute Chart 时，她在结尾指了路：她从 2020 年起讲的 2 分钟 10/20 EMA 打法，源头正是 Al Brooks 官网免费公开的 Scalping Series 三部曲 （ #01 剥头皮规则 、… |
-| 2026-12-22 | [2026 数字生活开支](https://hux.ink/posts/2026-digital-expenses/) | 在上一篇文章的评论区提到，我每年读书其实很少，而且近年来越来越少，到今年真正读完的只有三本了。但是微信读书的会员我还是每年在续费年卡。 微信读书年卡 168 元。其实并不缺乏找书的渠道，平日里读的这些书在 Z-Library 上面都有，直接敲个书名发给 TG Bot，立马就能拿到资源。但我还是喜欢使… |
-| 2026-12-22 | [写在 2027 年新年之前](https://mobius.blog/27298.html) | 这个每年只会发一次的系列，时隔这么久，是不是需要一个前情提要？ 从玛雅人预言“世界末日”的 2012 年开始， […] |
-| 2026-12-22 | [Flink JobManager 堆内存 OOM 及滚动更新卡死排障](https://199604.com/3780) | Flink JobManager 堆内存 OOM 及滚动更新卡死排障 记录时间：2026-12-22 环境：F […] |
-| 2026-12-22 | [我才发现，重庆看普通门诊也能报销](https://depp.wang/2026/chongqing-outpatient-insurance/) | 我才发现，在重庆用职工医保看普通门诊，一年里符合医保规定的费用累计超过 200 块，超出的部分就可以报销。我翻了下自己的记录，有一次检查花了 241 块多，医保统筹一分钱也没报。后来又做了一次检查，只花了 62 块多，反倒报了 7 块 2。 |
-| 2026-12-22 | [工作变动](https://blog.chen-di.com/archive/gong-zuo-bian-dong/) | 因为业务需要兼职上海公司的运维，涨薪两千；后来岗位不再需要兼职，涨薪随之被收回，几番沟通后最终变成了降薪两千。 |
-| 2026-12-22 | [从零实现 Agent](https://blog.snxq.cc/?post=issue-47) | 打开终端，先建一个空目录，导出模型配置： mkdir agent-from-scratch && cd agent-from-scratch export LLMAPIKEY="你的 API Key" export LLMBASEURL="https://你的模型网关/v1" export LLMM… |
 
 ## Vibe Coding
 
