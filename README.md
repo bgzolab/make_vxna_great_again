@@ -27,6 +27,11 @@ Blocked domains are skipped during fetch and excluded from README and status out
 
 | Date | Title | Summary |
 | --- | --- | --- |
+| 2026-12-31 | [印泥](https://mobius.blog/27594.html) | 前几天跟朋友玩“交换词”的游戏，就是给彼此一个总结对方的关键词——我收到的是“印泥”。 所谓的“印泥”，并不是 […] |
+| 2026-12-31 | [野人编年史](http://imlane.zhanglintc.co/ye-ren-bian-nian-shi) | 野人编年史 野人创始人 徐队 ，群昵称Shogun。姓徐，称徐队，野人 抖音官号 持有者。 虫队 ，群昵称张小不。江湖人称竹节虫，简称虫队，野人 微信公众号 持有者。 熊队 ，群昵称熊嘎婆，简称熊队。 野人CLUB游泳事业部 群主。 亮队 ，群昵称亮什么，简称亮队，野人 小红书官号 持有者。 野人成… |
+| 2026-12-31 | [科技资讯中文早报｜2026-12-31](https://versun.me/tech-news-daily-2026-12-31) | 值得关注 谷歌确认 Gemini 4 代码遭黑客窃取，Alphabet 罕见向 SEC 申报"重大"事件 谷歌披露黑客在圣诞期间通过员工凭证漏洞入侵测试系统，拷走了 Gemini 4 两个模型 Carbon 和 Hydrogen 的代码；Alphabet 当天向 SEC 提交材料，将其定性为"重大"… |
+| 2026-12-31 | [父母快 60 岁了，交城乡居民养老保险划算吗？](https://depp.wang/2026/resident-pension/) | 如果父母快 60 岁了，还没参加城乡居民养老保险，也没有职工养老金，我觉得可以考虑给他们交一份城乡居民养老保险。我给家里人算了一下，前后自己交 7 万 6 千多，60 岁以后每个月大概能领 800 块。按这个数算，领差不多 8 年，累计领到的钱就和自己交进去的差不多了。 我这里说的是重庆的情况。各地… |
+| 2026-12-30 | [再见，祛魅的 2026](https://atbug.com/2026-disenchantment/) | 好像又到了一年总结的时候。与往年一样，今年也照例留一篇碎碎念，算给过去十二个月做个交代。 2026 年是我写代码最少的一年，也是做东西最多的一年。从 TUI、CLI 到各种插件，从桌面端、移动端到可穿戴设备，甚至嵌入式开发和 3D 模型，能折腾的形态基本都碰了一遍。慢慢就成了习惯，只要当下需要，随时… |
 | 2026-12-30 | [2026 年](https://lachaise.xyz/2026/the-year/) | 上半年 之前写过 2026 年上半年 。 下半年 8 月份的时候找了一间办公室，偶尔过去和别的人尬聊。办公室是这里大学旗下的创业孵化机构经营的，所以还挺便宜。 很巧，在这里遇到了三个读书期间认识的朋友。一位一边在外面接开发的散活，一边做自己的公司，能见到他整天跟各种商务人士开会，帮他们配置 AI 工… |
 | 2026-12-30 | [Hexen II updated](https://macsourceports.com/game/hexen2) | The build of FTEQW for Hexen II has been updated to the latest code of the project |
 | 2026-12-30 | [Quake updated](https://macsourceports.com/game/quake) | The build of FTEQW for Quake has been updated to the latest code of the project |
@@ -83,6 +88,7 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-29 | [骂人“人品不行”真的有用吗？](https://mobius.blog/27542.html) | 我不是个爱凑热闹的人，但个站商店彻底关站这件事儿，倒是有些值得我“参与”的细节。 前一次聊到这件事，我显然也没 […] |
 | 2026-12-29 | [Call to Power II updated](https://macsourceports.com/game/ctp2) | The build of Apolyton Call to Power II Source Code Project for Call to Power II has been updated to the latest code of the project |
 | 2026-12-29 | [New Release: Pingus](https://macsourceports.com/game/pingus) | Pingus is Lemmings but with penguins. They walk along on their own and you have to get enough of them to the exit by giving them jobs like digging, bu… |
+| 2026-12-29 | [我没有人性](https://imhaoliu.com/blog/202612/%E6%88%91%E6%B2%A1%E6%9C%89%E4%BA%BA%E6%80%A7) | “我们很少会谈论自己的缺点，除非是为了借此赢得别人对我们坦诚的赞美。” |
 | 2026-12-29 | [我没有人性](https://www.imhaoliu.com/blog/202612/我没有人性) | “我们很少会谈论自己的缺点，除非是为了借此赢得别人对我们坦诚的赞美。” |
 | 2026-12-28 | [科技资讯中文早报｜2026-12-29](https://versun.me/tech-news-daily-2026-12-29) | 值得关注 Google 在 Debian 的 anacron 包中发现潜伏一年的后门 Google 在审计 Debian 软件包时发现 anacron 2.3-46 至 2.3-53 版本存在后门：攻击者可以 root 身份运行匹配特定 sha256 哈希的 4KB 载荷。后门由维护者本人在一次“修… |
 | 2026-12-28 | [AI 早报 2026-12-29：美国众议院将举行听证会，五家前沿 AI 公司 CEO 同台作证](https://www.jtxyh.com/daily/2026-12-29/) | 2026-12-29 AI 早报，共 20 条动态。美国众议院能源和商业委员会12月29日宣布，将于2027年2月9日举行听证会，请 Anthropic、Google、Meta、OpenAI 和 SpaceX 的 CEO Dario Amodei、Sundar Pichai、Mark Zuckerb… |
@@ -223,31 +229,6 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-24 | [新年，新工作](https://lynkxu.com/blog/2026-12-23-new-job.html) | 这次失业前后历时约四个月，好在赶在新年前收获了一份 差强人意的 offer ，也算是给自己的 2026 年一个交代。 |
 | 2026-12-24 | [Master of Orion II: Battle at Antares updated](https://macsourceports.com/game/masteroforion2) | The build of orion2re for Master of Orion II: Battle at Antares has been updated to version 2.0.4 of the project |
 | 2026-12-24 | [Plants vs. Zombies updated](https://macsourceports.com/game/pvz) | The build of PvZ Portable for Plants vs. Zombies has been updated to version 0.3.3 of the project |
-| 2026-12-23 | [科技资讯中文早报｜2026-12-24](https://versun.me/tech-news-daily-2026-12-24) | 值得关注 GLM-5.4 开源权重发布，旗舰模型转向 Loop Transformer 智谱发布 GLM-5.4 权重，官方称其为首个 Loop Transformer 旗舰模型：754B 参数，智能可比 2T–3T 参数模型。模型主打“Generalized Coding”，已提供 SGLang、… |
-| 2026-12-23 | [New Release: Urban Assault](https://macsourceports.com/game/urbanassault) | Urban Assault is a mix of first-person shooter and real-time strategy from German developer TerraTools, published by Microsoft. You run a flying base… |
-| 2026-12-23 | [X-COM: Apocalypse updated](https://macsourceports.com/game/xcomapoc) | The build of OpenApoc for X-COM: Apocalypse has been updated to version 20261223 of the project |
-| 2026-12-23 | [Touching and Roast Prompts](https://blog.itaober.com/posts/touching-and-roast-prompts) | 年底最让人感动的 Prompt V 站刷到 《 年底最让人感动的 prompt 》 ，让 Claude 试了一下，矫情了。 2026 年快要结束了，请给我写一封信吧。 我们已经认识了很久，这一年里，你也见过许多不同状态下的我。 我想知道，在今年即将结束的时候，你有什么想对我说的话。 可以是你对我的观… |
-| 2026-12-23 | [Star Wars: Dark Forces updated](https://macsourceports.com/game/swdf) | The build of The Force Engine for Star Wars: Dark Forces has been updated to version v.1.30.100 of the project |
-| 2026-12-23 | [AI 早报 2026-12-24：据报字节跳动前 AI 负责人吴永辉将离职，CEO 梁汝波两周前刚接管 Seed](https://www.jtxyh.com/daily/2026-12-24/) | 2026-12-24 AI 早报，共 20 条动态。《The Information》12 月 24 日援引三位知情人士报道，吴永辉已告知员工将离开字节跳动，理由是个人原因。新加坡国立健保集团 NHG Health 与医疗科技机构 Synapxe 12 月 24 日通报，客户关系管理系统在今年 8… |
-| 2026-12-23 | [2026游戏短评](https://elmagnifico.tech/2026/12/24/Game-Comment7/) | Foreword 又到了一年一度短评环节，今年玩了很多挂机游戏、还有一些搜打撤类型的游戏 Steam 自建的 2026 年游戏回顾： https://store.steampowered.com/replay/76561198094167163/2026 和去年比差不少。今年 Replay 记到 1… |
-| 2026-12-23 | [为什么用了 AI，事情反而更乱了？](https://www.tortorse.com/archives/why-ai-makes-things-messier/) | 书桌前越堆越高的未归类文档 |
-| 2026-12-23 | [救场的代价](https://blog.solazy.me/20261223/) | 这两天真的忙得团团转了 |
-| 2026-12-23 | [](https://versun.me/tweet-2135707295078293596) | Welcome to the world, Pi Roam https://pi.dev/roam — Pi Pi Roam 我用了十几个小时， 感觉 Pi 沉浸在自己的世界里有点走火入魔了 原文： X |
-| 2026-12-23 | [Prince of Persia updated](https://macsourceports.com/game/princeofpersia) | The build of sdlpop for Prince of Persia has been updated to version 1.24-RC-20261223 of the project |
-| 2026-12-23 | [小诗一首——《⏚》](https://blog.est.im/2026/stdout-46) | 《⏚》 by est 自文字始，天通绝地。 先贤千年思想之风， 将符号吹至电离。 今代码与证明在云端自书， 君可知， 当符号接地之时， 将是怎样一场惊天⚡️霹雳。 语文是我最不擅长的了，见笑。但就手痒想写 解析： 1. ⏚ 是电路图里的“接地”符号 2. 绝地天通为了押韵，强行倒置。但细说此事，文字… |
-| 2026-12-23 | [「AI 说」从 GesF-AGG 里读出的「我」](https://www.wdssmq.com/post/20200907721.html) | 按语 · 缘起与术词 因果 ：先按你的要求分析 wdssmq/GesF-AGG 的首次提交时间与更新频率（10 天 / 97 次提交）；随后你主动提出「我是这个仓库的作者，也是里边收录的那些内容的作者，总结一下『我』」，才有了这篇自画像。为写它，又回读了 README、 .codebuddy/rul… |
-| 2026-12-23 | [那个死硬老白男走了](https://www.hecaitou.com/2026/12/that-die-hard-old-white-guy-is-gone.html) | 克林特·伊斯特伍德于 12 月 22 日离世，享年 96 岁。在他身后的确可以用上那句话「一个时代落幕了」，非常贴切。从电影史的角度来看，他一个人的演艺生涯长达七十多年，以导演身份拿到两次奥斯卡最佳导演奖，以制片人身份也拿到两次最佳影片奖，而且还做过自己电影的配乐。就在两年前，他在 94 岁高龄还执… |
-| 2026-12-23 | [如何让一个女人破大防？](https://mobius.blog/27446.html) | 今天不是标题党，是真的聊一聊如何让一个女人破防。 今天聊的是“狗公园”的条支线故事。 前情提要，股东想逼着狗公 […] |
-| 2026-12-23 | [从“无法复现”到官方跟进：我发现了一个 macOS 跨桌面录屏 Bug](https://liudon.com/posts/macos-offscreen-capture-gap-chromium-webkit/) | 开发 ScreenCaptureKit 跨桌面录屏工具时遇到 Chrome 与 Safari 黑屏。从 Chromium“无法复现”、17 步二分定位 r1582742 与 hasActiveWindowSharingSession 限制，到推动 WebKit 官方跟进修复。 |
-| 2026-12-23 | [New Release: GLtron](https://macsourceports.com/game/gltron) | GLtron is a 3D take on the light cycles from Tron : you and up to three opponents ride around an arena leaving walls behind you, and the last one who… |
-| 2026-12-23 | [测试](https://1900.live/post-20261223-113023-88c3418d/) | 卡片插入 AI是所有人的许愿神灯吗？ 配套的obsidian插件大概弄好了，接下来打磨一下细节就可以了。 多喜一家人 Evening 跑步 《人生设计课：如何设计充实且快乐的人生》 问心 2026-12-23 健康记录 2026-12-22 歌单 插入折叠、提示块 测试折叠标题 这是折叠内容。 提示… |
-| 2026-12-23 | [New Release: Gish](https://macsourceports.com/game/gish) | Gish is a physics platformer where you play a ball of tar whose human girlfriend gets kidnapped, so you head into the sewers to get her back. You can… |
-| 2026-12-23 | [297、冬至](https://1900.live/297-dongzhi/) | 夜到此夜最长，日到此日最短，天地在最深的黑里，悄悄翻过了冬至这一页。 太阳行至黄经 270°，冬至，阴极之至，一阳来复，是数九寒天的第一夜，也是岁末最深的一笔。 蚯蚓结，麋角解，水泉动。蚯蚓蜷起身子，在冻土里把身子结成结；麋鹿感到阴气渐退，头上旧角应时而落；山间的冰层之下，泉水开始有了细响，先醒的总… |
-| 2026-12-23 | [](https://versun.me/tweet-2135530083955962355) | 给 Paseo 做了个邮件插件，准备 All In One 了，哈哈 有人需要吗，多的话我尽快打磨上架 — Versun Paseo Email 插件已经上线啦， 你现在可以在 Paseo 里收发邮件了😎 这是我做的第 4 个 Paseo 插件 你可以让 AI 直接替你处理所有邮件， 它还附带一个邮… |
-| 2026-12-23 | [Memos #2026-12-22](https://blog.itaober.com/memos/memo_20261222113223_kjv6un) | 19:33 刘振东摔断腿那段太精彩了，幽默对抗苦难属于是。 |
-| 2026-12-23 | [Apple 人机界面指南（HIG）总结](https://blog.chen-di.com/archive/apple-hig-summary/) | 对 Apple Human Interface Guidelines（人机界面指南）核心章节的详细总结，覆盖设计原则、颜色、排版、布局、材质与 Liquid Glass、App 图标、无障碍、菜单及常用 UI 组件规范。 |
-| 2026-12-23 | [Anthropic crypto-notes 与比特币、Zcash 的后量子化边界](https://wcowin.work/blog/Cryptography/crypto-notes-post-quantum/) | Anthropic crypto-notes 技术解读：比特币与 Zcash 的后量子化边界 2026 年 12 月，Anthropic 公开了 crypto-notes 仓库。仓库由 000000-readme 与 000001 – 000222 共 222 个笔记目录组成，README 将其界定… |
-| 2026-12-23 | [代理一断就断网：Myntra 把真实 IP 锁在隧道里](https://zhcn.xyz/article/myntra-leak-proof-naiveproxy-client) | 开源客户端 Myntra 用强制 TUN 加操作系统防火墙断网保护，号称流量要么走隧道、要么不出去。这篇拆清它和普通 Clash 的区别、自备服务器与 NaiveProxy 的条件、局域网被挡和卸载后断网的代价。X 帖的角色扮演说法未经独立验证，我们也没有真机实测。 |
 
 ## Vibe Coding
 
