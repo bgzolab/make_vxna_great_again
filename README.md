@@ -27,27 +27,42 @@ Blocked domains are skipped during fetch and excluded from README and status out
 
 | Date | Title | Summary |
 | --- | --- | --- |
+| 2026-12-31 | [magpie 的 modeldial 模型评分排行插件](https://mok.moe/p/magpie-modeldial) | 我一直挺喜欢 magpie，也常看 modeldial 的榜单，于是给两边接了个插件。它只显示你绑在 magpie 上的模型，支持一键开关；编程、自主执行、文本、抗幻觉四个榜单都有，推理档位和不同供应商也能展开对比。点模型名还能跳去评分详情页，常换模型的话可以顺手看看 |
+| 2026-12-31 | [年底了，赶紧把这一年折腾的东西都发一下，不然年终总结又不好写了](https://mok.moe/p/xvup) |  |
+| 2026-12-31 | [Quetoo updated](https://macsourceports.com/game/quetoo) | The build of Quetoo has been updated to version v1.0.159 of the project |
+| 2026-12-31 | [Total Annihilation updated](https://macsourceports.com/game/totalannihilation) | The build of Open Annihilation for Total Annihilation has been updated to version v0.9.14 of the project |
+| 2026-12-31 | [Dune II updated](https://macsourceports.com/game/dune2) | The build of Dune Legacy for Dune II has been updated to version 1.0.908 of the project |
+| 2026-12-31 | [27跨年Live](https://yovey.me/ring-in-2027live/) | 起这个名字是打算在这一篇里连更三天。今天记12月流水账，明后天环鄱阳湖。 12.31 12月的博客还没写，前面 … Continue reading "27跨年Live" |
+| 2026-12-31 | [Might and Magic VII: For Blood and Honor updated](https://macsourceports.com/game/mightandmagic7) | The build of OpenEnroth for Might and Magic VII: For Blood and Honor has been updated to the latest code of the project |
+| 2026-12-31 | [Dungeon Keeper updated](https://macsourceports.com/game/dungeonkeeper) | The build of KeeperFX for Dungeon Keeper has been updated to the latest code of the project |
+| 2026-12-31 | [Xash3D FWGS updated](https://macsourceports.com/sourceport/xash3d-fwgs) | The build of Xash3D FWGS for the Half-Life series of games has been updated to the latest code of the project\n\nhttps://macsourceports.com/sourceport… |
+| 2026-12-31 | [Quake III: Arena updated](https://macsourceports.com/game/quake3arena) | The build of ioquake3 for Quake III: Arena has been updated to the latest code of the project |
+| 2026-12-31 | [2026：过去还在，未来已来——从“用 AI 写东西”，到搭一套替自己干活的系统](https://blog.7caifei.com/2026/12/565a13127ca8) | 15 年游戏策划的 2026 年度复盘：一个人用两台 Mac 和一群 AI 做出 6 个独立软件（Aion 上架 Setapp、OneJot 冲刺 iOS、FitBridge、FollowFit、Aether、Noctis），全年 8,294 次 GitHub 贡献、11,000 条跨 AI 共享记… |
+| 2026-12-31 | [视听算力平权下的价值重构：多模态视频时代的内容 IP 估值、创作者生态与跨国版权研究](https://luweiqing.com/gossip/IP-model-and-ai.html) | 当字节跳动 Seedance 与快手可灵（Kling）等多模态视频大模型在 2026 年底迈入“单次 30—45 秒原生直出、多模态精准参考、4K 影院级画质”的工业化门槛并持续按季度迭代时，内... |
+| 2026-12-31 | [登机的老头](https://blog.solazy.me/20261231/) | 今天回顾一个前段时间出差发生的小插曲 |
+| 2026-12-31 | [写在 2026 的尾巴，2027 见](https://hellodk.cn/post/1232) | 又到一年快要结束的时候了。总结这一年，AI 给我带来的变化很多，世界也有很多变化，我自己的外婆离开了人世间，很多小时候的名人也去世，给我的最大的感受真的是：咱们年纪也不小了。专业和工作今年在 g... |
+| 2026-12-31 | [2026年回顾 - 明年该期待些什么](https://guchengf.me/blog/2026-review/) | 每年的年终回顾我都努力给自己定一个中心主题，让总结能有一点约束。今年我想到的主题就是“明年该期待些什么”。 AI 改变了几乎生活的所有部分 诚实地说，大约2023年到2024年我开始接触以 ChatGPT 为主的生成式 AI，当时的主要作用是替代搜索引擎和辅助工作，到 2024 年底 Google… |
+| 2026-12-31 | [我们 2027 见](https://www.hecaitou.com/2026/12/see-you-in-2027.html) | 关于 2026 年，我的所有想法都在一张本应该出现在这里的图表里。它来自我在 2000 年前后买的一本经济学教程，大开本，大红封面，当时已经是第 N 版。我记得作者是保罗·萨缪尔森，翻开那本书，开篇就是我说的那张图： 美国 GDP 和人民生活水平增长曲线对比。 但是我的记性实在是太差了，尤其是在我没… |
+| 2026-12-31 | [2026 年度总结](https://blog.debuginn.com/p/debuginn-2026/) | 大家好呀，我是 Meng 小羽，日子似乎过得更快了，现在还清晰地记得去年写年度总结的时候，深夜里整理着一年一度的总结材料。今年是生活过得最丰富、最充实的一年，而今年最重要的一件事，就是我当爸爸了。从去年的两个人，到今年迎来了我们爱情的结晶，变成了一家三口，幸福感洋溢了整整一年。同样，今年也是比较累的… |
+| 2026-12-31 | [我的 2026，从「无所不能」到「我要休息」](https://diff.im/blog/2026/12/%E6%88%91%E7%9A%84-2026%E4%BB%8E%E6%97%A0%E6%89%80%E4%B8%8D%E8%83%BD%E5%88%B0%E6%88%91%E8%A6%81%E4%BC%91%E6%81%AF/) | 2 月到 3 月，兴奋、蠢蠢欲动 2025 年年初，我让 ChatGPT 用几分钟把我的个人网页升级了一遍，当时我对 AI 的技术能力感到非常惊讶。 2025 年年底，我再次被 ChatGPT 惊艳到，它给我做了一个正式的、可以进行数据交互的网站。 这是我从业 20 多年都不敢奢望的事情。我可以在没… |
+| 2026-12-31 | [关于 AI 文学创作的「创」与「作」](https://1q43.blog/post/12684/) | 谁的尸块喂养了我，我的尸块又会喂养谁。 |
 | 2026-12-31 | [印泥](https://mobius.blog/27594.html) | 前几天跟朋友玩“交换词”的游戏，就是给彼此一个总结对方的关键词——我收到的是“印泥”。 所谓的“印泥”，并不是 […] |
 | 2026-12-31 | [野人编年史](http://imlane.zhanglintc.co/ye-ren-bian-nian-shi) | 野人编年史 野人创始人 徐队 ，群昵称Shogun。姓徐，称徐队，野人 抖音官号 持有者。 虫队 ，群昵称张小不。江湖人称竹节虫，简称虫队，野人 微信公众号 持有者。 熊队 ，群昵称熊嘎婆，简称熊队。 野人CLUB游泳事业部 群主。 亮队 ，群昵称亮什么，简称亮队，野人 小红书官号 持有者。 野人成… |
 | 2026-12-31 | [科技资讯中文早报｜2026-12-31](https://versun.me/tech-news-daily-2026-12-31) | 值得关注 谷歌确认 Gemini 4 代码遭黑客窃取，Alphabet 罕见向 SEC 申报"重大"事件 谷歌披露黑客在圣诞期间通过员工凭证漏洞入侵测试系统，拷走了 Gemini 4 两个模型 Carbon 和 Hydrogen 的代码；Alphabet 当天向 SEC 提交材料，将其定性为"重大"… |
 | 2026-12-31 | [父母快 60 岁了，交城乡居民养老保险划算吗？](https://depp.wang/2026/resident-pension/) | 如果父母快 60 岁了，还没参加城乡居民养老保险，也没有职工养老金，我觉得可以考虑给他们交一份城乡居民养老保险。我给家里人算了一下，前后自己交 7 万 6 千多，60 岁以后每个月大概能领 800 块。按这个数算，领差不多 8 年，累计领到的钱就和自己交进去的差不多了。 我这里说的是重庆的情况。各地… |
+| 2026-12-31 | [2026 年读书记录](https://zdyxry.github.io/2026/12/31/2026-%E5%B9%B4%E8%AF%BB%E4%B9%A6%E8%AE%B0%E5%BD%95/) | 年终总结 2016 计划读 5 本，实际读 13 本。 2017 计划 32 本，实际读完 23 本。 2018 计划 30 本，实际25本。 2019 计划 30 本，实际 43 本。 2020 计划 30 本，实际 40 本。 2021 计划 50 本，实际 47 本。 2022 计划 50 本… |
 | 2026-12-30 | [再见，祛魅的 2026](https://atbug.com/2026-disenchantment/) | 好像又到了一年总结的时候。与往年一样，今年也照例留一篇碎碎念，算给过去十二个月做个交代。 2026 年是我写代码最少的一年，也是做东西最多的一年。从 TUI、CLI 到各种插件，从桌面端、移动端到可穿戴设备，甚至嵌入式开发和 3D 模型，能折腾的形态基本都碰了一遍。慢慢就成了习惯，只要当下需要，随时… |
+| 2026-12-30 | [剪驿 ClipBridge：跨网络、自托管的加密剪贴板同步工具](https://mok.moe/p/clipbridge) | 剪驿 ClipBridge 是一款跨网络、跨设备的端到端加密剪贴板同步工具。公司与家里、热点与宽带之间来回切换，复制的文本、图片、文件、富文本都能接着用。内容离机前就端到端加密，自托管的中继只转手密文，送达即删，看不见也留不下。Docker 一条命令起服务，客户端配对在网页里点几下就好 |
 | 2026-12-30 | [2026 年](https://lachaise.xyz/2026/the-year/) | 上半年 之前写过 2026 年上半年 。 下半年 8 月份的时候找了一间办公室，偶尔过去和别的人尬聊。办公室是这里大学旗下的创业孵化机构经营的，所以还挺便宜。 很巧，在这里遇到了三个读书期间认识的朋友。一位一边在外面接开发的散活，一边做自己的公司，能见到他整天跟各种商务人士开会，帮他们配置 AI 工… |
 | 2026-12-30 | [Hexen II updated](https://macsourceports.com/game/hexen2) | The build of FTEQW for Hexen II has been updated to the latest code of the project |
 | 2026-12-30 | [Quake updated](https://macsourceports.com/game/quake) | The build of FTEQW for Quake has been updated to the latest code of the project |
 | 2026-12-30 | [Quake II updated](https://macsourceports.com/game/quake2) | The build of FTEQW for Quake II has been updated to the latest code of the project |
-| 2026-12-30 | [Quake III: Arena updated](https://macsourceports.com/game/quake3arena) | The build of FTEQW for Quake III: Arena has been updated to the latest code of the project |
 | 2026-12-30 | [AI 小项目盘点Ⅱ：给旧项目做减法](https://blog.zzbd.org/vibe-project-2/) | 九号 FZ110 ，三个多月，骑行两千多公里，圣诞节收到帽子叔叔路边派送的50账单 。感谢万能的开源社区，前几天成功解锁了表显时速，然后突发奇想： 有没有可能给九号出行做个 webui，顺便实现忘锁车提醒 。搜了下还真有开源项目，只不过半成品居多。就在手持 TOKEN 准备大干一场时，发现了 Wut… |
-| 2026-12-30 | [Quetoo updated](https://macsourceports.com/game/quetoo) | The build of Quetoo has been updated to version v1.0.158 of the project |
-| 2026-12-30 | [Dune II updated](https://macsourceports.com/game/dune2) | The build of Dune Legacy for Dune II has been updated to version 1.0.907 of the project |
 | 2026-12-30 | [AI Infra：系统级智能演化与模型级智能演化](https://luweiqing.com/gossip/System-level-intelligent-evolution-and-model-level-intelligent-evolution.html) | 模型决定智能的起点，系统决定智能能否复利引言：能力增长发生在两个尺度上过去十年，AI 的进步几乎被等同于"模型变大"。参数量、训练算力、上下文长度、榜单分数，构成了我们理解智能增长的主要坐标。但... |
 | 2026-12-30 | [职场里的「人精」](https://blog.solazy.me/20261230/) | 记录一下前阵子真实发生的一件事儿 |
 | 2026-12-30 | [切出惊喜（SliceJoy）：藏在果冻里的惊喜](https://liudon.com/posts/slicejoy/) | 做了一个把照片、视频和悄悄话藏进果冻里的轻量互动小工具 SliceJoy：亲手切开揭晓画面，支持本地导出 MP4 与 24 小时好友分享链接。 |
 | 2026-12-30 | [Warcraft II: Tides of Darkness updated](https://macsourceports.com/game/warcraft2) | The build of Wargus for Warcraft II: Tides of Darkness has been updated to version 3.3.3-20261230 of the project |
 | 2026-12-30 | [Warcraft: Orcs & Humans updated](https://macsourceports.com/game/warcraft) | The build of War1gus for Warcraft: Orcs & Humans has been updated to version 3.3.3-20261230 of the project |
-| 2026-12-30 | [Might and Magic VII: For Blood and Honor updated](https://macsourceports.com/game/mightandmagic7) | The build of OpenEnroth for Might and Magic VII: For Blood and Honor has been updated to the latest code of the project |
-| 2026-12-30 | [Dungeon Keeper updated](https://macsourceports.com/game/dungeonkeeper) | The build of KeeperFX for Dungeon Keeper has been updated to the latest code of the project |
-| 2026-12-30 | [Xash3D FWGS updated](https://macsourceports.com/sourceport/xash3d-fwgs) | The build of Xash3D FWGS for the Half-Life series of games has been updated to the latest code of the project\n\nhttps://macsourceports.com/sourceport… |
 | 2026-12-30 | [小米路由器全屋代理方案](https://blog.lhasa.icu/posts/technology/2026-12-30-enodia-be6500/) | 全屋代理的需求从疫情那会儿就一直想搞了，拖到今天正好休息，终于动手研究了一下 |
 | 2026-12-30 | [中国“第六险”（长期护理保险）市场机遇与AI全链路赋能深度研究](https://luweiqing.com/resources/Long-term-care-insurance-AI.html) | 被称为社保“第六险”的是长期护理保险（长护险）：继养老、医疗、工伤、失业、生育五项社保后，专为长期失能人员提供基本生活照料及相关医疗护理的独立险种[1]。非正式语境中偶有把企业团体险称作“第六险... |
 | 2026-12-30 | [转笔转出来的宿命论](https://blog.est.im/2026/stderr-42) | 无意中刷到 365字节python代码 控制22自由度机械手转笔 play=lambda e:([],[[ ((ord(c)+26)%226-127)*.014 for c in ( 'Æ«x¤sUɡų&#124;Ŧ®kbLYrZ2S 9:.=^QU78nŬng%UJYC 虽然是模拟器里跑的，但是特别超出我的… |
@@ -70,7 +85,7 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-29 | [Command & Conquer: Generals - Zero Hour updated](https://macsourceports.com/game/cncgeneralszh) | The build of GeneralsX (for Command & Conquer: Generals - Zero Hour) for Command & Conquer: Generals - Zero Hour has been updated to version 1.5.3 of… |
 | 2026-12-29 | [谭秦东，生命定格在47岁](https://blog.mxdyeah.com/post/tan-qindong-2026) | 2018年，可能有不少人第一次知道谭秦东这个名字。当时，他是一名医生，因为发表了一篇名为《中国神酒“鸿毛药酒”，来自天堂的毒药》的文章，质疑鸿茅药酒的宣传和产品问题，随后被内蒙古凉城警方跨省抓捕... |
 | 2026-12-29 | [Apple TV 在国内使用体验和指南](https://baiyun.me/apple-tv-guide) | Apple TV 在国内使用体验和指南 |
-| 2026-12-29 | [AI 早报 2026-12-30：中国最高法终审：AI系统DABUS不能登记为专利发明人](https://www.jtxyh.com/daily/2026-12-30/) | 2026-12-30 AI 早报，共 17 条动态。最高人民法院知识产权法庭12月30日发文披露终审判决，驳回史蒂芬·L·泰勒的上诉，维持国家知识产权局驳回其专利申请的决定。12月30日，澳新算力云服务商 Sharon AI 披露，与一家未具名的美国 AI 公司签订4.75年期、约10.6兆瓦 GP… |
+| 2026-12-29 | [AI 早报 2026-12-30：中国最高法终审：AI系统DABUS不能登记为专利发明人](https://www.jtxyh.com/daily/2026-12-30/) | 2026-12-30 AI 早报，共 16 条动态。最高人民法院知识产权法庭12月30日发文解读近日作出的终审判决：驳回史蒂芬·L·泰勒的上诉，维持原判及国家知识产权局的驳回决定。12月30日，澳新算力云服务商 Sharon AI 披露，与一家未具名的美国 AI 公司签订4.75年期、约10.6兆瓦… |
 | 2026-12-29 | [Courier：用手机远程控制电脑上的 Codex 和 Cursor](https://elmagnifico.tech/2026/12/30/Courier/) | Foreword 9月份写 Origin、Grok Bot体验与Gantry（Courier） 的时候，还在吐槽Cursor只能在手机上操作云端的Agent，我电脑上正在干活的那个反而操作不了。 现在 Cursor 倒是可以直接远程控制了， ChatGPT 也可以在手机上连PC端的Codex。按理说… |
 | 2026-12-29 | [GemRB updated](https://macsourceports.com/sourceport/gemrb) | The build of GemRB for the Infinity Engine series of games has been updated to version v0.9.6.1 of the project\n\nhttps://macsourceports.com/sourcepor… |
 | 2026-12-29 | [论学校午晚餐（中学篇）](https://blog.mfwt.top/index.php/archives/1771/) | 站点开始运行后不久，笔者就写了一篇叫论学校早餐的小短文。文章内容很好理解，就是讲了一下学校（当时还是大专）的几种早餐。写完之后放到站上，一度被我遗忘，直到近期整理资料的时候发现还写过这种东西，想... |
@@ -145,7 +160,6 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-27 | [#97 NGH 更新：一种新的游戏评分形式](https://fenx.work/game-journey-score/) | 横看成岭侧成峰，甘苦尽在折线中 |
 | 2026-12-27 | [](https://versun.me/tweet-2137179546189500760) | 我的小鹏 P7+ 的智驾最近升级到了 VLA2.0 蒸馏版，开了一段时间，感觉提升非常大 第一次觉得智驾开得比我好，跟车和变道还有刹车都非常丝滑， 特别是并道汇入和插队的时机把握得比我还准，在之前我都要手动并道汇入的，因为怕被骂，现在交给智驾，也怕被骂，每次都觉得"这也行，牛批" 原文： X |
 | 2026-12-27 | [不邀功的洗车店](https://blog.solazy.me/20261227/) | 今天简单分享一下昨天的洗车经历 |
-| 2026-12-27 | [Total Annihilation updated](https://macsourceports.com/game/totalannihilation) | The build of Open Annihilation for Total Annihilation has been updated to version v0.9.13 of the project |
 | 2026-12-27 | [解决 AI 协作下的前端工程治理：代码结构、中文排版以及多语言 JSON 检查](https://chengpeiquan.com/article/frontend-engineering-governance-with-ai) | 先说大前提，就是最近大半年，在 AI 写代码普及之后，团队里的分工变化太太太大了…… 合作方式的演变 像我以前本来就参与过产品设计和全栈开发，现在的日常是除了做前端，也兼顾了几个项目的后端和产品工作，当然我手里也分了一些工作出去，像原本需要我做的 UI 视觉效果，现在也交给了合作的设计师。 现在 A… |
 | 2026-12-27 | [Tomb Raider updated](https://macsourceports.com/game/tombraider1) | The build of OpenLara for Tomb Raider has been updated to the latest code of the project |
 | 2026-12-27 | [](https://versun.me/tweet-2137106152945311860) | 用AI做游戏不知道选什么风格？来看看顶级游戏美学（四） 这期更是心旷神怡！！完整版合集：https://gamedesignmap.com/ — 诺鸭船长3 这个网站不错，游戏设计美学合集 原文： X |

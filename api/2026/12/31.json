@@ -1,5 +1,138 @@
 [
   {
+    "title": "magpie 的 modeldial 模型评分排行插件",
+    "url": "https://mok.moe/p/magpie-modeldial",
+    "date": "2026-12-31T21:58:00Z",
+    "description": "我一直挺喜欢 magpie，也常看 modeldial 的榜单，于是给两边接了个插件。它只显示你绑在 magpie 上的模型，支持一键开关；编程、自主执行、文本、抗幻觉四个榜单都有，推理档位和不同供应商也能展开对比。点模型名还能跳去评分详情页，常换模型的话可以顺手看看",
+    "source_root_domain": "mok.moe"
+  },
+  {
+    "title": "年底了，赶紧把这一年折腾的东西都发一下，不然年终总结又不好写了",
+    "url": "https://mok.moe/p/xvup",
+    "date": "2026-12-31T17:56:00Z",
+    "description": "",
+    "source_root_domain": "mok.moe"
+  },
+  {
+    "title": "Quetoo updated",
+    "url": "https://macsourceports.com/game/quetoo",
+    "date": "2026-12-31T12:00:40Z",
+    "description": "The build of Quetoo has been updated to version v1.0.159 of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "Total Annihilation updated",
+    "url": "https://macsourceports.com/game/totalannihilation",
+    "date": "2026-12-31T12:00:39Z",
+    "description": "The build of Open Annihilation for Total Annihilation has been updated to version v0.9.14 of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "Dune II updated",
+    "url": "https://macsourceports.com/game/dune2",
+    "date": "2026-12-31T12:00:38Z",
+    "description": "The build of Dune Legacy for Dune II has been updated to version 1.0.908 of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "27跨年Live",
+    "url": "https://yovey.me/ring-in-2027live/",
+    "date": "2026-12-31T09:25:42Z",
+    "description": "起这个名字是打算在这一篇里连更三天。今天记12月流水账，明后天环鄱阳湖。 12.31 12月的博客还没写，前面 … Continue reading \"27跨年Live\"",
+    "source_root_domain": "yovey.me"
+  },
+  {
+    "title": "Might and Magic VII: For Blood and Honor updated",
+    "url": "https://macsourceports.com/game/mightandmagic7",
+    "date": "2026-12-31T09:11:32Z",
+    "description": "The build of OpenEnroth for Might and Magic VII: For Blood and Honor has been updated to the latest code of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "Dungeon Keeper updated",
+    "url": "https://macsourceports.com/game/dungeonkeeper",
+    "date": "2026-12-31T09:11:09Z",
+    "description": "The build of KeeperFX for Dungeon Keeper has been updated to the latest code of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "Xash3D FWGS updated",
+    "url": "https://macsourceports.com/sourceport/xash3d-fwgs",
+    "date": "2026-12-31T09:05:16Z",
+    "description": "The build of Xash3D FWGS for the Half-Life series of games has been updated to the latest code of the project\\n\\nhttps://macsourceports.com/sourceport/xash3d-fwgs\\n\\n#macgaming #retrogaming #macOS #xash3d-fwgs #gaming #apple #m1 #m2 #m3 #applesilicon\\n\\n",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "Quake III: Arena updated",
+    "url": "https://macsourceports.com/game/quake3arena",
+    "date": "2026-12-31T09:04:39Z",
+    "description": "The build of ioquake3 for Quake III: Arena has been updated to the latest code of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "2026：过去还在，未来已来——从“用 AI 写东西”，到搭一套替自己干活的系统",
+    "url": "https://blog.7caifei.com/2026/12/565a13127ca8",
+    "date": "2026-12-31T09:00:00Z",
+    "description": "15 年游戏策划的 2026 年度复盘：一个人用两台 Mac 和一群 AI 做出 6 个独立软件（Aion 上架 Setapp、OneJot 冲刺 iOS、FitBridge、FollowFit、Aether、Noctis），全年 8,294 次 GitHub 贡献、11,000 条跨 AI 共享记忆、408 次运动与 1,089.7 公里户外足迹。",
+    "source_root_domain": "7caifei.com"
+  },
+  {
+    "title": "视听算力平权下的价值重构：多模态视频时代的内容 IP 估值、创作者生态与跨国版权研究",
+    "url": "https://luweiqing.com/gossip/IP-model-and-ai.html",
+    "date": "2026-12-31T08:01:05Z",
+    "description": "当字节跳动 Seedance 与快手可灵（Kling）等多模态视频大模型在 2026 年底迈入“单次 30—45 秒原生直出、多模态精准参考、4K 影院级画质”的工业化门槛并持续按季度迭代时，内...",
+    "source_root_domain": "luweiqing.com"
+  },
+  {
+    "title": "登机的老头",
+    "url": "https://blog.solazy.me/20261231/",
+    "date": "2026-12-31T08:00:00Z",
+    "description": "今天回顾一个前段时间出差发生的小插曲",
+    "source_root_domain": "solazy.me"
+  },
+  {
+    "title": "写在 2026 的尾巴，2027 见",
+    "url": "https://hellodk.cn/post/1232",
+    "date": "2026-12-31T07:37:44Z",
+    "description": "又到一年快要结束的时候了。总结这一年，AI 给我带来的变化很多，世界也有很多变化，我自己的外婆离开了人世间，很多小时候的名人也去世，给我的最大的感受真的是：咱们年纪也不小了。专业和工作今年在 g...",
+    "source_root_domain": "hellodk.cn"
+  },
+  {
+    "title": "2026年回顾 - 明年该期待些什么",
+    "url": "https://guchengf.me/blog/2026-review/",
+    "date": "2026-12-31T07:04:40Z",
+    "description": "每年的年终回顾我都努力给自己定一个中心主题，让总结能有一点约束。今年我想到的主题就是“明年该期待些什么”。 AI 改变了几乎生活的所有部分 诚实地说，大约2023年到2024年我开始接触以 ChatGPT 为主的生成式 AI，当时的主要作用是替代搜索引擎和辅助工作，到 2024 年底 Google 推出了性价比极高的 AI 套餐，我开始将 Gemini 和 Antigravity 应用到工作中。 2025年大多数时候 Gemini 和 Antigravity 依旧只是扮演辅助角色，我将它们用在解决问题、完成简单需求和个人应用上，当时大家对于 AI 产出的代码依旧持保留态度。 那么进入2026年，我几乎所有的编程工作都已经通过 AI 完成，包括 GPT、Gemini、Cursor（grok）、Claude，目前以 Gemini 为主。今年确实改变很大很快，几乎所有 AI 都是飞跃式发展，以至于人工编程似乎已经很难赶上它们。 另一方面，我和我的家人几乎在生活的方方面面都在使用 AI，使用 ChatGPT、千问、DeepSeek 乃至豆包替代传统搜索引擎和知识库，很多生活中的事情事实上已经悄",
+    "source_root_domain": "guchengf.me"
+  },
+  {
+    "title": "我们 2027 见",
+    "url": "https://www.hecaitou.com/2026/12/see-you-in-2027.html",
+    "date": "2026-12-31T06:49:51Z",
+    "description": "关于 2026 年，我的所有想法都在一张本应该出现在这里的图表里。它来自我在 2000 年前后买的一本经济学教程，大开本，大红封面，当时已经是第 N 版。我记得作者是保罗·萨缪尔森，翻开那本书，开篇就是我说的那张图： 美国 GDP 和人民生活水平增长曲线对比。 但是我的记性实在是太差了，尤其是在我没有兴趣的领域，所以我根本不知道上面的回忆哪一部分是可靠的。但我可以确认一件事：那本书我根本就没有读完，每次翻开都睡得很香。除此之外，我很确信我看过那张图，而且对其中的一个细节记忆犹新。 那个细节就是当美国 GDP 仰头向上，陡峭攀升时，人民生活水平的曲线却没有跟着急速上升，而是变得平缓。相反的，当 GDP 增长受挫，甚至开始下跌时，人民生活水平的曲线却开始抬头，甚至和 GDP 趋势完全相反。 后来我看过相关解释：当一个社会经济高速发展，GDP 快速增长时，社会财富大部分就会用于投资、扩大再生产，分配到国民身上的财富就相应变少了，所以两条曲线会形成敞口。而等到经济不景气的时候，GDP 增长放缓，社会财富无处可去，就会有一部分转入国民生活中去，去主动改善国民生活环境，提升福利保障和生活水平，确保",
+    "source_root_domain": "hecaitou.com"
+  },
+  {
+    "title": "2026 年度总结",
+    "url": "https://blog.debuginn.com/p/debuginn-2026/",
+    "date": "2026-12-31T04:58:00Z",
+    "description": "大家好呀，我是 Meng 小羽，日子似乎过得更快了，现在还清晰地记得去年写年度总结的时候，深夜里整理着一年一度的总结材料。今年是生活过得最丰富、最充实的一年，而今年最重要的一件事，就是我当爸爸了。从去年的两个人，到今年迎来了我们爱情的结晶，变成了一家三口，幸福感洋溢了整整一年。同样，今年也是比较累的一年，每天下班回到家，看到自己的孩子，才能体会到书里所说的，一身疲惫被一个可爱的生命治愈的感觉，才能理解为什么说孩子是平淡生活中的一束光。 接下来，开始我的 2026 年度总结，继续与你分享我这一年点点滴滴的变化。 生活 今年最重要的就是我当爸爸了，从最初每月一次、到后期每周一次的产检，再到最后频繁而有规律的胎动，今年上半年基本就是这样过来的。每个周末都在尝试着给老婆做各种好吃的，自己的厨艺在这个阶段也得到了集中的提升。由于我老婆是西北人，我也尝试着做了一些西北菜（大盘鸡、粉汤、洋芋糊糊），虽说有时味道不太尽人意，但也算是努力朝着色香味俱全的方向发展。同时，由于孕期周末不能远行，顶多去公园溜达溜达，呼吸一下新鲜空气，节假日偶尔的郊区游也少了很多。主要是到了孕中晚期，走太多路会导致假性宫缩。作",
+    "source_root_domain": "debuginn.com"
+  },
+  {
+    "title": "我的 2026，从「无所不能」到「我要休息」",
+    "url": "https://diff.im/blog/2026/12/%E6%88%91%E7%9A%84-2026%E4%BB%8E%E6%97%A0%E6%89%80%E4%B8%8D%E8%83%BD%E5%88%B0%E6%88%91%E8%A6%81%E4%BC%91%E6%81%AF/",
+    "date": "2026-12-31T03:10:56Z",
+    "description": "2 月到 3 月，兴奋、蠢蠢欲动 2025 年年初，我让 ChatGPT 用几分钟把我的个人网页升级了一遍，当时我对 AI 的技术能力感到非常惊讶。 2025 年年底，我再次被 ChatGPT 惊艳到，它给我做了一个正式的、可以进行数据交互的网站。 这是我从业 20 多年都不敢奢望的事情。我可以在没有任何外力的情况下，独立地完成设计和开发的工作。 2026 年 2 月春节的时候，我做了 Bible 2460 的第一个 iOS 版本，一个很简单、甚至可以说很简陋的 Bible Clock App，但它对我的意义却是重大的。 我从 2009 年开始接触 iOS App 设计，做了十多年的 App，也曾经帮助在线教育公司英语流利说走向上市，但是从来没有自己完全独立地做过一个 App。 所以， Bible 2460 的第一个版本对我来说意义非凡。 那我为什么这么想自己出来做产品呢？ 我觉得我是一个既复杂又单纯的人，我对于设计的热爱、对于做产品的热爱，也是既复杂又单纯的。 单纯的地方在于，我很喜欢设计，很喜欢去发现一个问题，设计一个方案去解决这个问题，或者说，单纯就是想设计一种新的体验。 我沉迷",
+    "source_root_domain": "diff.im"
+  },
+  {
+    "title": "关于 AI 文学创作的「创」与「作」",
+    "url": "https://1q43.blog/post/12684/",
+    "date": "2026-12-31T03:06:11Z",
+    "description": "谁的尸块喂养了我，我的尸块又会喂养谁。",
+    "source_root_domain": "1q43.blog"
+  },
+  {
     "title": "印泥",
     "url": "https://mobius.blog/27594.html",
     "date": "2026-12-31T01:30:00Z",
@@ -28,11 +161,25 @@
     "source_root_domain": "depp.wang"
   },
   {
+    "title": "2026 年读书记录",
+    "url": "https://zdyxry.github.io/2026/12/31/2026-%E5%B9%B4%E8%AF%BB%E4%B9%A6%E8%AE%B0%E5%BD%95/",
+    "date": "2026-12-31T00:00:00Z",
+    "description": "年终总结 2016 计划读 5 本，实际读 13 本。 2017 计划 32 本，实际读完 23 本。 2018 计划 30 本，实际25本。 2019 计划 30 本，实际 43 本。 2020 计划 30 本，实际 40 本。 2021 计划 50 本，实际 47 本。 2022 计划 50 本，实际 45 本。 2023 计划 40 本，实际 33 本。 2024 （经朋友提醒，我的预期管理不合理，因为连续 3 年的预期无法完成，所以 2025 会下调预期） 计划 40 本，实际 34 本。 2025 无计划，实际 18 本。 2026（今年周末去图书馆的频率明显提高，感受不错） 无计划，实际 36 本。 已读 《百变小红帽》 《Rust 权威指南》 《念念远山》 《我的妹妹是连环杀手》 《我们如何理解这个世界》 《马拉松全方位科学训练指南》 《伤不起的崴脚》 《自主可信计算技术体系》 《气候变化与人类未来》 《寄生首尔》 《真要跑步了吗？那太好了！》 《又是完美的一天健身人的生活哲学》 《新加坡（口袋版） : LP 孤独星球 Lonely Planet 口袋旅行指南》 《硬件产",
+    "source_root_domain": "zdyxry.github.io"
+  },
+  {
     "title": "再见，祛魅的 2026",
     "url": "https://atbug.com/2026-disenchantment/",
     "date": "2026-12-30T22:23:32Z",
     "description": "好像又到了一年总结的时候。与往年一样，今年也照例留一篇碎碎念，算给过去十二个月做个交代。 2026 年是我写代码最少的一年，也是做东西最多的一年。从 TUI、CLI 到各种插件，从桌面端、移动端到可穿戴设备，甚至嵌入式开发和 3D 模型，能折腾的形态基本都碰了一遍。慢慢就成了习惯，只要当下需要，随时随地顺手造个工具。哪怕用完这一次就再也不碰，也完全不在乎，甚至有点欲罢不能。 东西越造越顺手，我发现自己越来越难接受别人开发、且自认为好用的软件了。这话听着可能有点冒犯，但确实是今年最真实的体感。软件越来越变成千人千面，打开一个现成工具，总能很快撞上不顺手的地方，或者看到一堆自己用不上的冗余功能。以前还会耐着性子适应作者的思路，现在懒得磨合了，随手写几句 prompt，甚至张张嘴，就能弄出一个合手的版本。",
     "source_root_domain": "atbug.com"
+  },
+  {
+    "title": "剪驿 ClipBridge：跨网络、自托管的加密剪贴板同步工具",
+    "url": "https://mok.moe/p/clipbridge",
+    "date": "2026-12-30T21:21:00Z",
+    "description": "剪驿 ClipBridge 是一款跨网络、跨设备的端到端加密剪贴板同步工具。公司与家里、热点与宽带之间来回切换，复制的文本、图片、文件、富文本都能接着用。内容离机前就端到端加密，自托管的中继只转手密文，送达即删，看不见也留不下。Docker 一条命令起服务，客户端配对在网页里点几下就好",
+    "source_root_domain": "mok.moe"
   },
   {
     "title": "2026 年",
@@ -63,32 +210,11 @@
     "source_root_domain": "macsourceports.com"
   },
   {
-    "title": "Quake III: Arena updated",
-    "url": "https://macsourceports.com/game/quake3arena",
-    "date": "2026-12-30T17:31:36Z",
-    "description": "The build of FTEQW for Quake III: Arena has been updated to the latest code of the project",
-    "source_root_domain": "macsourceports.com"
-  },
-  {
     "title": "AI 小项目盘点Ⅱ：给旧项目做减法",
     "url": "https://blog.zzbd.org/vibe-project-2/",
     "date": "2026-12-30T12:40:00Z",
     "description": "九号 FZ110 ，三个多月，骑行两千多公里，圣诞节收到帽子叔叔路边派送的50账单 。感谢万能的开源社区，前几天成功解锁了表显时速，然后突发奇想： 有没有可能给九号出行做个 webui，顺便实现忘锁车提醒 。搜了下还真有开源项目，只不过半成品居多。就在手持 TOKEN 准备大干一场时，发现了 Wuty-zju/ha_ninebot ，这种单人应用加上有自动化需求，HomeAssistant 确实合适。那么，是时候再次折腾 HA 了！",
     "source_root_domain": "zzbd.org"
-  },
-  {
-    "title": "Quetoo updated",
-    "url": "https://macsourceports.com/game/quetoo",
-    "date": "2026-12-30T12:00:44Z",
-    "description": "The build of Quetoo has been updated to version v1.0.158 of the project",
-    "source_root_domain": "macsourceports.com"
-  },
-  {
-    "title": "Dune II updated",
-    "url": "https://macsourceports.com/game/dune2",
-    "date": "2026-12-30T12:00:43Z",
-    "description": "The build of Dune Legacy for Dune II has been updated to version 1.0.907 of the project",
-    "source_root_domain": "macsourceports.com"
   },
   {
     "title": "AI Infra：系统级智能演化与模型级智能演化",
@@ -123,27 +249,6 @@
     "url": "https://macsourceports.com/game/warcraft",
     "date": "2026-12-30T09:13:10Z",
     "description": "The build of War1gus for Warcraft: Orcs & Humans has been updated to version 3.3.3-20261230 of the project",
-    "source_root_domain": "macsourceports.com"
-  },
-  {
-    "title": "Might and Magic VII: For Blood and Honor updated",
-    "url": "https://macsourceports.com/game/mightandmagic7",
-    "date": "2026-12-30T09:11:51Z",
-    "description": "The build of OpenEnroth for Might and Magic VII: For Blood and Honor has been updated to the latest code of the project",
-    "source_root_domain": "macsourceports.com"
-  },
-  {
-    "title": "Dungeon Keeper updated",
-    "url": "https://macsourceports.com/game/dungeonkeeper",
-    "date": "2026-12-30T09:10:48Z",
-    "description": "The build of KeeperFX for Dungeon Keeper has been updated to the latest code of the project",
-    "source_root_domain": "macsourceports.com"
-  },
-  {
-    "title": "Xash3D FWGS updated",
-    "url": "https://macsourceports.com/sourceport/xash3d-fwgs",
-    "date": "2026-12-30T09:04:40Z",
-    "description": "The build of Xash3D FWGS for the Half-Life series of games has been updated to the latest code of the project\\n\\nhttps://macsourceports.com/sourceport/xash3d-fwgs\\n\\n#macgaming #retrogaming #macOS #xash3d-fwgs #gaming #apple #m1 #m2 #m3 #applesilicon\\n\\n",
     "source_root_domain": "macsourceports.com"
   },
   {
@@ -304,7 +409,7 @@
     "title": "AI 早报 2026-12-30：中国最高法终审：AI系统DABUS不能登记为专利发明人",
     "url": "https://www.jtxyh.com/daily/2026-12-30/",
     "date": "2026-12-29T16:00:00Z",
-    "description": "2026-12-30 AI 早报，共 17 条动态。最高人民法院知识产权法庭12月30日发文披露终审判决，驳回史蒂芬·L·泰勒的上诉，维持国家知识产权局驳回其专利申请的决定。12月30日，澳新算力云服务商 Sharon AI 披露，与一家未具名的美国 AI 公司签订4.75年期、约10.6兆瓦 GPU…",
+    "description": "2026-12-30 AI 早报，共 16 条动态。最高人民法院知识产权法庭12月30日发文解读近日作出的终审判决：驳回史蒂芬·L·泰勒的上诉，维持原判及国家知识产权局的驳回决定。12月30日，澳新算力云服务商 Sharon AI 披露，与一家未具名的美国 AI 公司签订4.75年期、约10.6兆瓦 GPU…",
     "source_root_domain": "jtxyh.com"
   },
   {
