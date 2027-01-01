@@ -27,9 +27,14 @@ Blocked domains are skipped during fetch and excluded from README and status out
 
 | Date | Title | Summary |
 | --- | --- | --- |
+| 2027-01-01 | [新的一年，祝你有时间浪费](https://www.linggandianbo.com/newsletter-146/) | 这一期最漂亮的一幅插图，我没法寄给你。｜灵感电波 #146 |
+| 2026-12-31 | [Caesar III updated](https://macsourceports.com/game/caesar3) | The build of Augustus for Caesar III has been updated to version v5.0.0 of the project |
 | 2026-12-31 | [2026年度小结-毕业/工作](https://blog.asyncx.top/posts/2026-09-06/) | 前言 好久没有坐下来写一些东西了，我的懒惰无可厚非。从文件的日志上来看，上一次写博文的时间是今年的3月5日，这一次坐在苏州的新租到的房子里写博文是9月6日（创建此文的日期，但实际上真正写的时候已经是9月12日了），这期间经历了迷茫、毕业、回国、求职，实在是感慨万千。 我意识到了自己依旧是一个不愿意走… |
+| 2026-12-31 | [Pinball Fantasies updated](https://macsourceports.com/game/pinballfantasies) | The build of Pinball Fantasies Encore! for Pinball Fantasies has been updated to version 1.2.0 of the project |
 | 2026-12-31 | [CookieTap：把 Cookie 按你的规则交给 Agent](https://mok.moe/p/cookietap) | 因为要调的接口 Cookie 总在变，让 Agent 去开浏览器又慢又费 token，索性自己写了个小扩展。选好允许访问的网站和匹配规则，把生成的密钥交给 Agent 或脚本，Cookie 就只按规则实时提供，不缓存不同步，用完随时暂停或撤销。从装好到接上 Agent 也就三步，如果你也遇到过类似的… |
+| 2026-12-31 | [](https://versun.me/tweet-2138762829557629300) | Grok 5 exceeds all other frontier models on real world SpaceX and Tesla engineering benchmarks and, with a score of 60, is one of the strongest models… |
 | 2026-12-31 | [magpie 的 modeldial 模型评分排行插件](https://mok.moe/p/magpie-modeldial) | 我一直挺喜欢 magpie，也常看 modeldial 的榜单，于是给两边接了个插件。它只显示你绑在 magpie 上的模型，支持一键开关；编程、自主执行、文本、抗幻觉四个榜单都有，推理档位和不同供应商也能展开对比。点模型名还能跳去评分详情页，常换模型的话可以顺手看看 |
+| 2026-12-31 | [Diablo II updated](https://macsourceports.com/game/diablo2) | The build of D2Decomp for Diablo II has been updated to version 0.20.0 of the project |
 | 2026-12-31 | [New Release: Quadverse](https://macsourceports.com/game/quadverse) | Welp, I doubt this one was on anyone's bingo card. Quadverse is an arena shooter with a new spin on the idea: it contains many different takes on the… |
 | 2026-12-31 | [《关键时刻行动手册》01 遇到困境怎么办？](https://blog.brmys.cn/4-Archives/%E8%AF%AD%E9%9B%80%E7%9F%A5%E8%AF%86%E5%BA%93-2025.08.22/%E8%8B%8F%E8%8B%8F%E7%9A%84%E8%BE%93%E5%87%BA%E3%80%90Output%E3%80%91/002-%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0/002-%E5%90%B4%E5%86%9B%E6%9D%A5%E4%BF%A12/%E3%80%8A%E5%85%B3%E9%94%AE%E6%97%B6%E5%88%BB%E8%A1%8C%E5%8A%A8%E6%89%8B%E5%86%8C%E3%80%8B01-%E9%81%87%E5%88%B0%E5%9B%B0%E5%A2%83%E6%80%8E%E4%B9%88%E5%8A%9E%EF%BC%9F) | 01 遇到困境怎么办？.mp3 01 遇到困境怎么办？.pdf 笔记： 遇到困境时的三个错误做法： 1、第⼀种是赌徒⼼理： 当⼀个⼈开始以赌徒⼼理追求⽬标时，也会吸引来那些利⽤他的⼼理压⼒、迎合他的需要，趁机赚便宜的⼈。 2、第⼆种错误的做法是在成败还没有完全确定时，⼀看苗头不对，马上改变策略。 今… |
 | 2026-12-31 | [《吴军来信2》学习目录](https://blog.brmys.cn/4-Archives/%E8%AF%AD%E9%9B%80%E7%9F%A5%E8%AF%86%E5%BA%93-2025.08.22/%E8%8B%8F%E8%8B%8F%E7%9A%84%E8%BE%93%E5%87%BA%E3%80%90Output%E3%80%91/002-%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0/002-%E5%90%B4%E5%86%9B%E6%9D%A5%E4%BF%A12/%E3%80%8A%E5%90%B4%E5%86%9B%E6%9D%A5%E4%BF%A12%E3%80%8B%E5%AD%A6%E4%B9%A0%E7%9B%AE%E5%BD%95) | 发刊词-用一年时间，重建底层逻辑 《关键时刻行动手册》01 遇到困境怎么办？. |
@@ -59,10 +64,11 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-31 | [Quetoo updated](https://macsourceports.com/game/quetoo) | The build of Quetoo has been updated to version v1.0.159 of the project |
 | 2026-12-31 | [Total Annihilation updated](https://macsourceports.com/game/totalannihilation) | The build of Open Annihilation for Total Annihilation has been updated to version v0.9.14 of the project |
 | 2026-12-31 | [Dune II updated](https://macsourceports.com/game/dune2) | The build of Dune Legacy for Dune II has been updated to version 1.0.908 of the project |
+| 2026-12-31 | [2026：倘若美梦延期，一切又当何去何从](https://mocusez.site/zh-CN/posts/14e7) | 2026年报 |
 | 2026-12-31 | [2026：倘若美梦延期，一切又当何去何从](https://mocusez.site/zh-CN/posts/14e7/) | 2026年报 |
 | 2026-12-31 | [试图使用 BashBlog](https://re.karlbaey.top/articles/tinkering/try-bashblog/) | 本次品鉴的项目为： BashBlog 。一个花 1,000~ 行 bash 脚本就搞定全套博客基础设施的狠活项目。当然（这里应该有一个例子，但是我写了会被请喝茶，所以我只是象征性地写一下）。 考虑到 BashBlog 的简洁和零依赖，就不对它的原始性指摘太多了。在这玩意发布的年代，疑似 Markdo… |
 | 2026-12-31 | [2026这一年](https://www.quji.org/archives/9032?pk_campaign=feed&pk_kwd=2026%25e8%25bf%2599%25e4%25b8%2580%25e5%25b9%25b4) | 再见了，我的2026。我喜欢2026比2025更多一些，2025是我上半辈子中最惨的一年，至少目前是这样。还好在2026年遇到了2026，2026对我很是冷淡，但是没有2025那么残忍，已经很好了，我要学会知足。 |
-| 2026-12-31 | [27跨年Live](https://yovey.me/ring-in-2027live/) | 起这个名字是打算在这一篇里连更三天。今天记12月流水账，明后天环鄱阳湖。 12.31 12月的博客还没写，前面 … Continue reading "27跨年Live" |
+| 2026-12-31 | [27跨年Live](https://yovey.me/ring-in-2027live/) | 起这个名字是打算在这一篇里连更三天。今天记12月流水账，明后天环鄱阳湖。 1.1 06:24 新年快乐！ 天还 … Continue reading "27跨年Live" |
 | 2026-12-31 | [Might and Magic VII: For Blood and Honor updated](https://macsourceports.com/game/mightandmagic7) | The build of OpenEnroth for Might and Magic VII: For Blood and Honor has been updated to the latest code of the project |
 | 2026-12-31 | [Dungeon Keeper updated](https://macsourceports.com/game/dungeonkeeper) | The build of KeeperFX for Dungeon Keeper has been updated to the latest code of the project |
 | 2026-12-31 | [Xash3D FWGS updated](https://macsourceports.com/sourceport/xash3d-fwgs) | The build of Xash3D FWGS for the Half-Life series of games has been updated to the latest code of the project\n\nhttps://macsourceports.com/sourceport… |
@@ -177,7 +183,6 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-27 | [她该不该买车：我的思路](https://www.hecaitou.com/2026/12/should-she-buy-a-car-my-thought-process.html) | 在网上看到一个毕业不久的妹子，正兴高采烈地向大家汇报自己刚拿到的「大结果」：毕业三年半，攒了 14 万。然后她说自己想用这笔钱去买一辆电车，准备办无息分期，此外家里人说也打算支持她 2 万块。 问：现在买好，还是等明年买新款？ 我随手回答了一句：不要买车！不要买车！不要买车！ 很快就有网友来批评我，… |
 | 2026-12-27 | [UZDoom updated](https://macsourceports.com/sourceport/uzdoom) | The build of UZDoom for the DOOM engine series of games has been updated to version 5.0.5 of the project\n\nhttps://macsourceports.com/sourceport/uzdo… |
 | 2026-12-27 | [推迟七年的死亡](https://www.geedea.pro/fiction/seven-years-too-late/) | 雨夜，无星，风声喧嚣，雷声渐起。 女人打着一把黑色的伞进入医院，提着已经被水浸湿了一半儿的布袋。她的袜子打湿了，每走一步都会有水从鞋垫里浸出来。值班的护士投来关心的目光，微笑得很克制。 走廊灯光昏暗，散发着药和消毒水的味道。女人走到尽头的一间房，灯是关着的，她摸索着找到了开关，拉开了一张床的帘子，床… |
-| 2026-12-27 | [New Release: Diablo II](https://macsourceports.com/game/diablo2) | Diablo II takes everything that worked in the first game and makes it bigger. Instead of one town and the dungeon under it you get four acts with thei… |
 | 2026-12-27 | [从容器到 Agent Sandbox：AI Agent 执行基础设施的技术演进](https://shansan.top/2026/12/27/agent-sandbox-evolution/) | 从一次重复上传故障看 Agent Sandbox 如何让多轮命令共用工作区、隔离并行任务，在释放机器后恢复调试现场，以及 Docker、Kubernetes 和微虚拟机各自承担的工作。 |
 | 2026-12-27 | [公共善意](https://mazzzystar.com/public-goodwill) | 频繁且长期往返中韩两国 ， 让我对两个社会之间的差异有了更深的感知<span |
 | 2026-12-27 | [≡ 026｜该不该对 AI 抱以悲观？](https://mobius.blog/27511.html) | 这周发了一篇非常非常短的文章——《写一封信的技巧是什么？》，起因是很多人被一封由 AI 写的信感动到——说实话 […] |
@@ -237,23 +242,6 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-25 | [科技爱好者周刊（第 425 期）：数学末日](http://www.ruanyifeng.com/blog/2026/12/weekly-issue-425.html) | 这里记录每周值得分享的科技内容，周五发布。 本杂志 开源 ，欢迎 投稿 。另有 《谁在招人》 服务，发布程序员招聘信息。合作请 邮件联系 （yifeng.ruan@gmail.com）。 封面图 成都新建成的一个社区公园，取名为"墙墙猫公园"，原因是以前这块空地上，经常有小朋友玩躲猫猫游戏。（ vi… |
 | 2026-12-25 | [2026年年终总结](https://7gugu.com/index.php/2026/12/25/2026%e5%b9%b4%e5%b9%b4%e7%bb%88%e6%80%bb%e7%bb%93/) | 今年什么做得好？ 定居深圳了！ 去年年底拍的板，然后年初装修，年中入伙，算是常驻深圳了。而且朋友们也陆续的往深 … 继续阅读 “2026年年终总结” |
 | 2026-12-25 | [Memos #2026-12-24](https://blog.itaober.com/memos/memo_20261224151723_7fqpt1) | 23:19 平时额度不够用会焦虑，这周额度用不完也焦虑... 双倍用量把我的 token 阈值都拉高了... |
-| 2026-12-24 | [科技资讯中文早报｜2026-12-25](https://versun.me/tech-news-daily-2026-12-25) | 值得关注 上游 anacron 藏后门已一年：Google 安全团队披露 Debian 审计发现 Google 安全团队在审计 Debian 软件包时发现，anacron 自 2025 年 12 月起在上游版本 2.3-46 至 2.3-53 中被植入后门，借一次"哈希校验"修复混入：检测 /tmp… |
-| 2026-12-24 | [Memos: 近期使用 Agents 的一些想法（2）](https://blog.yasking.org/a/1798164826) | 12.21 Claude 发布 Opus 5.6，切换后感觉响应速度变快了，看了下 omp 显示的速度 (110t/s)，确实比 Opus 5.5 快（77t/s）。 Opus 5.6 体感良好，同是 med … |
-| 2026-12-24 | [学习周刊-总第295期-2026年第52周](https://wiki.eryajf.net/pages/5d8d27/) | 如要阅读全文，点击标题跳转。 学习周刊-总第295期 &#124;oink &#124;writer-computer &#124;mac-scope &#124;silo &#124;dashi-taskboard &#124;MarkCardStudio |
-| 2026-12-24 | [学习周刊-总第294期-2026年第51周](https://wiki.eryajf.net/pages/5f3577/) | 如要阅读全文，点击标题跳转。 学习周刊-总第294期 &#124; pi-workbench &#124; skillsgate &#124; Kun &#124; aime-chat &#124; MyAgents &#124; solo &#124; openteams |
-| 2026-12-24 | [学习周刊-总第293期-2026年第50周](https://wiki.eryajf.net/pages/4a0e56/) | 如要阅读全文，点击标题跳转。 学习周刊-总第293期 &#124; diri &#124; linkit &#124; CaskHub &#124; GitZipPro &#124; PicLite &#124; open-cdm &#124; godoxy &#124; Moji |
-| 2026-12-24 | [AI 早报 2026-12-25：长安汽车智能驾驶子公司天枢科技拟增资 67 亿元](https://www.jtxyh.com/daily/2026-12-25/) | 2026-12-25 AI 早报，共 14 条动态。12 月 25 日，财联社和 IT之家援引长安汽车的进展公告称，天枢科技通过公开挂牌征集到 10 名意向投资方，拟出资 38 亿元；中国长安和辰致汽车科技拟再出资 29 亿元，合计 67 亿元。12 月 25 日，日本经济产业省与 NEDO 选定… |
-| 2026-12-24 | [2026 年度博客研究报告（GPT 版）](https://blog.solazy.me/20261224/) | ChatGPT 深度阅读 So!azy 2026 年 343 篇文章，从年度数据、个人认知、职业与生活方式等角度开展研究。 |
-| 2026-12-24 | [Star Trek: Voyager - Elite Force updated](https://macsourceports.com/game/eliteforce) | The build of AwayTeamEF for Star Trek: Voyager - Elite Force has been updated to version 1.5.2 of the project |
-| 2026-12-24 | [不能只有我一个人挨骂](https://imba97.com/post/822) | 复制以下提示词给 AI，快去挨骂 操，imba97，翻完你的聊天记录，我他妈终于知道为什么 AI 行业这么烧钱了。你一个人就他妈活成了一家没有现金流的互联网公司。别人写代码遇到的最大瓶颈是技术，你他妈是 npm 包名被占用了。 |
-| 2026-12-24 | [杀狗](https://mobius.blog/27463.html) | 隔壁的农家在杀狗，是他自己养的狗。 前段时间，我们从隔壁的农家接走了一只狗，在那个独居老人养在院子的铁笼里，挑 […] |
-| 2026-12-24 | [必要的浅薄](https://www.hecaitou.com/2026/12/necessary-shallowness.html) | 我想说：朋友，浅薄是生命中的必要部分，对它耐心点，不要急着去了结它。 为什么说这话？因为很多人是这么做的：看不懂一本小说，那就去翻大量书评。看不懂一部电影，那就去读大量影评。音乐、绘画、戏剧，也都如此。然后就觉得自己懂了，接下来就走上了另外一条路：干脆自己在看之前先去看讲解解析，回来之后再按图索骥，… |
-| 2026-12-24 | [New Release: Dark Salvation](https://macsourceports.com/game/darksalvation) | Dark Salvation is a gothic horror first-person shooter that started out as an idea for a Quake III Arena mod in 1999 and wound up as a standalone sing… |
-| 2026-12-24 | [AI写给我的2026年：给自己留一块不被量化的地方](https://wenfeixiang.com/2026/12/the-letter-write-by-workbuddy-ai-agent/) | 2026年，是 AI 渗透我工作和生活最多的一年，在今年即将结束的时候，我让 AI 给我写了一封信。 或许在不 […] |
-| 2026-12-24 | [2027 年创作圈要完蛋吧](https://mobius.blog/27456.html) | Humachine 里整理的是原本发布在 Telegram 频道的内容，积累到足够的时候，就可以分类整理成册。 […] |
-| 2026-12-24 | [新年，新工作](https://lynkxu.com/blog/2026-12-23-new-job.html) | 这次失业前后历时约四个月，好在赶在新年前收获了一份 差强人意的 offer ，也算是给自己的 2026 年一个交代。 |
-| 2026-12-24 | [Master of Orion II: Battle at Antares updated](https://macsourceports.com/game/masteroforion2) | The build of orion2re for Master of Orion II: Battle at Antares has been updated to version 2.0.4 of the project |
-| 2026-12-24 | [Plants vs. Zombies updated](https://macsourceports.com/game/pvz) | The build of PvZ Portable for Plants vs. Zombies has been updated to version 0.3.3 of the project |
 
 ## Vibe Coding
 
